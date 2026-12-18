@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+
+# Local only: planning notes
+BRIEF.md
+CLAUDE.md
+
+# Local only: university papers (contain a student ID) and the old version
+reference/

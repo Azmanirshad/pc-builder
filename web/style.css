@@ -1,0 +1,61 @@
+:root { color-scheme: light dark;
+  --bg: light-dark(#faf8f6, #17141c); --panel: light-dark(#fff, #211d28); --ink: light-dark(#231d2b, #f3eff7);
+  --soft: light-dark(#655d6e, #b3aabd); --line: light-dark(#e2dce5, #3a3344); --accent: light-dark(#b8400f, #ff9a66);
+  --on-accent: light-dark(#fff, #2a1206); --warn: light-dark(#fff1d6, #3a2c12);
+  --good: light-dark(#dff5e3, #15341f); --bad: light-dark(#fde0de, #45191a); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
+header, main, footer { max-width: 780px; margin: 0 auto; padding: 20px; }
+a { color: var(--accent); }
+header { display: flex; justify-content: space-between; }
+.brand { color: var(--ink); font-weight: 750; text-decoration: none; }
+h1 { font-size: clamp(1.9rem, 6vw, 2.9rem); line-height: 1.1; letter-spacing: -.02em; margin: 12px 0; text-wrap: balance; }
+h2 { font-size: 1.5rem; margin: 0; }
+.lead { color: var(--soft); margin: 0 0 28px; }
+form { display: grid; gap: 22px; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend, .field, summary { font-weight: 650; }
+[hidden] { display: none !important; }
+nav { display: flex; gap: 16px; }
+.points { color: var(--accent); font-weight: 650; }
+legend { margin-bottom: 8px; padding: 0; }
+.purposes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.purposes legend { grid-column: 1 / -1; }
+.purposes input { position: absolute; opacity: 0; }
+.purposes span { display: block; padding: 14px; text-align: center; border: 2px solid var(--line); border-radius: 10px; background: var(--panel); cursor: pointer; }
+.purposes input:checked + span { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.purposes input:focus-visible + span, button:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.money { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 1.4rem; }
+input[type=number], input[list], select { font: inherit; color: inherit; background: var(--panel); border: 2px solid var(--line); border-radius: 10px; padding: 10px 12px; width: 100%; }
+input, select { margin-top: 4px; }
+.money input { margin: 0; }
+.field select { margin-top: 8px; height: 59px; }
+details .grid { margin: 14px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+summary { cursor: pointer; }
+button { font: inherit; font-weight: 650; padding: 14px 24px; border-radius: 10px; border: 0; background: var(--accent); color: var(--on-accent); cursor: pointer; justify-self: start; }
+button:disabled { opacity: .6; }
+button.plain { background: none; color: var(--accent); border: 2px solid var(--line); padding: 8px 14px; }
+.block { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); outline: 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; }
+.totals { text-align: right; }
+.total { font-size: 2rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.soft { color: var(--soft); }
+.warn, .good, .bad { background: var(--warn); padding: 12px 16px; border-radius: 10px; }
+.good { background: var(--good); }
+.bad { background: var(--bad); }
+.shops { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 8px 0 2px; }
+.parts details { grid-column: 1 / -1; margin-top: 4px; }
+.parts summary { font-weight: 400; color: var(--accent); }
+table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; }
+td { padding: 8px 12px 8px 0; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+td:not(:first-child) { text-align: right; }
+.live { margin: 16px 0; }
+.parts { list-style: none; margin: 20px 0; padding: 0; }
+.parts li { display: grid; grid-template-columns: 1fr auto; gap: 2px 18px; padding: 16px 0; border-top: 1px solid var(--line); }
+.parts .kind { grid-column: 1 / -1; color: var(--soft); font-size: .9rem; }
+.parts .name { font-weight: 650; overflow-wrap: anywhere; }
+.parts .price { font-variant-numeric: tabular-nums; font-weight: 650; }
+.parts p { grid-column: 1 / -1; margin: 2px 0 0; color: var(--soft); }
+footer { color: var(--soft); font-size: .85rem; margin-top: 40px; }
+@media print { .ask, #part, #check, header, footer, button, details { display: none; } }

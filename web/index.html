@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build My PC</title>
+<meta name="description" content="Say what your PC is for and what you can spend. Get a full list of parts that fit together.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./">Build My PC</a><nav><a href="#part">Points and prices</a> <a href="#check">Check a part fits</a></nav></header>
+<main>
+  <section class="ask">
+    <h1>Your budget, turned into a PC that fits together.</h1>
+    <p class="lead">You don't need to know about parts. Tell us what it's for and what you can spend.</p>
+    <p id="loading" class="warn" role="status" hidden>Starting the app in your browser. The first visit can take up to a minute.</p>
+    <form id="form">
+      <fieldset class="purposes">
+        <legend>What is it for?</legend>
+        <label><input type="radio" name="purpose" value="gaming" checked><span>Gaming</span></label>
+        <label><input type="radio" name="purpose" value="video"><span>Video editing</span></label>
+        <label><input type="radio" name="purpose" value="coding"><span>Coding</span></label>
+        <label><input type="radio" name="purpose" value="content"><span>Content creation</span></label>
+      </fieldset>
+      <fieldset class="purposes two">
+        <legend>Start from</legend>
+        <label><input type="radio" name="start" value="budget" checked><span>My budget</span></label>
+        <label><input type="radio" name="start" value="level"><span>A points level</span></label>
+      </fieldset>
+      <div class="grid">
+        <label class="field" id="budget-field">Budget
+          <span class="money"><span id="symbol" aria-hidden="true">£</span><input name="budget" type="number" inputmode="numeric" min="1" step="1" value="1500" required></span>
+        </label>
+        <label class="field" id="level-field" hidden>How good should it be?
+          <select name="level"><option value="basic">Basic: 450 points</option><option value="good" selected>Good: 600 points</option><option value="high">High: 700 points</option><option value="top">Top: 800 points</option></select>
+        </label>
+        <label class="field">Where are you?
+          <select name="country"></select>
+        </label>
+      </div>
+      <details>
+        <summary>Must-haves (optional)</summary>
+        <div class="grid">
+          <label>Memory, at least<select name="ram"><option value="">Any</option><option value="16">16GB</option><option value="32">32GB</option><option value="64">64GB</option></select></label>
+          <label>Storage, at least<select name="storage"><option value="">Any</option><option value="1000">1TB</option><option value="2000">2TB</option><option value="4000">4TB</option></select></label>
+          <label>Processor<select name="cpu_brand"><option value="">Any</option><option>AMD</option><option>Intel</option></select></label>
+          <label>Graphics card<select name="gpu_brand"><option value="">Any</option><option value="nvidia">NVIDIA</option><option value="amd">AMD</option><option value="intel">Intel</option></select></label>
+        </div>
+        <label class="check"><input type="checkbox" name="wifi" value="1"> Wi-Fi built in</label>
+      </details>
+      <button type="submit">Build my PC</button>
+    </form>
+  </section>
+  <section id="result" class="block" aria-live="polite" tabindex="-1" hidden></section>
+
+  <section id="part" class="block">
+    <h2>How good is a part, and what does it cost?</h2>
+    <p class="soft">Points come from the specs, so they are the same in every country. Only the price changes.</p>
+    <form id="finder">
+      <div class="grid">
+        <label>Type of part<select name="category"><option value="cpu">Processor</option><option value="gpu">Graphics card</option><option value="motherboard">Motherboard</option><option value="ram">Memory</option><option value="storage">Storage</option><option value="psu">Power supply</option><option value="case">Case</option><option value="cooler">CPU cooler</option></select></label>
+        <label>Part<input name="name" list="name-list" autocomplete="off" placeholder="Try: 9800X3D" required></label>
+      </div>
+      <datalist id="name-list"></datalist>
+      <button type="submit">Show points and price</button>
+    </form>
+    <div id="found" aria-live="polite"></div>
+  </section>
+
+  <section id="check" class="block">
+    <h2>Will this processor work in my motherboard?</h2>
+    <p class="soft">The same socket isn't always enough. Pick your motherboard, and a processor if you have one in mind.</p>
+    <form id="checker">
+      <div class="grid">
+        <label>Motherboard<input name="motherboard" list="motherboard-list" autocomplete="off" placeholder="Try: B460M" required></label>
+        <label>Processor (optional)<input name="cpu" list="cpu-list" autocomplete="off" placeholder="Try: i7 3770"></label>
+      </div>
+      <datalist id="motherboard-list"></datalist><datalist id="cpu-list"></datalist>
+      <button type="submit">Check</button>
+    </form>
+    <div id="answer" aria-live="polite"></div>
+  </section>
+</main>
+<footer>
+  <p>Parts data from <a href="https://github.com/buildcores/buildcores-open-db">BuildCores OpenDB</a>, used under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>, filtered and reshaped. US prices from <a href="https://pricify.ai">Pricify (pricify.ai)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; prices for other countries are estimates worked out from them. Points are our own estimates; those for older chips use scores from <a href="https://bottleneckpc.com/data">BottleneckPC</a>, CC BY 4.0, adjusted to our scale.</p>
+</footer>
+<script src="browser.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

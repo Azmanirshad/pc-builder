@@ -1,0 +1,31 @@
+part_id,name,USD,source,checked_on
+cbbbe76c-fdcf-49bf-8aa9-f04962e659f3,Intel Core Ultra 5 225,183.00,intel.com recommended customer price,2026-12-18
+2a6bfb8f-72ee-4a6b-9f03-a6b92c6893b5,Intel Core Ultra 5 225F,165.00,intel.com recommended customer price,2026-12-18
+7cbf59b4-fe0b-4941-8d69-51bb87d8fe51,Intel Core Ultra 5 245K,309.00,intel.com recommended customer price,2026-12-18
+6ac6af9c-ce11-4466-bdc2-781547645907,Intel Core Ultra 5 245KF,294.00,intel.com recommended customer price,2026-12-18
+954f813a-ea12-440d-9159-854a65bcbde3,Intel Core Ultra 7 265,384.00,intel.com recommended customer price,2026-12-18
+894887e4-ef92-4a69-a9c0-757340b8f6e6,Intel Core Ultra 7 265F,369.00,intel.com recommended customer price,2026-12-18
+4d8d9d6b-723c-40ee-b1e9-e6665c58ae75,Intel Core Ultra 7 265K,394.00,intel.com recommended customer price,2026-12-18
+f5b522d1-aeea-4809-ab0b-b57aec6ba58e,Intel Core Ultra 7 265KF,379.00,intel.com recommended customer price,2026-12-18
+d71a770f-6ff6-4174-97c8-d7995a70e339,Intel Core Ultra 9 285,609.00,intel.com recommended customer price,2026-12-18
+e2cf2532-8c57-4ec2-96fb-4aaa846c8ca6,Intel Core Ultra 9 285K,639.00,intel.com recommended customer price,2026-12-18
+6030a0b4-dc81-4bd6-bc2c-819e643f3a7d,Intel Core i3 14100,134.00,intel.com recommended customer price,2026-12-18
+9f7d0407-954b-492f-86cf-20f0c0150aed,Intel Core i3 14100F,109.00,intel.com recommended customer price,2026-12-18
+19fbd8f2-a226-4b83-9e5d-683db638d337,Intel Core i5 12400F,184.00,intel.com recommended customer price,2026-12-18
+c14d84a3-7c13-4611-a367-7e034693266f,Intel Core i5 12600K,318.00,intel.com recommended customer price,2026-12-18
+0800f2cd-ce39-4a64-b400-5d1e5d26e7cd,Intel Core i5 12600KF,290.00,intel.com recommended customer price,2026-12-18
+af402682-92b0-4c17-9228-19b9b5c6dcdd,Intel Core i5 14400,221.00,intel.com recommended customer price,2026-12-18
+0240f7db-68e5-4aac-9438-41d2f12ec15a,Intel Core i5 14400F,196.00,intel.com recommended customer price,2026-12-18
+e53fd77d-8083-4243-8739-a8ec2311b25a,Intel Core i5 14500,232.00,intel.com recommended customer price,2026-12-18
+61524df0-3c26-49c3-b7db-b056ad3d3028,Intel Core i5 14600K,319.00,intel.com recommended customer price,2026-12-18
+54157058-0ff5-4208-9466-5ce1e985ca7a,Intel Core i5 14600KF,294.00,intel.com recommended customer price,2026-12-18
+868feebe-9c5d-47c2-b0e9-4aa78708b574,Intel Core i7 12700,373.00,intel.com recommended customer price,2026-12-18
+82e101d8-9816-4a6e-9d5a-7090e6933eea,Intel Core i7 12700F,345.00,intel.com recommended customer price,2026-12-18
+41a8238b-049f-46db-a304-0c8ece1a8d73,Intel Core i7 12700K,450.00,intel.com recommended customer price,2026-12-18
+ef051311-c91d-425d-a91c-585ea31b63fd,Intel Core i7 12700KF,422.00,intel.com recommended customer price,2026-12-18
+4c755ff5-c35b-433b-a2fb-66e65d2ac68e,Intel Core i7 14700,384.00,intel.com recommended customer price,2026-12-18
+622e7110-ebf4-4040-93f6-5b37e82ff02e,Intel Core i7 14700K,409.00,intel.com recommended customer price,2026-12-18
+402c2508-a75c-4f4d-9d09-778349ae72bb,Intel Core i7 14700KF,384.00,intel.com recommended customer price,2026-12-18
+163d1e0a-ea5a-45d7-8c43-eaff7e78107b,Intel Core i9 14900,549.00,intel.com recommended customer price,2026-12-18
+e80823a0-6dd5-47d0-b69b-852e92acf964,Intel Core i9-14900K,589.00,intel.com recommended customer price,2026-12-18
+536e31d4-f1a4-4936-897a-8866bcfb01e6,Intel Core i9-14900KF,564.00,intel.com recommended customer price,2026-12-18

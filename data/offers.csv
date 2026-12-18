@@ -1,0 +1,736 @@
+part_id,category,country,store,price,currency,url,source,checked_on
+021d3b2e-8f92-48e0-b1fc-2dd7961fefca,case,US,Newegg,79.99,USD,https://pccase.live/cases/montech-air-903-max-mid-tower-black,Pricify,2026-12-06
+03aec929-39f5-43c7-8396-3de12002b795,case,US,Best Buy,79.99,USD,https://pccase.live/cases/nzxt-h7-flow-mid-tower-black,Pricify,2026-11-29
+05666e34-c785-476e-93e3-403b70448d3c,case,US,Newegg,39.99,USD,https://pccase.live/cases/thermaltake-versa-h17-mini-tower-black,Pricify,2026-12-06
+05f729df-576c-410a-9221-588ae691a1bc,case,US,Central Computers (in store),119.99,USD,https://pccase.live/cases/hyte-y40-mid-tower-white,Pricify,2026-12-06
+068c0005-7253-4a77-a06b-1a9c97a55688,case,US,Micro Center (in store),229.99,USD,https://pccase.live/cases/havn-bf-360-flow-mid-tower-black,Pricify,2026-12-06
+075432e5-2925-4078-a139-ee6335cc6360,case,US,Amazon,199.99,USD,https://pccase.live/cases/hyte-y70-dual-chamber-mid-tower-purple,Pricify,2026-12-13
+07b25123-acb4-43f6-bfc8-2bff8bae0772,case,US,Micro Center (in store),143.99,USD,https://pccase.live/cases/lian-li-lancool-iii-rgb-mid-tower-black,Pricify,2026-12-13
+07dbe228-5151-4bbb-9bb1-ba17a3e940c4,case,US,Micro Center (in store),121.59,USD,https://pccase.live/cases/fractal-design-north-momentum-edition-mid-tower-black,Pricify,2026-12-06
+09e6046c-0ac7-4af7-aab3-2c8ab6c838ac,case,US,Micro Center (in store),219.99,USD,https://pccase.live/cases/hyte-y70-dual-chamber-mid-tower-white,Pricify,2026-12-06
+0caedd51-ca9c-43a7-8f1c-d79ace9df282,case,US,Amazon,194.99,USD,https://pccase.live/cases/fractal-design-north-xl-mesh-mid-tower-black,Pricify,2026-12-13
+11264d2e-d889-49ea-b0c7-342f8040ab19,case,US,B&H Photo,37.99,USD,https://pccase.live/cases/fractal-design-core-1000-micro-mid-tower-black,Pricify,2026-11-29
+134db619-00cc-4f65-8301-9d17278407a2,case,US,Micro Center (in store),79.99,USD,https://pccase.live/cases/asus-prime-ap202-argb-mini-tower-black,Pricify,2026-12-13
+13890e42-7d80-43db-9ef8-4b65b9c13276,case,US,Micro Center (in store),79.99,USD,https://pccase.live/cases/montech-sky-3-rgb-mid-tower-white,Pricify,2026-12-13
+14790124-e637-43a5-b47d-4551dd07d040,case,US,B&H Photo,34.99,USD,https://pccase.live/cases/cooler-master-masterbox-q300l-mini-tower-black,Pricify,2026-12-13
+156ee5ba-6d49-45cc-b8ba-2ffce6b9323f,case,US,Newegg,114.99,USD,https://pccase.live/cases/asus-proart-pa401-wood-edition-mid-tower-black,Pricify,2026-12-06
+170ea77f-4033-4739-ab7a-78aec2c373cc,case,US,Amazon,84.99,USD,https://pccase.live/cases/fractal-design-pop-silent-solid-black,Pricify,2026-11-15
+18a08afb-dc9b-459a-8bf1-de148727e4d3,case,US,Newegg,94.99,USD,https://pccase.live/cases/corsair-frame-4000d-rs-argb-modular-mid-tower-white,Pricify,2026-12-13
+1c363f22-e0a3-4648-bbbb-580fd06e82ae,case,US,Amazon,74.95,USD,https://pccase.live/cases/fractal-design-pop-air-rgb-mid-tower-black,Pricify,2026-12-06
+1cfc5507-214e-4298-8b00-715b565030fe,case,US,Newegg,209.99,USD,https://pccase.live/cases/nzxt-black,Pricify,2026-12-13
+207c080b-fb44-4377-9cb2-2f3f10d8af4b,case,US,Micro Center (in store),131.99,USD,https://pccase.live/cases/fractal-design-meshify-3-mid-tower-black,Pricify,2026-11-15
+20c08ce0-599e-4053-8628-a5458bc33f82,case,US,Micro Center (in store),148.47,USD,https://pccase.live/cases/asus-rog-strix-helios-gx601-edition-rgb-for-atx-motherboards-mid-tower,Pricify,2026-11-15
+239bbf73-b1e0-4450-b5c1-6d5d13e7cc04,case,US,Central Computers (in store),69.99,USD,https://pccase.live/cases/lian-li-o11-vision-m-mini-tower-black,Pricify,2026-12-13
+253a5512-cfbb-4418-9d7c-fc8ace398562,case,US,Micro Center (in store),59.99,USD,https://pccase.live/cases/nzxt-white,Pricify,2026-12-13
+2786f0a9-0b2c-410a-84a4-446c68479872,case,US,Micro Center (in store),79.99,USD,https://pccase.live/cases/hyte-x50-mid-tower-white,Pricify,2026-12-13
+2c10b3c3-5de5-49f8-9ac8-50051e2b8d90,case,US,Newegg,94.99,USD,https://pccase.live/cases/asus-prime-ap202-argb-matx-mini-tower-white,Pricify,2026-11-22
+2da4df71-b3a3-412a-b67c-d30f84c77d91,case,US,Amazon,79.99,USD,https://pccase.live/cases/nzxt-h6-flow-rgb-compact-dual-chamber-airflow-mid-tower-white,Pricify,2026-12-13
+2fdafb20-cc9e-4796-a43b-f323d081cd6a,case,US,Micro Center (in store),129.99,USD,https://pccase.live/cases/darkflash-floatron-f1-mid-tower-white,Pricify,2026-11-29
+33b72e07-b3e0-41ce-8d60-791bca5c3add,case,US,Micro Center (in store),109.99,USD,https://pccase.live/cases/antec-c5-argb-mid-tower-white,Pricify,2026-12-13
+344c12d5-e34e-43f4-9436-f1c14d2e4bc7,case,US,Micro Center (in store),83.19,USD,https://pccase.live/cases/phanteks-evolv-x2-mid-tower-white,Pricify,2026-12-13
+346e977f-72ea-48ac-821e-a6d0779f54f0,case,US,B&H Photo,115.99,USD,https://pccase.live/cases/fractal-design-north-mesh-mid-tower-black,Pricify,2026-12-06
+378f8c62-749e-4059-89dc-e42481415b65,case,US,Micro Center (in store),53.75,USD,https://pccase.live/cases/lian-li-lancool-205-mesh-type-c-mid-tower-white,Pricify,2026-12-13
+3cf043a7-3fa1-41c9-a24c-0bbf3f4db1a7,case,US,Amazon,77.76,USD,https://pccase.live/cases/corsair-frame-4000d-modular-mid-tower-black,Pricify,2026-12-13
+406d60d8-bc33-4efd-adc3-16f5e767ff37,case,US,Micro Center (in store),69.99,USD,https://pccase.live/cases/montech-xr-mid-tower-black,Pricify,2026-11-15
+407abc4e-be29-4dc4-9830-6877830101bf,case,US,Micro Center (in store),109.99,USD,https://pccase.live/cases/nzxt-h9-flow-mid-tower-white,Pricify,2026-12-13
+4150389d-91c5-487d-907e-4bac34cb20a6,case,US,Micro Center (in store),59.99,USD,https://pccase.live/cases/lian-li-vector-v100-mid-tower-white,Pricify,2026-12-13
+42d93091-c824-480a-b77b-ce7be1628e4a,case,US,Newegg,89.99,USD,https://pccase.live/cases/montech-sky-3-rgb-mid-tower-black,Pricify,2026-12-13
+43b242ae-4f6f-4c6e-81b0-81068b9bee51,case,US,Micro Center (in store),71.99,USD,https://pccase.live/cases/montech-air-903-max-mid-tower-white,Pricify,2026-11-22
+4cd9c81c-7be6-468f-a5c1-4ada434bee8f,case,US,Micro Center (in store),159.99,USD,https://pccase.live/cases/fractal-design-torrent-rgb-mid-tower-black,Pricify,2026-12-06
+4e412697-ee36-43c5-85df-41144c3c926d,case,US,Micro Center (in store),47.99,USD,https://pccase.live/cases/cooler-master-n200-mini-tower-black,Pricify,2026-11-29
+517f12f3-4679-4d13-8832-0fcd2c2a40ea,case,US,Amazon,336.69,USD,https://pccase.live/cases/hyte-y70-touch-infinite-modern-aesthetic-mid-tower-black,Pricify,2026-12-13
+51c2e82d-01c1-47b9-9c6d-5798a19ff6bd,case,US,Central Computers (in store),99.99,USD,https://pccase.live/cases/tryx-flova-f50-mid-tower-pink,Pricify,2026-12-06
+54d48e39-7a87-495a-9d11-b07c27477342,case,US,Micro Center (in store),69.99,USD,https://pccase.live/cases/asus-ap201-type-c-airflow-focused-black,Pricify,2026-12-13
+553db8f9-88ec-4f0c-87e2-f3a56e135d09,case,US,Newegg,199.99,USD,https://pccase.live/cases/nzxt-mid-tower-white,Pricify,2026-12-06
+55b94e26-2495-4727-acff-6ac025396bcd,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/nzxt-h6-compact-dual-chamber-mid-tower-black,Pricify,2026-11-22
+56891729-857b-4606-a555-923b4ed32ec3,case,US,Newegg,112.99,USD,https://pccase.live/cases/thermaltake-tr100-white,Pricify,2026-12-06
+578f17ba-62da-433b-a256-f8f176698d9e,case,US,Micro Center (in store),49.99,USD,https://pccase.live/cases/phanteks-eclipse-g370a-mid-tower-black,Pricify,2026-12-13
+5b063ce6-a082-48eb-88b8-c99903a0f27d,case,US,Micro Center (in store),127.99,USD,https://pccase.live/cases/fractal-design-north-xl-mid-tower-white,Pricify,2026-12-13
+5f201cbc-8c4d-444c-9430-28df2fa8f063,case,US,Newegg,173.99,USD,https://pccase.live/cases/corsair-frame-4500x-rs-r-argb-mid-tower-white,Pricify,2026-12-13
+5fc58216-210d-4488-911b-9120758134d5,case,US,Newegg,129.99,USD,https://pccase.live/cases/nzxt-cm-h92fw-r1-mid-tower-white,Pricify,2026-12-13
+612bc906-2334-42d5-8477-60cccb76a841,case,US,Amazon,119.99,USD,https://pccase.live/cases/lian-li-o11-vision-compact-mid-tower-white,Pricify,2026-12-06
+61c52c6c-d9d6-4b60-99a6-60e6c581cd2a,case,US,Newegg,99.99,USD,https://pccase.live/cases/lian-li-o11-dynamic-v2-flow-mid-tower-white,Pricify,2026-12-06
+6840daa1-a58e-425d-99c6-96009bec9a9c,case,US,Micro Center (in store),111.99,USD,https://pccase.live/cases/fractal-design-meshify-2-flexible-light-tinted-tempered-glass-window-mid-tower-black,Pricify,2026-12-06
+68e63b0e-7ce6-4660-84c5-ef9ee8fb7f88,case,US,Newegg,59.99,USD,https://pccase.live/cases/nzxt-h5-flow-mid-tower-black,Pricify,2026-11-29
+6b734e18-04e6-4256-a58d-7c9b9458a9fe,case,US,Amazon,179.99,USD,https://pccase.live/cases/nzxt-h6-rgb-white,Pricify,2026-12-13
+6c22ae17-5c8d-42bd-ab77-07935a29e066,case,US,Micro Center (in store),135.99,USD,https://pccase.live/cases/arctic-xtender-full-tower-white,Pricify,2026-11-15
+6d429a88-4360-4754-98b0-fdbe80a6d134,case,US,Central Computers (in store),124.99,USD,https://pccase.live/cases/lian-li-lancool-217-mid-tower-white,Pricify,2026-12-13
+6f487472-6724-4c77-97d7-bd05fd735055,case,US,Micro Center (in store),169.99,USD,https://pccase.live/cases/silverstone-seta-h2-full-tower-black,Pricify,2026-12-13
+70062a25-ec6b-413e-961a-5cdc04714250,case,US,Micro Center (in store),489.99,USD,https://pccase.live/cases/silverstone-rm52-5u-server-black,Pricify,2026-12-13
+73ae628d-0d71-4332-af5d-638b659cee50,case,US,Amazon,115.99,USD,https://pccase.live/cases/fractal-design-north-mid-tower-black,Pricify,2026-12-06
+7453d50f-f6f1-4400-9a50-174d8346eef7,case,US,Micro Center (in store),59.99,USD,https://pccase.live/cases/lian-li-vector-v100-mid-tower-black-2,Pricify,2026-12-13
+7bb1e700-ef2c-47f7-abd9-6e560053ee30,case,US,Amazon,205.99,USD,https://pccase.live/cases/fractal-design-meshify-3-xl-ambience-pro-rgb-tg-light-tint-full-tower-black,Pricify,2026-12-06
+7c3451cf-80fc-4040-a23a-a83bdb494606,case,US,Newegg,69.99,USD,https://pccase.live/cases/corsair-the-corsair-3200d-rs-argb-is-a-spacious-and-fully-loaded-mid-tower-black,Pricify,2026-12-13
+7c942cc1-e1db-4143-935b-fb7534aca62b,case,US,Micro Center (in store),489.99,USD,https://pccase.live/cases/asus-rog-hyperion-gr701-full-tower-black,Pricify,2026-11-29
+7dfc704c-2e06-4fd6-9238-b43f5fb47f10,case,US,Micro Center (in store),61.43,USD,https://pccase.live/cases/montech-hs02-pro-mid-tower-white,Pricify,2026-11-15
+7e30d688-d0fa-4df1-9eb3-6dbd75cc2cd4,case,US,Micro Center (in store),119.99,USD,https://pccase.live/cases/thermaltake-tr100-black,Pricify,2026-12-06
+825fc1d4-62b4-4da5-95b3-a01e97dfb2ab,case,US,Micro Center (in store),149.99,USD,https://pccase.live/cases/nzxt-h9-flow-rgb-mid-tower-black,Pricify,2026-12-13
+832f2343-4805-44e6-bc3d-d3b52c92d67a,case,US,Central Computers (in store),69.99,USD,https://pccase.live/cases/lian-li-v100-mid-tower-black,Pricify,2026-12-13
+86816bd7-32e5-4493-a219-c70e72d4dec6,case,US,Micro Center (in store),74.99,USD,https://pccase.live/cases/montech-tg3-mid-tower-black,Pricify,2026-12-13
+8dd4c992-e54a-4f14-a9a2-31b282bb3879,case,US,Micro Center (in store),53.24,USD,https://pccase.live/cases/montech-king-45-pro-mid-tower-white,Pricify,2026-11-22
+92bb80d9-de16-48b0-b767-7040e7909285,case,US,Micro Center (in store),49.99,USD,https://pccase.live/cases/thermaltake-v100-mid-tower-black,Pricify,2026-12-06
+934a7eb3-999c-4448-a6b2-7e26973fc7af,case,US,Micro Center (in store),54.99,USD,https://pccase.live/cases/thermaltake-versa-h18-mini-tower-black,Pricify,2026-12-13
+93dd6a43-16c1-4d7c-94ac-1fc8886694cb,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/fractal-design-pop-xl-air-rgb-full-tower-black,Pricify,2026-12-06
+9469ee8d-121b-4dd9-87ba-40858b67f5cd,case,US,Micro Center (in store),99.99,USD,https://pccase.live/cases/nzxt-h9-flow-mid-tower-black,Pricify,2026-12-06
+95af7ccd-f5cd-4b4a-875d-8a59b0d82e62,case,US,Amazon,179.99,USD,https://pccase.live/cases/nzxt-h6-rgb-black,Pricify,2026-12-13
+96c9c755-93db-49b5-8d4c-e3c5a9dcf77c,case,US,Micro Center (in store),84.99,USD,https://pccase.live/cases/lian-li-vector-v150-rgb-mid-tower-black,Pricify,2026-12-13
+9b6db8d9-498b-4c27-90fb-f23aae1fdfe7,case,US,Micro Center (in store),169.99,USD,https://pccase.live/cases/corsair-air-5400-rs-r-argb-triple-chamber-case-black-mid-tower-black,Pricify,2026-12-06
+9b794a26-bde0-476e-81fe-ca80cae11738,case,US,Micro Center (in store),79.99,USD,https://pccase.live/cases/hyte-x50-mid-tower-black,Pricify,2026-12-13
+9c30d2da-044b-4c32-8fd9-08c5cf4f5e89,case,US,Newegg,99.99,USD,https://pccase.live/cases/antec-c5-argb-mid-tower-black,Pricify,2026-11-29
+9c8c81ca-46c9-42c3-bf8a-21baf2025b34,case,US,Micro Center (in store),184.99,USD,https://pccase.live/cases/thermaltake-the-600-mid-tower-green,Pricify,2026-11-22
+9e0ace8b-d811-41d8-a4d1-7668000ac132,case,US,Micro Center (in store),117.75,USD,https://pccase.live/cases/hyte-y60-modern-aesthetic-dual-chamber-mid-tower-black,Pricify,2026-11-15
+9e805e3e-f5d6-40f3-9e67-4b931b9bff03,case,US,Amazon,145.99,USD,https://pccase.live/cases/fractal-design-north-xl-full-tower-black,Pricify,2026-12-06
+a00aa6fd-61a1-41a7-a259-debd7cdb7cf4,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/lian-li-a3-mid-tower-white-2,Pricify,2026-12-06
+a06224d2-2d41-482b-a9ef-81f1750dc793,case,US,Newegg,94.99,USD,https://pccase.live/cases/antec-flux-rear-mid-tower-black,Pricify,2026-12-06
+a36839c5-28a4-43e0-9172-8980f7794252,case,US,Newegg,149.99,USD,https://pccase.live/cases/antec-flux-pro-full-tower-black-2,Pricify,2026-12-13
+a62a5e38-cad7-42bd-a536-dc2bbea18eed,case,US,Amazon,185.57,USD,https://pccase.live/cases/silverstone-cs-seh1b-g,Pricify,2026-12-06
+a765f595-298e-4a6d-82ec-0fe73e9e382d,case,US,Micro Center (in store),99.99,USD,https://pccase.live/cases/thermaltake-view-380-argb-mid-tower-pink,Pricify,2026-12-06
+a81168bc-869f-4ada-81aa-60f75de27b6a,case,US,Central Computers (in store),164.99,USD,https://pccase.live/cases/lian-li-o11d-evo-rgb-mid-tower-white,Pricify,2026-12-06
+a94dbf7d-13a8-4454-8dd2-8570bb1bc56c,case,US,Amazon,86.68,USD,https://pccase.live/cases/tryx-flova-f50-mid-tower-white,Pricify,2026-12-13
+abd24b5b-e507-4dec-b472-369f9333a401,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/corsair-frame-4000d-rs-argb-modular-mid-tower-black,Pricify,2026-12-13
+ae955c83-194c-43bb-97f3-f88d648845a5,case,US,B&H Photo,44.99,USD,https://pccase.live/cases/fractal-design-focus-g-acrylic-window-mid-tower-black,Pricify,2026-12-06
+aef535d3-c0c1-4b92-8a72-72a784575b61,case,US,Micro Center (in store),51.19,USD,https://pccase.live/cases/cooler-master-haf-500-mid-tower-white,Pricify,2026-11-15
+b1e0b4f0-0522-443b-94a2-309f67623bb7,case,US,Amazon,69.99,USD,https://pccase.live/cases/nzxt-h6-flow-mid-tower-white,Pricify,2026-12-13
+b2b6cd4d-9f56-4e16-b82d-766b0cfa0b56,case,US,Micro Center (in store),143.35,USD,https://pccase.live/cases/asus-rog-strix-helios-gx601-rgb-mid-tower-black,Pricify,2026-11-15
+b4d77dab-cb42-4348-8206-e4fd473e34ca,case,US,Central Computers (in store),119.99,USD,https://pccase.live/cases/lian-li-o11-vision-compact-mid-tower-black,Pricify,2026-12-06
+b5020a0f-1b6d-41df-acb0-f3c95c959600,case,US,Micro Center (in store),59.99,USD,https://pccase.live/cases/nzxt-h-series-h5-flow-2024-edition-all-color-mid-tower-white,Pricify,2026-12-13
+b7088bfb-479e-461c-a078-844329526224,case,US,Amazon,79.99,USD,https://pccase.live/cases/lian-li-vector-v100r-rgb-mid-tower-white,Pricify,2026-12-13
+ba558c23-404d-474a-bd70-0dd37565f2e5,case,US,Micro Center (in store),189.99,USD,https://pccase.live/cases/corsair-frame-5000d-rs-argb-mid-tower-black,Pricify,2026-12-06
+bd591f2c-5798-48f1-a823-2ce56ab00a8a,case,US,Amazon,74.99,USD,https://pccase.live/cases/fractal-design-pop-2-air-rgb-mid-tower-black,Pricify,2026-12-06
+bd74c68b-337a-4aa3-acb1-a89a4ea6ef1c,case,US,Micro Center (in store),169.99,USD,https://pccase.live/cases/corsair-air-5400-rs-r-argb-mid-tower-white,Pricify,2026-11-29
+be1c2655-d6a2-4324-a862-bf9dde547b71,case,US,Amazon,115.99,USD,https://pccase.live/cases/fractal-design-meshify-3-matx-mid-tower-white,Pricify,2026-12-06
+be92a03c-54d4-40fa-970a-f07e3fbe20e4,case,US,Micro Center (in store),63.99,USD,https://pccase.live/cases/montech-xr-wood-mid-tower-black,Pricify,2026-12-06
+beae551e-4448-424a-aa61-506b713fd3c0,case,US,Micro Center (in store),154.99,USD,https://pccase.live/cases/fractal-design-ridge-slim-small-form-factor-console-sff-black,Pricify,2026-11-22
+beb391fc-87f7-4ac9-9aaf-07820a4211b2,case,US,Newegg,89.99,USD,https://pccase.live/cases/lian-li-a3-mini-tower-black,Pricify,2026-12-06
+bedbe22d-a467-4cbd-8fdd-e961d4b1ac01,case,US,Micro Center (in store),135.99,USD,https://pccase.live/cases/havn-hs-420-dual-chamber-mid-tower-white,Pricify,2026-11-15
+bfe1ab6b-ad4e-4dd1-b2a2-ef71814cee33,case,US,Newegg,159.99,USD,https://pccase.live/cases/thermaltake-cte-e550-tg-matcha-green-case-3-tempered-glass-panels-hidden-connector-motherboard-support-three-way-vga,Pricify,2026-12-06
+c039163b-f5f6-4802-91f7-a01aed59d7de,case,US,Micro Center (in store),66.55,USD,https://pccase.live/cases/lian-li-lancool-216-rgb-mid-tower-white,Pricify,2026-11-15
+c0b0a371-7237-4b22-868d-00f633dc1aa0,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/lian-li-lancool-207-mid-tower-white,Pricify,2026-12-13
+c1579dc3-ac6e-4051-978e-69095fe652be,case,US,Micro Center (in store),199.99,USD,https://pccase.live/cases/havn-hs-420-dual-chamber-mid-tower-black,Pricify,2026-11-15
+c1bc8e7a-3bd8-4998-8680-76754d9f8b68,case,US,Amazon,159.99,USD,https://pccase.live/cases/thermaltake-600-hydrangea-blue-case-3-tempered-glass-panels-hidden-connector-motherboard-support-rotational-pci-e-slo,Pricify,2026-12-13
+c52cfc0e-3f98-4390-99de-2071369a2dcf,case,US,Micro Center (in store),179.99,USD,https://pccase.live/cases/phanteks-enthoo-pro-ii-server-edition-full-tower-black,Pricify,2026-12-13
+c9b4b3e5-c3b5-4ea6-8101-e6ffcf60c56d,case,US,Newegg,99.99,USD,https://pccase.live/cases/lian-li-o11-dynamic-v2-flow-mid-tower-black,Pricify,2026-12-13
+ccf9bb63-b7a8-4123-8bc6-b7e8e118ff66,case,US,Newegg,171.99,USD,https://pccase.live/cases/thermaltake-600-tower-2x140mm-ct-fans-included-420mm-radiator-support-400mm-gpu-clearance-hidden-connector-support-4,Pricify,2026-12-13
+d0bfd715-d436-4e52-ae4e-883ff71969fa,case,US,Newegg,129.99,USD,https://pccase.live/cases/thermaltake-300-matcha-green-desktop,Pricify,2026-12-06
+d1c4ea4c-7e63-4086-951c-2a28ee297da7,case,US,Best Buy,89.99,USD,https://pccase.live/cases/nzxt-h6-flow-mid-tower-black,Pricify,2026-12-13
+d23ab807-5629-412e-b2c3-4b47d404a8a9,case,US,Central Computers (in store),199.99,USD,https://pccase.live/cases/fractal-design-north-xl-momentum-edition-full-tower-black,Pricify,2026-12-13
+db5eef87-ad33-4a71-8157-72fb8bb457c6,case,US,Micro Center (in store),99.99,USD,https://pccase.live/cases/fractal-design-epoch-mid-tower-black-2,Pricify,2026-12-13
+db89804c-72a0-4580-8efc-5cb103c6545d,case,US,Micro Center (in store),40.95,USD,https://pccase.live/cases/gamdias-atlas-m1-rgb-mid-tower-black,Pricify,2026-11-15
+dba3e7c4-de30-4cc8-b4f2-fba7656e368c,case,US,Micro Center (in store),151.99,USD,https://pccase.live/cases/arctic-xtender-vg-full-tower-black,Pricify,2026-11-15
+dcd9c5c2-5dd3-49f1-adc4-4b80c6ce989e,case,US,Newegg,119.99,USD,https://pccase.live/cases/lian-li-lancool-217-mid-tower-black,Pricify,2026-12-13
+e03be251-5a74-457d-b5bb-c66a3889ee03,case,US,Central Computers (in store),69.99,USD,https://pccase.live/cases/montech-xr-mid-tower-white,Pricify,2026-12-13
+e19f2f10-a072-4360-b592-14c1edf6c49f,case,US,Micro Center (in store),124.99,USD,https://pccase.live/cases/fractal-design-north-mid-tower-chalk-white-2,Pricify,2026-12-06
+e25cf31b-4b91-4f29-95e4-3f2c13aec163,case,US,Central Computers (in store),159.99,USD,https://pccase.live/cases/fractal-design-torrent-compact-rgb-tg-light-tempered-glass-high-airflow-mid-tower-black,Pricify,2026-11-15
+e519477a-b9ff-42f0-833a-21db0890e33a,case,US,Amazon,84.99,USD,https://pccase.live/cases/corsair-frame-4000d-rs-3x-corsair-rs-fans-mid-tower-black,Pricify,2026-12-06
+e62dbe85-f665-4aa4-a6a0-19da7d0256da,case,US,Amazon,194.99,USD,https://pccase.live/cases/hyte-y70-dual-chamber-mid-tower-pink,Pricify,2026-12-13
+e8095991-c8ad-4ff6-9015-d6234ff0a40e,case,US,Micro Center (in store),229.99,USD,https://pccase.live/cases/fractal-design-define-7-xl-brushed-aluminum-steel-silent-modular-full-tower-black,Pricify,2026-12-13
+f03ce1c0-1a13-48c0-85ab-6ac24d28abb7,case,US,B&H Photo,249.9,USD,https://pccase.live/cases/be-quiet-be-quiet-light-base-900-fx-full-tower-black,Pricify,2026-12-13
+f1ff1ac2-32d9-4169-8b2e-6d6fcb744b35,case,US,Micro Center (in store),59.99,USD,https://pccase.live/cases/nzxt-h-series-h5-flow-2024-rgb-edition-all-color-mid-tower-white,Pricify,2026-12-06
+f2886d2d-b629-4f1f-b14e-19698f75a95b,case,US,Micro Center (in store),89.99,USD,https://pccase.live/cases/lian-li-o11-dynamic-v2-mid-tower-black,Pricify,2026-12-13
+f31c64da-2d80-4f21-bdbb-fdfdc9b84137,case,US,Newegg,169.99,USD,https://pccase.live/cases/thermaltake-600-case-3-tempered-glass-panels-hidden-connector-motherboard-support-rotational-pci-e-slots-mid-tower-b,Pricify,2026-12-06
+f71318da-b9dd-4800-954c-076c56958762,case,US,Micro Center (in store),107.99,USD,https://pccase.live/cases/nzxt-h6-flow-rgb-mid-tower-black,Pricify,2026-11-15
+f71f2014-0377-4d06-9d1d-0a4aa1aa94d6,case,US,Central Computers (in store),79.99,USD,https://pccase.live/cases/lian-li-lancool-207-mid-tower-black,Pricify,2026-12-13
+f73a23ba-e91a-4d80-ab50-422abe6b2a05,case,US,Micro Center (in store),69.99,USD,https://pccase.live/cases/nzxt-h-series-h5-flow-2024-rgb-edition-all-color-mid-tower-black,Pricify,2026-12-06
+f9f1cc90-f28a-4d3c-b98b-45b03037008e,case,US,Newegg,99.99,USD,https://pccase.live/cases/thermaltake-300-hydrangea-blue-desktop,Pricify,2026-12-13
+f9f2fb67-f6a0-4fae-979e-d9eef0a89d7b,case,US,Newegg,149.99,USD,https://pccase.live/cases/corsair-frame-4500x-rs-r-argb-mid-tower-black,Pricify,2026-12-13
+fb53c01d-36be-4892-a4b9-663e6183bc43,case,US,Amazon,237.99,USD,https://pccase.live/cases/asus-proart-pa602-mid-tower-black,Pricify,2026-12-13
+fcde0de1-45eb-4863-8d57-a7ea75aa6d86,case,US,Micro Center (in store),319.99,USD,https://pccase.live/cases/cooler-master-haf-700-evo-full-tower-black,Pricify,2026-11-15
+fcfeefc8-e47c-439f-884b-c4fdef95db01,case,US,Micro Center (in store),115.19,USD,https://pccase.live/cases/msi-pano-130r-mid-tower-red,Pricify,2026-11-15
+ff32dbfa-7f0c-4d9a-932a-623865acd25c,case,US,Micro Center (in store),39.31,USD,https://pccase.live/cases/montech-king-15-pro-mid-tower-white,Pricify,2026-11-29
+0240f7db-68e5-4aac-9438-41d2f12ec15a,cpu,US,B&H Photo,149.99,USD,https://cpu.live/cpus/intel-core-i5-14400f,Pricify,2026-12-06
+045802be-240a-4bce-9e67-2722f885e671,cpu,US,Amazon,606.65,USD,https://cpu.live/cpus/intel-core-i9-13900k,Pricify,2026-11-15
+09086e21-4979-41ba-a451-3f8bb1c9cc55,cpu,US,Micro Center (in store),239.99,USD,https://cpu.live/cpus/amd-ryzen-7-9700x,Pricify,2026-12-13
+1292d93d-417f-4ec6-b84f-21be2d85b2b2,cpu,US,Amazon,543.98,USD,https://cpu.live/cpus/intel-core-i9-14900f,Pricify,2026-12-13
+163d1e0a-ea5a-45d7-8c43-eaff7e78107b,cpu,US,Micro Center (in store),549.99,USD,https://cpu.live/cpus/intel-core-i9-14900,Pricify,2026-12-13
+24b3997b-1de2-42f5-a680-07818370a0da,cpu,US,Micro Center (in store),299.99,USD,https://cpu.live/cpus/amd-ryzen-7-7700x3d,Pricify,2026-12-13
+2a6bfb8f-72ee-4a6b-9f03-a6b92c6893b5,cpu,US,Amazon,129.99,USD,https://cpu.live/cpus/intel-core-ultra-5-225f,Pricify,2026-12-13
+3796bb7f-b124-4628-9592-cb2b3bf47e08,cpu,US,Amazon,144.37,USD,https://cpu.live/cpus/amd-ryzen-5-5600x-2,Pricify,2026-12-06
+402c2508-a75c-4f4d-9d09-778349ae72bb,cpu,US,Amazon,299.99,USD,https://cpu.live/cpus/intel-core-i7-14700kf,Pricify,2026-12-13
+41a8238b-049f-46db-a304-0c8ece1a8d73,cpu,US,Newegg,276.56,USD,https://cpu.live/cpus/intel-core-i7-12700k,Pricify,2026-12-13
+42bf3737-1201-40d1-bfd8-7bf606507deb,cpu,US,Micro Center (in store),149.99,USD,https://cpu.live/cpus/intel-core-ultra-5-250k-plus,Pricify,2026-12-13
+4c755ff5-c35b-433b-a2fb-66e65d2ac68e,cpu,US,Newegg,344.99,USD,https://cpu.live/cpus/intel-core-i7-14700,Pricify,2026-12-13
+4dcfffec-423b-4052-8aca-db6c0f84bb43,cpu,US,Micro Center (in store),329.99,USD,https://cpu.live/cpus/amd-ryzen-7-7800x3d,Pricify,2026-12-13
+4fb54223-132b-42ac-b668-4be50bb6df71,cpu,US,Micro Center (in store),549.99,USD,https://cpu.live/cpus/amd-ryzen-9-7950x3d,Pricify,2026-11-22
+536e31d4-f1a4-4936-897a-8866bcfb01e6,cpu,US,Amazon,409.99,USD,https://cpu.live/cpus/intel-core-i9-14900kf,Pricify,2026-12-13
+54157058-0ff5-4208-9466-5ce1e985ca7a,cpu,US,Amazon,228.98,USD,https://cpu.live/cpus/intel-core-i5-14600kf,Pricify,2026-12-13
+561fd78d-c0ca-4619-a942-92eacf4bfccf,cpu,US,Amazon,83.67,USD,https://cpu.live/cpus/amd-ryzen-3-4100,Pricify,2026-11-22
+6030a0b4-dc81-4bd6-bc2c-819e643f3a7d,cpu,US,Newegg,119.99,USD,https://cpu.live/cpus/intel-core-i3-14100,Pricify,2026-12-13
+60a8ba0d-d6a5-4e84-89df-a5ca2a8915c9,cpu,US,Newegg,239.0,USD,https://cpu.live/cpus/amd-ryzen-7-7700x,Pricify,2026-12-13
+61524df0-3c26-49c3-b7db-b056ad3d3028,cpu,US,Newegg,244.99,USD,https://cpu.live/cpus/intel-core-i5-14600k,Pricify,2026-12-13
+622e7110-ebf4-4040-93f6-5b37e82ff02e,cpu,US,Amazon,309.98,USD,https://cpu.live/cpus/intel-core-i7-14700k,Pricify,2026-12-13
+63f23f26-d52c-4e3c-be6e-0d25163cff59,cpu,US,Micro Center (in store),399.99,USD,https://cpu.live/cpus/amd-ryzen-9-7950x,Pricify,2026-11-22
+6ac6af9c-ce11-4466-bdc2-781547645907,cpu,US,Central Computers (in store),159.99,USD,https://cpu.live/cpus/intel-core-ultra-5-245kf,Pricify,2026-11-22
+6c6e1256-9fe2-4499-9e75-f0e4b09b169c,cpu,US,Amazon,662.94,USD,https://cpu.live/cpus/intel-core-i9-13900ks,Pricify,2026-12-06
+6d3271f1-8116-48cc-906b-f0faa1f6313d,cpu,US,Amazon,276.34,USD,https://cpu.live/cpus/intel-core-ultra-5-235,Pricify,2026-12-13
+7ab840c3-8c52-4ced-a65c-7b0922ca479e,cpu,US,Micro Center (in store),379.99,USD,https://cpu.live/cpus/amd-ryzen-7-9800x3d,Pricify,2026-12-13
+7cbf59b4-fe0b-4941-8d69-51bb87d8fe51,cpu,US,Micro Center (in store),169.99,USD,https://cpu.live/cpus/intel-core-ultra-5-245k,Pricify,2026-12-13
+80eb4799-e845-4499-b4d2-6fdc253d9a48,cpu,US,Micro Center (in store),429.99,USD,https://cpu.live/cpus/intel-core-i9-14900ks,Pricify,2026-12-13
+850de815-7c76-48e5-8097-a009109be14b,cpu,US,Micro Center (in store),199.99,USD,https://cpu.live/cpus/amd-ryzen-5-7600x3d,Pricify,2026-12-13
+868feebe-9c5d-47c2-b0e9-4aa78708b574,cpu,US,Newegg,336.5,USD,https://cpu.live/cpus/intel-core-i7-12700,Pricify,2026-11-29
+8a75e218-1c37-4639-9945-59d320271ffc,cpu,US,Amazon,329.99,USD,https://cpu.live/cpus/intel-core-i9-12900kf,Pricify,2026-12-13
+8fcefb4e-6fa9-4b70-8fa7-5679a9e15e9c,cpu,US,Micro Center (in store),399.99,USD,https://cpu.live/cpus/amd-ryzen-9-9900x3d-4,Pricify,2026-12-13
+954f813a-ea12-440d-9159-854a65bcbde3,cpu,US,Amazon,369.99,USD,https://cpu.live/cpus/intel-core-ultra-7-265,Pricify,2026-12-13
+99464443-aee0-4b34-bb27-dc7e2594943c,cpu,US,Micro Center (in store),269.99,USD,https://cpu.live/cpus/amd-ryzen-9-5900xt,Pricify,2026-12-13
+9b2f142a-6a8f-46bd-a0aa-4b842a20fa18,cpu,US,Micro Center (in store),279.99,USD,https://cpu.live/cpus/intel-core-ultra-7-270k-plus,Pricify,2026-12-13
+9f7d0407-954b-492f-86cf-20f0c0150aed,cpu,US,Amazon,94.98,USD,https://cpu.live/cpus/intel-core-i3-14100f,Pricify,2026-12-13
+a0415d5e-2c30-4133-873e-92a5f37ae9da,cpu,US,Micro Center (in store),139.99,USD,https://cpu.live/cpus/intel-core-ultra-5-250kf-plus,Pricify,2026-12-13
+a0535313-5457-4b3a-8ff3-a7550e458406,cpu,US,Amazon,385.48,USD,https://cpu.live/cpus/intel-core-i9-12900k,Pricify,2026-12-13
+a8cd0239-10f5-4e57-be79-c3540e17cafc,cpu,US,Micro Center (in store),179.99,USD,https://cpu.live/cpus/amd-ryzen-5-5600x3d,Pricify,2026-12-13
+ab2ec942-57d3-436a-b041-30103c882842,cpu,US,Micro Center (in store),263.99,USD,https://cpu.live/cpus/amd-ryzen-7-7700,Pricify,2026-12-06
+ac833b07-53eb-4d59-8be5-bcd20ad26e79,cpu,US,B&H Photo,183.99,USD,https://cpu.live/cpus/amd-ryzen-5-8600g,Pricify,2026-12-13
+af402682-92b0-4c17-9228-19b9b5c6dcdd,cpu,US,B&H Photo,169.98,USD,https://cpu.live/cpus/intel-core-i5-14400,Pricify,2026-12-13
+af8ed8d9-6678-4f1b-a6f1-1e0a75821f57,cpu,US,Central Computers (in store),249.99,USD,https://cpu.live/cpus/amd-ryzen-7-5800xt,Pricify,2026-12-06
+b6f5b046-0856-4ef3-9689-5d75ddc92608,cpu,US,Micro Center (in store),309.99,USD,https://cpu.live/cpus/amd-ryzen-9-9900x,Pricify,2026-12-13
+b7d6999e-97a3-4ca1-b9d4-f266e4d60135,cpu,US,Micro Center (in store),129.99,USD,https://cpu.live/cpus/amd-ryzen-5-8400f-phoenix-am5,Pricify,2026-11-22
+bf36a706-491a-45e8-ba4a-8529d3ef91e9,cpu,US,Micro Center (in store),79.99,USD,https://cpu.live/cpus/amd-ryzen-5-5500,Pricify,2026-12-13
+c2900762-11b6-49bc-a728-566b56db3638,cpu,US,Amazon,304.97,USD,https://cpu.live/cpus/intel-core-i7-14700f,Pricify,2026-12-13
+cbbbe76c-fdcf-49bf-8aa9-f04962e659f3,cpu,US,Newegg,159.99,USD,https://cpu.live/cpus/intel-core-ultra-5-225,Pricify,2026-12-13
+cc0a0e08-bc25-4539-af92-952cced58623,cpu,US,Micro Center (in store),159.99,USD,https://cpu.live/cpus/amd-ryzen-5-9600x,Pricify,2026-12-13
+cf33502b-5930-4faa-b387-835d0c65efc1,cpu,US,Micro Center (in store),559.99,USD,https://cpu.live/cpus/amd-ryzen-9-9950x3d,Pricify,2026-12-13
+d71a770f-6ff6-4174-97c8-d7995a70e339,cpu,US,Newegg,639.99,USD,https://cpu.live/cpus/intel-core-ultra-9-285,Pricify,2026-11-29
+e2cf2532-8c57-4ec2-96fb-4aaa846c8ca6,cpu,US,Micro Center (in store),469.99,USD,https://cpu.live/cpus/intel-core-ultra-9-285k,Pricify,2026-12-13
+e4a66aac-5c74-4833-958d-32719b9ad077,cpu,US,Micro Center (in store),419.99,USD,https://cpu.live/cpus/amd-ryzen-7-9850x3d,Pricify,2026-12-13
+e53fd77d-8083-4243-8739-a8ec2311b25a,cpu,US,Amazon,247.97,USD,https://cpu.live/cpus/intel-core-i5-14500,Pricify,2026-12-13
+e80823a0-6dd5-47d0-b69b-852e92acf964,cpu,US,Micro Center (in store),399.99,USD,https://cpu.live/cpus/intel-core-i9-14900k,Pricify,2026-12-13
+e88d12fe-6384-4d97-befc-3a0ec16a9e5b,cpu,US,Newegg,189.0,USD,https://cpu.live/cpus/amd-ryzen-7-5700x,Pricify,2026-12-13
+e88eb56d-8a6b-44d4-87c4-7846f12dbe0b,cpu,US,Amazon,799.0,USD,https://cpu.live/cpus/amd-ryzen-9-9950x3d2-dual-edition,Pricify,2026-12-13
+eda463d1-d4b6-4f1a-96dd-0416efe84381,cpu,US,Newegg,319.0,USD,https://cpu.live/cpus/amd-ryzen-9-7900x,Pricify,2026-12-13
+ee2ac384-a2d9-4324-88af-d4765e604bcf,cpu,US,Micro Center (in store),479.99,USD,https://cpu.live/cpus/amd-ryzen-9-9950x,Pricify,2026-12-13
+ef051311-c91d-425d-a91c-585ea31b63fd,cpu,US,Amazon,276.73,USD,https://cpu.live/cpus/intel-core-i7-12700kf,Pricify,2026-12-13
+f5b522d1-aeea-4809-ab0b-b57aec6ba58e,cpu,US,Micro Center (in store),269.99,USD,https://cpu.live/cpus/intel-core-ultra-7-265kf,Pricify,2026-12-13
+fe2cf1aa-c66e-43ec-a55b-997584228dd1,cpu,US,Micro Center (in store),139.99,USD,https://cpu.live/cpus/amd-ryzen-5-7600x,Pricify,2026-12-13
+00890b77-f531-4d1e-8f5e-0de1dfd7755e,gpu,US,Newegg,779.99,USD,https://vga.live/cards/asus-prime-radeon-rx-9070-gre-evo-oc-edition-12gb-gddr6,Pricify,2026-12-13
+00a6ff1a-2153-48a0-8107-dd20fc6cfd95,gpu,US,Micro Center (in store),1249.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9070-xt-quicksilver-white-triple-fan-16gb-gddr6,Pricify,2026-12-13
+00aa8a90-e101-4068-889c-98e6957fb178,gpu,US,Micro Center (in store),1049.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-shadow-2x-oc-dual-fan-12gb-gddr7,Pricify,2026-12-13
+00abd169-5b63-46e9-b72c-7900318a82fe,gpu,US,Newegg,759.99,USD,https://vga.live/cards/gigabyte-amd-radeon-rx-9060-xt-gaming-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+0141b555-a90c-449b-b4d0-c2606cda12b3,gpu,US,B&H Photo,999.0,USD,https://vga.live/cards/amd-radeon-pro-w7700,Pricify,2026-12-13
+04a8d331-fe39-4eb6-a299-4251ff1864f8,gpu,US,Micro Center (in store),469.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9060-xt-swift-white-overclocked-dual-fan-8gb-gddr6,Pricify,2026-11-29
+04df2446-f777-42a5-8976-c998109acf87,gpu,US,Micro Center (in store),709.99,USD,https://vga.live/cards/powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6,Pricify,2026-12-13
+05091474-fad1-4e95-9e14-2765ad4462ba,gpu,US,Micro Center (in store),499.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9060-xt-reaper-dual-fan-8gb-gddr6,Pricify,2026-12-13
+062036eb-0c69-4385-acba-ccb7ae32e317,gpu,US,Newegg,509.99,USD,https://vga.live/cards/gigabyte-amd-radeon-rx-9060-xt-gaming-overclocked-triple-fan-8gb-gddr6,Pricify,2026-12-13
+06aadbb9-bb14-4047-9f35-0777a9a1d8f8,gpu,US,Micro Center (in store),429.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-7600-speedster-swft210-core-dual-fan-8gb-gddr6,Pricify,2026-12-13
+0a01ecc6-eb0a-4998-b945-aadcefcb241f,gpu,US,B&H Photo,429.0,USD,https://vga.live/cards/amd-radeon-pro-w7500-8gb-gddr6,Pricify,2026-12-13
+0ba45889-bb01-44a5-b3d8-1afbccfbe1d9,gpu,US,Micro Center (in store),2999.99,USD,https://rtx.live/cards/pny-geforce-rtx-pro-4000-blackwell-single-fan-ai-workstation,Pricify,2026-12-13
+0c912e10-ed30-4295-be10-4fa9762aef8a,gpu,US,Micro Center (in store),1799.99,USD,https://vga.live/cards/gigabyte-amd-radeon-ai-pro-r9700-top-single-fan-ai-workstation,Pricify,2026-12-13
+0d1e0d7d-9aea-448d-8705-4f493a44192b,gpu,US,Micro Center (in store),739.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9070-gre-triple-fan,Pricify,2026-12-13
+0fe5b7d9-8a5b-4834-994f-a9cb440a80c5,gpu,US,Newegg,189.99,USD,https://vga.live/cards/asrock-challenger-arc-a380-6gb-gddr6,Pricify,2026-12-13
+10106b2c-78eb-4150-9cf3-7527c46e8a07,gpu,US,Micro Center (in store),819.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-gaming-trio-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+1150ad2b-d206-4211-acad-e9a7c082f445,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-ti-eagle-sff-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+12542441-66d4-47c3-aead-41550e0c1a41,gpu,US,Micro Center (in store),769.99,USD,https://rtx.live/cards/pny-geforce-rtx-5060-ti-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+1487a153-0138-4cf8-9017-cb7f1c8fa66a,gpu,US,Micro Center (in store),1979.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+16555c9e-9af0-472b-a66d-8de70682abf3,gpu,US,Saitech,8869.0,USD,https://rtx.live/cards/pny-rtx-pro-5000-blackwell-single-fan-72gb-gddr7,Pricify,2026-12-13
+16aa480e-2270-4699-b45e-796f362eacd6,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/asrock-amd-radeon-rx-9070-xt-monster-hunter-wilds-edition-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+17b311e3-50a7-4478-9a2f-ad98d3a0b223,gpu,US,Central Computers (in store),879.99,USD,https://rtx.live/cards/asus-geforce-rtx-5060-ti-prime-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+18d5b377-d4fd-4d64-b899-47162171958b,gpu,US,Micro Center (in store),549.99,USD,https://rtx.live/cards/gigabyte-gaming-geforce-rtx-5060-ti-8gb-gddr7,Pricify,2026-12-13
+1bb8064e-90a1-4c39-a6a0-e111b8bf0423,gpu,US,Micro Center (in store),2349.99,USD,https://rtx.live/cards/msi-geforce-rtx-5080-gaming-trio-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+1cbcc6fc-404e-4e51-bc29-8ef3cf013652,gpu,US,Micro Center (in store),1399.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-red-devil-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+1ddfa564-00d0-49a3-9937-a0cc7b5ec6dd,gpu,US,Micro Center (in store),769.99,USD,https://rtx.live/cards/pny-geforce-rtx-5060-ti-16gb-epic-x-rgb-oc-triple-fan,Pricify,2026-12-13
+206f3d59-e5c1-4ec4-ab28-a43198b6b6ef,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/asrock-amd-radeon-rx-9070-xt-steel-legend-dark-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+229d7671-b24a-4317-a23a-fb2e5b6b3343,gpu,US,Newegg,289.99,USD,https://vga.live/cards/asrock-challenger-arc-b570-10gb-gddr6,Pricify,2026-11-22
+230f51af-92ad-4636-ba75-25460a10c170,gpu,US,Best Buy,919.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ventus-3x-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+23c7cf5a-33c6-4cef-a39e-d9ff46b4399b,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/gigabyte-amd-radeon-rx-9070-xt-gaming-ice-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+276f17ec-f8a5-4ca5-9b4a-1f31a661ba32,gpu,US,Micro Center (in store),799.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-ventus-2x-plus-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+297dea69-8725-41ef-aa89-6836b8dc61ee,gpu,US,Micro Center (in store),1799.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-ti-rog-strix-overclocked-triple-fan-16g-gddr7,Pricify,2026-12-13
+2b2908e7-f8a0-41f1-9915-4eb6009bad61,gpu,US,Micro Center (in store),1249.99,USD,https://vga.live/cards/xfx-mercury-amd-radeon-rx-9070-xt-oc-magnetic-air-edition-with-rgb-16gb-gddr6,Pricify,2026-12-13
+2c05fc4c-f536-4ceb-b105-ec68d3455f91,gpu,US,Micro Center (in store),1329.99,USD,https://rtx.live/cards/pny-geforce-rtx-5070-ti-argb-epic-x-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+2e7327ff-63e7-496c-a15e-55cb0e591740,gpu,US,Central Computers (in store),1579.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-ti-tuf-gaming-overclocked-triple-fan-16gb-gddr7-2,Pricify,2026-12-13
+3093e821-dab8-41e3-94a4-2504e4399268,gpu,US,Micro Center (in store),1329.99,USD,https://rtx.live/cards/pny-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+30f4f233-2114-408a-a4a7-a1e1150d6a99,gpu,US,Micro Center (in store),999.99,USD,https://rtx.live/cards/zotac-geforce-rtx-5070-solid-triple-fan-12gb-gddr7,Pricify,2026-12-13
+3113d465-ab67-4c76-8c1e-b6a062918289,gpu,US,Micro Center (in store),1049.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-windforce-sff-oc-triple-fan-12gb-gddr7,Pricify,2026-12-13
+336978ac-c5d7-45de-83a6-e68b5dd2000a,gpu,US,Best Buy,839.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-16g-gaming-oc,Pricify,2026-11-29
+342e9433-dd96-4531-9cbb-7847d8c2001d,gpu,US,Micro Center (in store),4899.99,USD,https://rtx.live/cards/pny-geforce-rtx-pro-4500-blackwell-single-fan-ai-workstation,Pricify,2026-12-13
+343ec5df-fb34-440a-a500-b207250e9672,gpu,US,Micro Center (in store),729.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-gre-hellhound-overclocked-triple-fan,Pricify,2026-12-13
+34f237e4-a163-4be7-bfbc-fa464390f225,gpu,US,Amazon,1549.99,USD,https://rtx.live/cards/pny-geforce-rtx-5070-ti-slim-oc,Pricify,2026-12-13
+36d09871-2ad0-4982-8414-825ce798dfc3,gpu,US,Micro Center (in store),899.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9060-xt-tuf-gaming-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+372d6954-a76a-43a6-abff-6cb205e0aa99,gpu,US,Micro Center (in store),1019.99,USD,https://vga.live/cards/asus-prime-radeon-rx-907016gb-gddr6,Pricify,2026-12-13
+3c2b3ac0-53e9-46e8-815d-5034e5a72387,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9070-xt-swift-white-triple-fan-16gb-gddr6,Pricify,2026-12-13
+3f0666e4-b6b0-4b51-88fd-9a7089c05b84,gpu,US,Micro Center (in store),949.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-gaming-trio-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+3fe2a866-c43a-4be1-881c-b1ecc30888cf,gpu,US,Micro Center (in store),299.99,USD,https://vga.live/cards/sparkle-intel-arc-b570-guardian-overclocked-dual-fan-10gb-gddr6,Pricify,2026-11-22
+4448b05c-49b5-48c5-83eb-80be72818874,gpu,US,Micro Center (in store),1149.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-reaper-triple-fan-16gb-gddr6,Pricify,2026-12-13
+44865898-1794-490b-8a16-fd52d36d70d1,gpu,US,Micro Center (in store),849.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9060-xt-swift-white-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+45425c92-7c15-4d56-8d3f-3dfabd298756,gpu,US,Micro Center (in store),999.99,USD,https://rtx.live/cards/zotac-geforce-rtx-5070-solid-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+45c6aaa5-2cf8-41a8-858c-59d4999e5c90,gpu,US,Newegg,849.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-16g-ventus-3x-oc,Pricify,2026-12-13
+4632739e-129b-42d9-ade0-5909a6a7c80e,gpu,US,Newegg,759.99,USD,https://vga.live/cards/gigabyte-amd-rx-9060-xt-gaming-ice-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+4bb4a9fd-8446-4086-99a3-bfa29f4b9f46,gpu,US,Micro Center (in store),1799.99,USD,https://vga.live/cards/asrock-amd-radeon-ai-pro-r9700-creator-single-fan-ai-workstation,Pricify,2026-12-13
+4c279579-fe3b-489f-9dae-ba4b1a12eb63,gpu,US,Micro Center (in store),1299.99,USD,https://vga.live/cards/asus-tuf-gaming-radeon-rx-9070-xt-16gb-gddr6-2,Pricify,2026-12-13
+4c3fe397-085b-4a0c-aee3-be9d4b4323b7,gpu,US,Newegg,1629.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-ti-aero-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+4d92d74c-41e1-41aa-af6c-0a98f1609683,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/xfx-mercury-amd-radeon-rx-9070xt-oc-16gb-gddr6,Pricify,2026-12-13
+4da6c444-076c-4868-a0e9-e2369761fbc5,gpu,US,B&H Photo,1599.0,USD,https://rtx.live/cards/asus-geforce-rtx-5070-ti-proart-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+57ff58de-df38-49df-8c1f-57f100cb8dba,gpu,US,Micro Center (in store),429.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-shadow-2x-overclocked-dual-fan-8gb-gddr7,Pricify,2026-12-13
+5a149f8f-56ce-4bc9-9a12-8a62a2f3a411,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/xfx-mercury-radeon-rx-9070-xt-oc-16gb-gddr6,Pricify,2026-12-13
+5b68d37b-992a-401b-8580-1106fb4ac890,gpu,US,Micro Center (in store),1799.99,USD,https://vga.live/cards/asus-amd-radeon-ai-pro-r9700-turbo-single-fan-32gb-gddr6,Pricify,2026-12-13
+5cd402a8-532a-4ba8-b724-dd76733a68aa,gpu,US,CDW,4242.99,USD,https://vga.live/cards/amd-radeon-pro-w7900-48gb-gddr6,Pricify,2026-12-13
+5f99572f-641c-4ac5-b7f9-5af18436740e,gpu,US,Micro Center (in store),749.99,USD,https://vga.live/cards/powercolor-red-devil-radeon-rx-9070-gre-12gb-gddr6,Pricify,2026-11-22
+6247bae5-7a7f-4ffe-963f-f6901ff4a07a,gpu,US,Micro Center (in store),879.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-shadow-3x-overclocked-triple-fan-12gb-gddr7,Pricify,2026-11-22
+63a2b1d1-8767-40a9-a0c0-0f82e3390763,gpu,US,Micro Center (in store),1099.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-hellhound-reva-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+643ca9a8-43c2-48df-952c-3d49081bd79d,gpu,US,Central Computers (in store),1049.99,USD,https://vga.live/cards/asrock-amd-radeon-rx-9070-xt-steel-legend-triple-fan-16gb-gddr6,Pricify,2026-12-13
+65903b64-d0cf-4762-9449-9a251304b993,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/yeston-amd-radeon-rx-9070-xt-sakura-atlantis-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+689f5aea-b1fc-4d0c-9162-568f6e9aeb73,gpu,US,Newegg,1049.99,USD,https://vga.live/cards/sapphire-pulse-radeon-rx-9070-xt-16gb-gddr6,Pricify,2026-12-13
+69373384-dd1c-446e-9a46-c27abf6d2178,gpu,US,Micro Center (in store),829.99,USD,https://vga.live/cards/xfx-swift-amd-radeon-rx-9060-xt-oc-gaming-edition-with-16gb-gddr6,Pricify,2026-12-13
+69d826d4-ac5d-4495-a6f2-c7662196f095,gpu,US,Micro Center (in store),849.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9060-xt-swift-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+6b6892c3-21aa-45b9-8ca5-cb2ac0ed62bc,gpu,US,Micro Center (in store),829.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+6c007471-7678-4eae-accd-965260949b21,gpu,US,Micro Center (in store),599.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9060-xt-prime-overclocked-triple-fan-8gb-gddr6,Pricify,2026-12-13
+6c89556f-3d13-4b7a-b3f5-db65bd489f21,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-ti-prime-triple-fan-16gb-gddr7,Pricify,2026-12-13
+70ebf8d6-0ce0-4b5c-97b6-ec21bd6b43aa,gpu,US,Central Computers (in store),949.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-tuf-gaming-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+71f5e6de-05c0-4673-a76a-e56a92f28d65,gpu,US,Amazon,1399.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+72a60451-31a8-4ec9-9777-0483d0e3d8f2,gpu,US,Micro Center (in store),459.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus,Pricify,2026-12-06
+73859ad3-23bf-479b-b78b-8a993c7ca7ce,gpu,US,Micro Center (in store),1699.99,USD,https://vga.live/cards/intel-arc-pro-b70-32gb-gddr6,Pricify,2026-12-13
+7b3dc846-33cf-4d6c-8171-7d2a29632366,gpu,US,Micro Center (in store),429.99,USD,https://vga.live/cards/asrock-challenger-radeon-rx-7600-8gb-gddr6,Pricify,2026-12-13
+7bb541f8-cb24-48d1-a040-2f86ab67798f,gpu,US,Newegg,2199.99,USD,https://rtx.live/cards/asus-geforce-rtx-5080-prime-evo-oc-triple-fan,Pricify,2026-12-13
+7eb98ed1-3668-46a4-b0ff-f90583d82015,gpu,US,Micro Center (in store),999.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-reaper-triple-fan-16gb-gddr6,Pricify,2026-12-13
+81f65db5-030d-499b-8aaa-f27ff6bb99ec,gpu,US,Micro Center (in store),1549.99,USD,https://rtx.live/cards/zotac-geforce-rtx-5070-ti-solid-sff-overclocked-triple-fan-16gb-gddr7-2,Pricify,2026-11-29
+82705a5a-c000-4df0-8135-ecba893abfb3,gpu,US,Amazon,532.17,USD,https://vga.live/cards/powercolor-red-devil-radeon-rx-6600-xt-8gb-gddr6,Pricify,2026-11-22
+827411e4-a066-4848-a938-05028443ac1c,gpu,US,Amazon,1999.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5080-gaming-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+8323ec96-b946-4e73-ac49-25892175acf5,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ti-ventus-3x-black-overclocked-triple-fan-16gb-gddr7,Pricify,2026-11-29
+86e48f08-83fe-4315-9fa3-e4aaf87a29cf,gpu,US,Micro Center (in store),2489.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5080-aorus-master-ice-triple-fan-16gb-gddr7,Pricify,2026-12-13
+87c5dd1f-74c2-4d14-a603-196babeec0f1,gpu,US,Micro Center (in store),2349.99,USD,https://rtx.live/cards/asus-geforce-rtx-5080-prime-overclocked-triple-fan-16gb-gddr7,Pricify,2026-11-29
+8c6489d1-69b1-489a-861f-8e9e681c472f,gpu,US,Central Computers (in store),789.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9060-xt-dual-fan-16gb-gddr6,Pricify,2026-12-13
+8d9c9d62-38ce-46aa-92ed-d48eeafaa37e,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/zotac-geforce-rtx-5070-ti-solid-core-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+8dfe4c87-aed4-403e-8fb7-cb8bae9f5a67,gpu,US,Micro Center (in store),529.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5060-ti-windforce-overclocked-dual-fan-8gb-gddr7,Pricify,2026-12-13
+8ee0b3e6-1c60-4e28-ba62-15ad7db89470,gpu,US,Newegg,1489.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ti-16g-ventus-3x-pz-oc,Pricify,2026-12-13
+8f7e9ca5-d594-4004-b9bf-5f3d41ece4ec,gpu,US,Amazon,839.99,USD,https://rtx.live/cards/asus-geforce-rtx-5060-ti-dual-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+9017aca1-dc66-4a92-85c4-3d43c0cadebe,gpu,US,Central Computers (in store),899.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-prime-triple-fan-12gb-gddr7,Pricify,2026-12-13
+916f8a9b-3faf-4d55-bbf9-7e74eb7d2809,gpu,US,Central Computers (in store),849.99,USD,https://rtx.live/cards/asus-geforce-rtx-5060-ti-dual-white-oc-16gb,Pricify,2026-12-13
+92f8d2b0-ccba-462f-8484-ed9b65d3fc13,gpu,US,Newegg,839.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16g-gddr7,Pricify,2026-12-13
+930cc7fd-1afa-4fec-8046-e6b1e8558ff2,gpu,US,Newegg,729.99,USD,https://vga.live/cards/gigabyte-gaming-radeon-rx-9070-gre-12gb-gddr6,Pricify,2026-12-13
+94fdbcac-0d84-4bfa-bc70-b80e6d013028,gpu,US,Newegg,879.99,USD,https://vga.live/cards/gigabyte-amd-radeon-rx-9070-gaming-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+9fa1578e-f4c2-4d7a-9a80-4aa62fd0cd07,gpu,US,Best Buy,2399.99,USD,https://rtx.live/cards/pny-geforce-rtx-5080-epic-x-rgb-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+a016593a-b33a-4862-b91a-d1be6d4025a8,gpu,US,Micro Center (in store),1499.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-ti-aorus-master,Pricify,2026-12-13
+a05aac59-addd-41e6-9fa3-2bb67e8a395f,gpu,US,Central Computers (in store),859.99,USD,https://rtx.live/cards/asus-geforce-rtx-5060-ti-prime-triple-fan-16gb-gddr7,Pricify,2026-12-13
+a250eda8-5b25-4bde-b3d5-09ea36c356f5,gpu,US,Micro Center (in store),2489.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5080-aorus-master-triple-fan-16gb-gddr7,Pricify,2026-12-13
+a2af4107-1240-46ba-89df-1916a1e9dd0d,gpu,US,Newegg,834.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5060-ti-eagle-oc-16g-gddr7,Pricify,2026-11-22
+a4bc050b-351a-43ed-a9d4-51c3aef769c0,gpu,US,Newegg,599.99,USD,https://vga.live/cards/intel-arc-pro-b50-16gb-gddr6,Pricify,2026-12-13
+a550a7ab-d430-4e1b-b0d8-8ea6d08dc3ba,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-ti-eagle-ice-sff-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+a9cd9cb5-0dfc-40c8-906d-ca99a8bfc0a3,gpu,US,B&H Photo,599.0,USD,https://vga.live/cards/amd-radeon-pro-w7600-8gb-gddr6,Pricify,2026-12-13
+ad2dd5e9-8853-49cb-857e-f1d80e3a5d13,gpu,US,Newegg,929.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-12g-ventus-2x-oc-black,Pricify,2026-12-13
+adc2a334-9f9b-40a8-a2ab-b0366859a2ad,gpu,US,Amazon,959.99,USD,https://vga.live/cards/xfx-swift-radeon-rx-9070-xt-rx-9070xt-triple-fan-gaming-edition-16gb-gddr6,Pricify,2026-12-13
+b8202006-35f9-4702-91bf-f7c501bf92e3,gpu,US,Micro Center (in store),769.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-ventus-2x-black-plus-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+bbe64669-a58b-4efe-aedd-6d37dbcfdf7a,gpu,US,Micro Center (in store),849.99,USD,https://rtx.live/cards/gigabyte-gaming-geforce-rtx-5060-ti-16gb-gddr7,Pricify,2026-12-13
+bc965032-5bc0-4c9b-93d9-78134375de51,gpu,US,Micro Center (in store),949.99,USD,https://rtx.live/cards/pny-geforce-rtx-5070-slim-oc-dual-fan,Pricify,2026-12-06
+bd3e1d44-97d6-4679-8e43-829730a90f18,gpu,US,Newegg,749.99,USD,https://vga.live/cards/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6,Pricify,2026-12-13
+be86fcfb-9869-4e0e-a817-c3e584ab4592,gpu,US,B&H Photo,819.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9060-xt-prime-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+be955a98-d380-451d-a35b-118a358fbb0c,gpu,US,Micro Center (in store),1049.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-eagle-ice-sff-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-06
+bf73dc3f-adde-4919-b7df-7ff55adc4fff,gpu,US,Micro Center (in store),859.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5060-ti-aero-oc-16g-gddr7,Pricify,2026-12-13
+c0e9455a-dbc3-4068-96f9-28354a4f4de8,gpu,US,Micro Center (in store),2499.99,USD,https://rtx.live/cards/msi-geforce-rtx-5080-suprim-liquid-soc-overclocked-liquid-cooled-16gb-gddr7,Pricify,2026-12-13
+c18bd52d-c22b-4f8a-ad1f-24238a142264,gpu,US,Micro Center (in store),799.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9060-xt-dual-white-edition-dual-fan-16gb-gddr6,Pricify,2026-12-13
+c23467d7-20eb-45bf-9b3c-e0929ca3d5a3,gpu,US,Micro Center (in store),829.99,USD,https://vga.live/cards/xfx-oc-white-gaming-edition-radeon-rx-9060-xt-16gb-gddr6,Pricify,2026-12-13
+c3e3fe8e-8842-4b7f-971e-162ba6902b2f,gpu,US,Micro Center (in store),2349.99,USD,https://rtx.live/cards/msi-geforce-rtx-5080-shadow-3x-overclocked-triple-fan,Pricify,2026-11-22
+c455db13-cfcf-4131-bd37-77394f20084e,gpu,US,Micro Center (in store),709.99,USD,https://vga.live/cards/asrock-amd-radeon-rx-9060-xt-challenger-oc-dual-fan-16gb-gddr6,Pricify,2026-12-13
+c54ff3fc-6ae0-460b-b733-298cef10a721,gpu,US,Micro Center (in store),2299.99,USD,https://rtx.live/cards/pny-geforce-rtx-5080-slim-overclocked-dual-fan-16gb-gddr7,Pricify,2026-11-22
+c67069d0-2b4d-4f2e-9c4f-68acada1ca30,gpu,US,Micro Center (in store),869.99,USD,https://rtx.live/cards/msi-geforce-rtx-5060-ti-shadow-2x-plus-overclocked-dual-fan-16gb-gddr7,Pricify,2026-12-13
+c67c78f8-6880-419a-b246-af2320d6ea60,gpu,US,Amazon,462.99,USD,https://rtx.live/cards/asus-geforce-rtx-3060-dual-v2-overclocked-dual-fan-12gb-gddr6,Pricify,2026-12-06
+c7d4a30f-013d-4f6c-ad0f-bf20e33257b6,gpu,US,Newegg,1499.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ti-16g-gaming-trio-oc,Pricify,2026-12-13
+c8beb2d1-0917-4057-8aa0-26024e48df6d,gpu,US,Amazon,1034.99,USD,https://vga.live/cards/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+c9368088-ee09-48c8-aea3-21d1b2cede1f,gpu,US,Newegg,1045.0,USD,https://vga.live/cards/asus-prime-radeon-rx-9070-xt-16gb-gddr6,Pricify,2026-12-13
+cb3378c7-22dd-4e05-82f2-9ad16dba3aca,gpu,US,Micro Center (in store),709.99,USD,https://vga.live/cards/sapphire-pulse-radeon-rx-9070-gre-graphics-12gb-gddr6,Pricify,2026-12-13
+cc67f09b-8902-4d85-a4a9-6a7fd4f9ec9b,gpu,US,Amazon,939.99,USD,https://rtx.live/cards/asus-geforce-rtx-5070-prime-white-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+cc790723-6008-4214-893f-c1158d723517,gpu,US,Micro Center (in store),2499.99,USD,https://rtx.live/cards/asus-geforce-rtx-5080-noctua-edition-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+cdeafe30-1790-4fcb-90fe-dc1a67cfaf0e,gpu,US,Micro Center (in store),899.99,USD,https://vga.live/cards/sparkle-intel-arc-pro-b60-blower-single-fan-ai-workstation,Pricify,2026-12-13
+ce5789cc-9035-4cff-b4ae-dddc5957036f,gpu,US,Newegg,2499.99,USD,https://vga.live/cards/powercolor-radeon-ai-pro-radeon-ai-pro-r9700-32gb-gddr6,Pricify,2026-12-13
+cf1d6e8d-5dcb-4def-8619-0c896519700a,gpu,US,Micro Center (in store),929.99,USD,https://vga.live/cards/asrock-amd-radeon-rx-9070-xt-challenger-triple-fan-16gb-gddr6,Pricify,2026-12-13
+d36efd5f-94e3-490a-bd63-d6222a8c1b47,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ti-shadow-3x-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+d376adb0-99d5-46fc-8353-b359ce20ba78,gpu,US,Micro Center (in store),2699.99,USD,https://rtx.live/cards/asus-geforce-rtx-5080-proart-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+d3fe632b-c51c-432b-923f-79a08296cb66,gpu,US,Micro Center (in store),679.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-gre-reaper-triple-fan,Pricify,2026-12-13
+d3ff622a-f7a7-421d-8187-a090a1d73d90,gpu,US,Newegg,959.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-gaming-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+d603ae9e-4955-42d9-b425-48bb21e48711,gpu,US,Micro Center (in store),1049.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-eagle-sff-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+d92a9ca9-b7af-4a08-a16a-dcef25c048f0,gpu,US,Newegg,2299.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5080-aero-sff-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+d92acb58-6947-4835-a497-bd240c618d27,gpu,US,Micro Center (in store),1049.99,USD,https://rtx.live/cards/gigabyte-geforce-rtx-5070-aero-overclocked-triple-fan-12gb-gddr7,Pricify,2026-12-13
+dc210426-fb66-495e-b754-eab7b3723a2d,gpu,US,Micro Center (in store),1249.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-devil-spectral-white-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+dd353cb8-371e-434c-9974-8cba6ef0671b,gpu,US,Micro Center (in store),899.99,USD,https://rtx.live/cards/zotac-geforce-rtx-5060-ti-twin-edge-overclocked-dual-fan-16gb-gddr7,Pricify,2026-11-22
+dd69812e-30ba-45a2-8753-c3df78bddb4b,gpu,US,Micro Center (in store),2349.99,USD,https://rtx.live/cards/pny-geforce-rtx-5080-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+df6dac12-0f94-4433-9932-5dd02fc0c3eb,gpu,US,Micro Center (in store),1199.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-hellhound-spectral-white-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+e296090e-6d2f-4676-a476-d44cf091ec63,gpu,US,Newegg,1299.99,USD,https://vga.live/cards/sapphire-nitro-radeon-rx-9070-xt-16gb-gddr6,Pricify,2026-12-13
+e29b526a-b25f-4b20-82f1-72eed3536aaf,gpu,US,Central Computers (in store),899.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7,Pricify,2026-12-13
+ea45835a-3583-4041-a0ab-4a284a317cce,gpu,US,Micro Center (in store),899.99,USD,https://rtx.live/cards/pny-geforce-rtx-5070-triple-fan-12gb-gddr7,Pricify,2026-11-22
+ef53d8ae-622f-4bd3-8ff8-d1fa685cb484,gpu,US,Amazon,1099.99,USD,https://vga.live/cards/asus-amd-radeon-rx-9070-xt-prime-white-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+ef9328a2-0309-40aa-b1b4-7bf19e582191,gpu,US,Micro Center (in store),1249.99,USD,https://vga.live/cards/xfx-amd-radeon-rx-9070-xt-mercury-white-magnetic-air-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+f404d840-6a12-4807-8d35-dfcf3112d48e,gpu,US,Micro Center (in store),759.99,USD,https://vga.live/cards/xfx-swift-radeon-rx-9070-gre-12gb-gddr6,Pricify,2026-12-13
+f69171e0-ee1b-4a2f-b100-475599a4c82a,gpu,US,Micro Center (in store),999.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-hellhound-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+f7a5a4a1-b0cd-4715-a43a-775899d17039,gpu,US,Micro Center (in store),1279.99,USD,https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-hellhound-overclocked-triple-fan-16gb-gddr6,Pricify,2026-12-13
+f98ac33b-401d-43fe-b4f8-5397f16ed4eb,gpu,US,Newegg,129.99,USD,https://vga.live/cards/asrock-low-profile-arc-a310-4gb-gddr6,Pricify,2026-11-22
+fc6eeb41-80fe-4c1b-8a5e-c535337bb9fb,gpu,US,B&H Photo,2299.0,USD,https://rtx.live/cards/asus-geforce-rtx-5080-tuf-gaming-overclocked-triple-fan-16gb-gddr7,Pricify,2026-12-13
+fdbebd55-18de-4ad6-bf1b-af384c835004,gpu,US,Micro Center (in store),1599.99,USD,https://rtx.live/cards/msi-geforce-rtx-5070-ti-mlg-edition-overclocked-dual-fan-16gb-gddr7,Pricify,2026-11-15
+ff319243-38ee-4031-ac17-88dd1e91d5cc,gpu,US,Micro Center (in store),2699.99,USD,https://rtx.live/cards/asus-geforce-rtx-5080-rog-astral-white-overclocked-quad-fan-16gb-gddr7,Pricify,2026-12-06
+fff0ca76-1eee-49f9-aeed-9d5e69ddf118,gpu,US,Amazon,2499.0,USD,https://vga.live/cards/amd-radeon-pro-w7800-32gb-gddr6,Pricify,2026-12-13
+01d8591a-1ea5-4e88-9901-5b49d03f05ed,motherboard,US,Newegg,259.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-eagle-x3d-wf7-atx-am5,Pricify,2026-11-22
+024da227-8ff0-4630-8393-8693468c973b,motherboard,US,Micro Center (in store),338.99,USD,https://motherboards.live/motherboards/gigabyte-b850-ai-top-atx-am5,Pricify,2026-12-06
+0317ca7d-fa7c-4c20-a8a0-f100db9990cd,motherboard,US,Amazon,270.54,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850-btf-wifi-w-atx-am5,Pricify,2026-12-13
+037079fc-2442-4a6d-83aa-903eed25d536,motherboard,US,Central Computers (in store),249.99,USD,https://motherboards.live/motherboards/msi-mag-z890-tomahawk-wifi-atx-lga1851,Pricify,2026-11-22
+052ea2fa-a3ef-42bc-95a9-b750ddc702f9,motherboard,US,Micro Center (in store),228.99,USD,https://motherboards.live/motherboards/msi-mag-b850m-mortar-wifi-micro-atx-am5,Pricify,2026-11-15
+0702c7e0-d250-48cc-97b5-ea2ec49dcca5,motherboard,US,Amazon,191.99,USD,https://motherboards.live/motherboards/asus-b650-e-tuf-gaming-wifi-atx-am5,Pricify,2026-11-29
+0740e1ad-cddb-4de6-923d-58ce6d72e4b0,motherboard,US,Central Computers (in store),249.99,USD,https://motherboards.live/motherboards/asrock-z890m-riptide-wifi-micro-atx-lga1851,Pricify,2026-11-15
+0945986a-4721-4992-ad3c-ca612dc4f34f,motherboard,US,Central Computers (in store),99.95,USD,https://motherboards.live/motherboards/asus-a520m-plus-tuf-gaming-wifi-micro-atx-am4,Pricify,2026-11-15
+09cd6dc9-a9d1-4088-92bc-85595b7520b6,motherboard,US,Micro Center (in store),429.99,USD,https://motherboards.live/motherboards/msi-x870e-mpg-carbon-max-wifi-atx-am5,Pricify,2026-11-29
+0b273a12-6a2c-49af-92a1-be686e205ff2,motherboard,US,Micro Center (in store),323.99,USD,https://motherboards.live/motherboards/msi-mag-x870e-tomahawk-max-wifi-atx-am5,Pricify,2026-12-06
+0d3fe988-d94b-4b8e-b6e9-0b050c88ec91,motherboard,US,Amazon,149.99,USD,https://motherboards.live/motherboards/gigabyte-b650-aorus-elite-ax-atx-am5,Pricify,2026-12-13
+0e2dc9dc-e20e-4d58-826c-4962b12ac4db,motherboard,US,Micro Center (in store),209.99,USD,https://motherboards.live/motherboards/gigabyte-b850-gaming-x-wifi6e-atx-am5,Pricify,2026-11-29
+0e4789de-6b43-4746-81e3-bf13d1c40e29,motherboard,US,Micro Center (in store),288.99,USD,https://motherboards.live/motherboards/asus-rog-strix-z890-e-gaming-wifi-atx-lga1851,Pricify,2026-12-13
+135b5ebe-0105-4515-abd4-97f0a4f15276,motherboard,US,Micro Center (in store),129.99,USD,https://motherboards.live/motherboards/asus-b760m-a-ax-d4-micro-atx-lga1700,Pricify,2026-12-13
+13a859c2-45e5-41ff-958e-185d473db10c,motherboard,US,Amazon,132.46,USD,https://motherboards.live/motherboards/gigabyte-a620i-ax-mini-itx-am5,Pricify,2026-12-13
+149e1240-d571-4c21-89e9-4f566cefb62c,motherboard,US,Micro Center (in store),185.99,USD,https://motherboards.live/motherboards/asus-b850-plus-prime-wifi-atx-am5,Pricify,2026-12-13
+153fe515-d5f2-4a79-9f7e-8b5baf4513e2,motherboard,US,Micro Center (in store),164.99,USD,https://motherboards.live/motherboards/asus-prime-b860m-a-wifi-csm-micro-atx-lga1851,Pricify,2026-12-13
+198e62d6-cbe2-4897-9a44-23e9c8b882e8,motherboard,US,Central Computers (in store),99.99,USD,https://motherboards.live/motherboards/msi-pro-h610m-g-ddr4-micro-atx-lga1700,Pricify,2026-12-13
+1d6e7779-ef87-4c3a-94e9-1bdff03b013b,motherboard,US,Micro Center (in store),178.99,USD,https://motherboards.live/motherboards/asrock-x870-riptide-wifi-atx-am5,Pricify,2026-12-13
+1d95be1f-b3a7-47ba-891d-64d843b8e4ab,motherboard,US,Central Computers (in store),219.99,USD,https://motherboards.live/motherboards/msi-pro-x870e-p-wifi-atx-am5,Pricify,2026-12-13
+1f27a31a-be45-440a-91cd-992a7203c518,motherboard,US,Newegg,399.99,USD,https://motherboards.live/motherboards/asus-rog-strix-x870e-e-gaming-wifi-atx-am5,Pricify,2026-12-06
+212de2eb-3ed6-4967-b25d-1914ce264282,motherboard,US,Micro Center (in store),499.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-master-atx-am5,Pricify,2026-12-13
+219d0e8f-7b93-4c1e-9034-aba66a54e4dc,motherboard,US,Micro Center (in store),98.99,USD,https://motherboards.live/motherboards/gigabyte-b550-gaming-x-v2-atx-am4,Pricify,2026-12-13
+2539b4df-18e7-4a5c-9e07-80edf9d30e10,motherboard,US,Micro Center (in store),292.99,USD,https://motherboards.live/motherboards/gigabyte-x870-aorus-stealth-atx-am5,Pricify,2026-12-13
+266430eb-2b7b-4977-931e-b3c5376b7642,motherboard,US,Amazon,224.99,USD,https://motherboards.live/motherboards/asus-x870-p-prime-wifi-atx-am5,Pricify,2026-12-13
+26df293d-2d6d-4591-bf88-e3d273df7db3,motherboard,US,Micro Center (in store),187.99,USD,https://motherboards.live/motherboards/gigabyte-b650-aorus-elite-ax-ice-atx-am5,Pricify,2026-11-29
+279633c5-1d6d-4d58-ad65-7570bbcc90e2,motherboard,US,Micro Center (in store),209.99,USD,https://motherboards.live/motherboards/msi-mag-b850-gaming-plus-max-wifi-atx-am5,Pricify,2026-12-13
+28334656-138b-4234-a3da-3c5d94307a2b,motherboard,US,Central Computers (in store),209.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b860-plus-wifi-atx-lga1851,Pricify,2026-11-15
+2884d28a-1f15-43c0-822c-d9644be1a26e,motherboard,US,Micro Center (in store),1299.99,USD,https://motherboards.live/motherboards/asus-rog-crosshair-x870e-glacial-e-atx-am5,Pricify,2026-12-06
+2977fc3a-64e2-4500-990c-a1be01867ddc,motherboard,US,Amazon,225.4,USD,https://motherboards.live/motherboards/gigabyte-b850-aorus-elite-wifi7-atx-am5,Pricify,2026-12-13
+29c16b62-f3fc-4e0a-a393-80a4e80b39d0,motherboard,US,Central Computers (in store),219.99,USD,https://motherboards.live/motherboards/msi-mag-z890-tomahawk-wifi-ii-gaming-atx-lga1851,Pricify,2026-12-06
+2b1aa4b0-c608-4148-9e24-665419868346,motherboard,US,Amazon,203.55,USD,https://motherboards.live/motherboards/asus-z890-ayw-gaming-wifi-w-atx-lga1851,Pricify,2026-12-06
+2dbc4e14-67a1-4ce4-80c4-90a29cca18bf,motherboard,US,Central Computers (in store),238.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850-pro-wifi7-w-neo-atx-am5,Pricify,2026-12-06
+302dc909-b5ec-47ac-a205-02b7ee102600,motherboard,US,Micro Center (in store),159.99,USD,https://motherboards.live/motherboards/msi-b850m-p-pro-wifi-micro-atx-am5,Pricify,2026-11-29
+31185d6a-b39e-45fd-9e33-254257a9d16c,motherboard,US,Amazon,299.48,USD,https://motherboards.live/motherboards/asus-x870-a-rog-strix-gaming-wifi-atx-am5,Pricify,2026-12-06
+326e6c5c-8d5a-4399-96ba-51794cf8c4c3,motherboard,US,Central Computers (in store),179.99,USD,https://motherboards.live/motherboards/msi-b850-p-pro-wifi-atx-am5,Pricify,2026-12-13
+32dea4c8-1c4b-48b6-bd1a-f5cbde137079,motherboard,US,Micro Center (in store),196.6,USD,https://motherboards.live/motherboards/gigabyte-x870-aorus-tachyon-ice-e-atx-am5,Pricify,2026-11-22
+33274b3d-7022-40f7-8665-01220496f1b2,motherboard,US,Central Computers (in store),319.99,USD,https://motherboards.live/motherboards/asus-rog-strix-b850-f-gaming-wifi7-neo-atx-am5,Pricify,2026-12-06
+340e50d8-def3-4994-96e9-6dfdb87f76f9,motherboard,US,Amazon,166.99,USD,https://motherboards.live/motherboards/gigabyte-b550-aorus-elite-ax-v2-atx-am4,Pricify,2026-12-13
+34f146bc-959e-4ed2-b32d-eead7ce0a99b,motherboard,US,Newegg,259.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850i-wifi-neo-mini-itx-am5,Pricify,2026-12-13
+36ca7748-ff66-49aa-8862-9aefa066ed50,motherboard,US,Micro Center (in store),199.99,USD,https://motherboards.live/motherboards/asrock-b650i-lightning-wifi-mini-itx-am5,Pricify,2026-12-06
+3e591640-f5b2-4894-b278-b7bc8cf73f92,motherboard,US,Micro Center (in store),448.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aero-x3d-wood-atx-am5,Pricify,2026-12-06
+3e8a49cf-2203-4ee7-89f8-a8a8386f7fb3,motherboard,US,Micro Center (in store),228.99,USD,https://motherboards.live/motherboards/gigabyte-b850-aorus-elite-wifi7-ice-atx-am5,Pricify,2026-12-13
+41de9fa9-7643-4a95-ae0f-ee01e64a0010,motherboard,US,Micro Center (in store),299.99,USD,https://motherboards.live/motherboards/asus-b850-creator-proart-wifi-neo-atx-am5,Pricify,2026-12-13
+42286c80-b2df-4efd-a834-6eacea047639,motherboard,US,Central Computers (in store),499.99,USD,https://motherboards.live/motherboards/msi-meg-z890-ace-atx-lga1851,Pricify,2026-11-15
+46f5089d-42dc-4076-9067-e4ac490075ae,motherboard,US,Micro Center (in store),208.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-z790-plus-wifi-atx-lga1700,Pricify,2026-12-13
+4908ca77-5a92-4784-8632-249ef7302173,motherboard,US,Micro Center (in store),248.99,USD,https://motherboards.live/motherboards/gigabyte-x870-aorus-elite-wifi7-atx-am5,Pricify,2026-12-06
+49bf1bb8-52e5-4511-8fd4-db816e7208d7,motherboard,US,Micro Center (in store),258.99,USD,https://motherboards.live/motherboards/asus-rog-strix-b850-f-gaming-wifi-atx-am5,Pricify,2026-12-13
+4a69724a-817f-400a-ab14-8e60a0fea8a6,motherboard,US,Central Computers (in store),289.99,USD,https://motherboards.live/motherboards/asus-rog-strix-z890-a-gaming-wifi-atx-lga1851,Pricify,2026-11-29
+4b921766-716c-4d4d-9cdd-c216b6ce8277,motherboard,US,Amazon,194.99,USD,https://motherboards.live/motherboards/asus-prime-b840-plus-wifi-atx-am5,Pricify,2026-11-29
+4d0e173d-27f3-4fed-8692-0205806d3f95,motherboard,US,Central Computers (in store),189.99,USD,https://motherboards.live/motherboards/msi-pro-z890-p-wifi-atx-lga1851,Pricify,2026-11-15
+4dacd9e9-7279-4ac3-bf7a-0341ba30aadf,motherboard,US,Micro Center (in store),99.99,USD,https://motherboards.live/motherboards/gigabyte-b550m-ds3h-ac-r2-micro-atx-am4,Pricify,2026-12-13
+4efee559-eefa-49a7-a529-3bdf186e622b,motherboard,US,Micro Center (in store),138.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b650e-e-wifi-atx-am5,Pricify,2026-11-29
+50efd45c-baa4-4bf0-b437-2c2a43741c91,motherboard,US,Newegg,264.99,USD,https://motherboards.live/motherboards/gigabyte-b850-aorus-stealth-ice-atx-am5,Pricify,2026-12-06
+51c39a4e-340f-46da-8fc5-1bc9505c8902,motherboard,US,Newegg,549.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-master-x3d-atx-am5,Pricify,2026-11-29
+539f541e-58b0-4d8a-918b-24b539cf412e,motherboard,US,Central Computers (in store),159.99,USD,https://motherboards.live/motherboards/gigabyte-x870-gaming-wifi6-atx-am5,Pricify,2026-11-22
+559dd16f-e58d-4214-bc52-df59fd890ded,motherboard,US,Micro Center (in store),549.99,USD,https://motherboards.live/motherboards/asus-x870e-creator-proart-wifi-atx-am5,Pricify,2026-12-13
+57c9d21a-bda9-427e-8122-b430ab298285,motherboard,US,Micro Center (in store),229.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850-e-wifi-atx-am5,Pricify,2026-12-06
+580963bb-c801-496b-84aa-adc0753bb904,motherboard,US,Micro Center (in store),898.99,USD,https://motherboards.live/motherboards/msi-meg-x870e-godlike-e-atx-am5,Pricify,2026-12-13
+58889705-aae7-496a-b8b2-41d5384dd309,motherboard,US,Walmart,169.99,USD,https://motherboards.live/motherboards/msi-x870e-mag-gaming-max-wifi-atx-am5,Pricify,2026-12-13
+5b7a9eb2-db38-44df-8577-8f67c1109369,motherboard,US,Micro Center (in store),158.99,USD,https://motherboards.live/motherboards/gigabyte-b650m-aorus-elite-ax-ice-micro-atx-am5,Pricify,2026-12-13
+5c8e99d1-9608-48fc-9f09-a2e006bea8d3,motherboard,US,Micro Center (in store),178.99,USD,https://motherboards.live/motherboards/msi-b850-gaming-plus-wifi-atx-am5,Pricify,2026-12-13
+5dbf6f73-3df9-446b-84c3-044dae14f343,motherboard,US,Micro Center (in store),148.99,USD,https://motherboards.live/motherboards/gigabyte-b860-eagle-wifi6e-atx-lga1851,Pricify,2026-11-15
+5e60ab94-d44f-4354-aa6f-6947863cd8bd,motherboard,US,Amazon,221.54,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850-plus-wifi-atx-am5,Pricify,2026-12-13
+5f0ab7fd-5e58-4b2b-9627-0f4c517b51d1,motherboard,US,Central Computers (in store),219.99,USD,https://motherboards.live/motherboards/msi-mag-b850-tomahawk-max-wifi-atx-am5,Pricify,2026-12-13
+60676eaa-e2dc-44ec-9f5a-6daee77007d7,motherboard,US,Newegg,279.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-z890-plus-wifi-atx-lga1851,Pricify,2026-12-13
+6074dd54-fdc7-46d1-87e4-aba51fdd387a,motherboard,US,Micro Center (in store),158.99,USD,https://motherboards.live/motherboards/gigabyte-b650m-aorus-elite-ax-rev1x-micro-atx-am5,Pricify,2026-12-13
+60d295ea-2fa1-4333-a630-a58e7997f3fd,motherboard,US,Micro Center (in store),122.99,USD,https://motherboards.live/motherboards/asus-pro-b760m-ct-csm-micro-atx-lga1700,Pricify,2026-12-13
+61541d53-e16b-43f6-8297-9f0f1d4878cf,motherboard,US,Central Computers (in store),189.99,USD,https://motherboards.live/motherboards/msi-x870-p-pro-wifi-atx-am5,Pricify,2026-12-13
+654dec46-129d-4b44-86dc-e81e20d89175,motherboard,US,Micro Center (in store),328.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-elite-x3d-atx-am5,Pricify,2026-12-13
+6609d629-967f-4053-b38b-16ce0edf24ab,motherboard,US,Micro Center (in store),208.99,USD,https://motherboards.live/motherboards/gigabyte-z890m-aorus-elite-wf7-ice-micro-atx-lga1851,Pricify,2026-12-06
+665637de-a144-4c13-87ae-cea2a6f460fc,motherboard,US,Newegg,461.99,USD,https://motherboards.live/motherboards/asus-rog-maximus-z890-apex-atx-lga1851,Pricify,2026-11-15
+68049c14-c589-4275-852b-b25193273441,motherboard,US,Newegg,488.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aero-x3d-dark-wood-atx-am5,Pricify,2026-12-13
+68a4fcfe-6307-409e-894c-b19f31f83cb1,motherboard,US,Micro Center (in store),309.99,USD,https://motherboards.live/motherboards/gigabyte-x870-aorus-stealth-ice-atx-am5,Pricify,2026-12-06
+69a676e3-f33d-4262-9ad2-e05a537dab56,motherboard,US,Micro Center (in store),159.99,USD,https://motherboards.live/motherboards/msi-pro-b760-p-wifi-ddr4-atx-lga1700,Pricify,2026-12-13
+6ca91b70-bec1-4089-823a-42e63ffd6950,motherboard,US,Central Computers (in store),159.99,USD,https://motherboards.live/motherboards/msi-pro-b850m-a-wifi-micro-atx-am5,Pricify,2026-12-13
+6cba961d-6724-401a-82aa-d8346156048a,motherboard,US,B&H Photo,118.28,USD,https://motherboards.live/motherboards/asus-prime-h810m-e-csm-micro-atx-lga1851,Pricify,2026-11-29
+6e4b2f24-aea8-43e1-916c-e95b3d66f986,motherboard,US,Central Computers (in store),159.99,USD,https://motherboards.live/motherboards/gigabyte-b850m-gaming-x-wifi6e-micro-atx-am5,Pricify,2026-12-13
+6efb715c-74b5-4f50-8948-46069e4e1307,motherboard,US,Micro Center (in store),169.99,USD,https://motherboards.live/motherboards/gigabyte-b860m-aorus-elite-wifi6e-ice-micro-atx-lga1851,Pricify,2026-12-13
+70968242-73db-427c-9680-ea3f63e916d4,motherboard,US,Micro Center (in store),339.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-elite-wifi7-ice-atx-am5,Pricify,2026-12-13
+734d4deb-9e2d-49f9-bb03-fc20ebcff656,motherboard,US,Amazon,107.99,USD,https://motherboards.live/motherboards/msi-pro-h610m-g-wifi-ddr4-micro-atx-lga1700,Pricify,2026-12-06
+762b328c-a41f-4ac2-805a-6e01e77410b4,motherboard,US,Micro Center (in store),118.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b550-plus-wifi-ii-atx-am4,Pricify,2026-12-13
+77a80cb5-c27c-45ff-a083-0b87884e75be,motherboard,US,Micro Center (in store),298.99,USD,https://motherboards.live/motherboards/msi-mag-x870e-tomahawk-max-wifi-pz-atx-am5,Pricify,2026-12-13
+7b688013-3fa7-4fcd-9809-04fe664fde3b,motherboard,US,Micro Center (in store),488.99,USD,https://motherboards.live/motherboards/asus-rog-crosshair-x870e-hero-atx-am5,Pricify,2026-12-13
+7b6e1a53-b66d-4e19-b414-239ecc42ec1a,motherboard,US,Amazon,162.0,USD,https://motherboards.live/motherboards/asus-b550-f-rog-strix-gaming-wifi-ii-atx-am4,Pricify,2026-12-13
+7de8848c-d198-460f-a706-8d9eef138afd,motherboard,US,Micro Center (in store),98.99,USD,https://motherboards.live/motherboards/asus-b760m-ayw-wifi-d4-ii-micro-atx-lga1700,Pricify,2026-12-13
+80d454d2-8a96-40f6-a819-1dcd8f37a498,motherboard,US,Micro Center (in store),166.39,USD,https://motherboards.live/motherboards/msi-mag-x870-tomahawk-wifi-atx-am5,Pricify,2026-11-15
+8364a2a0-92dd-4906-b02d-e73d39496cf9,motherboard,US,Micro Center (in store),248.99,USD,https://motherboards.live/motherboards/msi-mag-b850-tomahawk-max-wifi-ii-atx-am5,Pricify,2026-12-13
+8bbc22eb-957f-460f-80ab-daf1c71adc26,motherboard,US,Amazon,320.0,USD,https://motherboards.live/motherboards/gigabyte-z890-aorus-master-atx-lga1851,Pricify,2026-12-13
+90f1fa45-8e42-4c58-a40b-23ce16a65b65,motherboard,US,Central Computers (in store),119.99,USD,https://motherboards.live/motherboards/asrock-b850m-pro-a-micro-atx-am5,Pricify,2026-11-29
+91b2a8ac-7e41-461a-942d-f3e61dd65465,motherboard,US,Micro Center (in store),278.99,USD,https://motherboards.live/motherboards/gigabyte-x870i-aorus-pro-ice-mini-itx-am5,Pricify,2026-11-15
+9330edb5-58e7-421c-8ffb-4fea9e314c02,motherboard,US,Central Computers (in store),99.99,USD,https://motherboards.live/motherboards/gigabyte-b650m-gaming-plus-wifi-micro-atx-am5,Pricify,2026-12-13
+93e789e1-2916-454a-a65f-2bb13f18db2e,motherboard,US,Newegg,272.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-elite-wifi7-atx-am5,Pricify,2026-12-13
+950a57ef-4501-4f10-b072-2733f25169a2,motherboard,US,Micro Center (in store),178.99,USD,https://motherboards.live/motherboards/msi-pro-b850-v-evo-wifi-atx-am5,Pricify,2026-12-13
+953e2f01-7966-42e0-90d2-ddcc1aa5b4da,motherboard,US,Micro Center (in store),604.99,USD,https://motherboards.live/motherboards/asus-rog-crosshair-x870e-dark-hero-atx-am5,Pricify,2026-12-13
+95b1e5e5-1aeb-48dd-8eb7-9efc4ad00512,motherboard,US,Newegg,89.99,USD,https://motherboards.live/motherboards/msi-b550m-pro-vdh-wifi-micro-atx-am4,Pricify,2026-12-06
+96d06e3d-7c20-42dd-8efe-91c13916141c,motherboard,US,Amazon,132.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b650e-plus-wifi-atx-am5,Pricify,2026-12-13
+9a35a11e-4c3b-42a8-b076-34198702df2f,motherboard,US,Micro Center (in store),189.99,USD,https://motherboards.live/motherboards/msi-b850-gaming-pro-wifi6e-atx-am5,Pricify,2026-11-29
+9b87ec6d-e3d2-4352-99e4-017329f4ae64,motherboard,US,Amazon,144.0,USD,https://motherboards.live/motherboards/gigabyte-b850m-eagle-wifi6e-ice-micro-atx-am5,Pricify,2026-12-13
+9cbb43eb-c770-4fba-970d-06eb2919bb7e,motherboard,US,Micro Center (in store),285.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-x870e-plus-wifi7-atx-am5,Pricify,2026-12-13
+9d2c5719-a669-4f28-b044-8b2bdfb84276,motherboard,US,Micro Center (in store),288.99,USD,https://motherboards.live/motherboards/gigabyte-b850i-aorus-pro-mini-itx-am5,Pricify,2026-12-13
+9dfeec26-2859-49ab-93bb-db7c92c26e98,motherboard,US,Amazon,446.08,USD,https://motherboards.live/motherboards/asus-rog-maximus-z890-hero-atx-lga1851,Pricify,2026-12-06
+9f021cb3-e8a1-428e-8a60-302147febfb9,motherboard,US,Micro Center (in store),138.99,USD,https://motherboards.live/motherboards/gigabyte-b860m-eagle-plus-wifi6e-micro-atx-lga1851,Pricify,2026-12-06
+a1413593-ff08-475f-886d-bf3ddfb86cc9,motherboard,US,Micro Center (in store),129.99,USD,https://motherboards.live/motherboards/msi-pro-b840m-b-am5,Pricify,2026-11-15
+a3057e43-fed4-4171-a86b-013839da1a25,motherboard,US,Amazon,439.99,USD,https://motherboards.live/motherboards/asus-rog-strix-x870e-a-gaming-wifi7-neo-atx-am5,Pricify,2026-12-13
+a417bfc1-d099-4ce5-ba1e-e75a71cb233b,motherboard,US,Central Computers (in store),199.99,USD,https://motherboards.live/motherboards/asrock-x870-steel-legend-wifi-atx-am5,Pricify,2026-12-13
+a44dece8-bd54-4f5d-a185-a6fa74c2a79d,motherboard,US,Micro Center (in store),142.99,USD,https://motherboards.live/motherboards/msi-pro-h810i-wifi-mini-itx-lga1851,Pricify,2026-11-22
+a57f280b-e721-4aeb-9449-5eb7ef9f9dde,motherboard,US,Micro Center (in store),149.99,USD,https://motherboards.live/motherboards/gigabyte-z890-eagle-wifi7-atx-lga1851,Pricify,2026-12-13
+aabedc2f-c98b-4f4f-82f4-f914e02c22b2,motherboard,US,Micro Center (in store),323.99,USD,https://motherboards.live/motherboards/asus-rog-strix-b850-i-gaming-wifi-mini-itx-am5,Pricify,2026-12-13
+acbb8233-cb22-40cd-a90c-34a24cf9b341,motherboard,US,Amazon,153.61,USD,https://motherboards.live/motherboards/gigabyte-b860-ds3h-wifi6e-atx-lga1851,Pricify,2026-12-06
+b0faf23f-5c51-40c4-bef4-f04ab3f97d87,motherboard,US,Micro Center (in store),719.99,USD,https://motherboards.live/motherboards/asus-x870e-rog-crosshair-hero-btf-atx-am5,Pricify,2026-12-13
+b278c704-7dc6-4b60-94e0-9de8711ee6dc,motherboard,US,Micro Center (in store),128.99,USD,https://motherboards.live/motherboards/asus-strix-b650-a-gaming-wifi-atx-am5,Pricify,2026-12-13
+b39d9164-8806-4783-96b2-234e8b54caff,motherboard,US,Central Computers (in store),219.99,USD,https://motherboards.live/motherboards/asus-rog-strix-b860-i-gaming-wifi-mini-itx-lga1851,Pricify,2026-11-29
+b4e0aad9-1b52-4f41-829a-178ce89a40dd,motherboard,US,Amazon,225.0,USD,https://motherboards.live/motherboards/gigabyte-b650i-aorus-ultra-mini-itx-am5,Pricify,2026-12-13
+b89b000a-856c-4f25-ab9a-3bf7d831da08,motherboard,US,Central Computers (in store),599.99,USD,https://motherboards.live/motherboards/asus-rog-strix-x870e-e-gaming-wifi7-neo-atx-am5,Pricify,2026-12-06
+c30e9b28-f5bd-48dd-b674-fcad608f36df,motherboard,US,Micro Center (in store),109.99,USD,https://motherboards.live/motherboards/gigabyte-b550-eagle-wifi6-atx-am4,Pricify,2026-12-13
+c54cfa78-00e9-412e-a62e-3f7d711bbff5,motherboard,US,Micro Center (in store),208.99,USD,https://motherboards.live/motherboards/msi-mag-z790-tomahawk-wifi-atx-lga1700,Pricify,2026-12-13
+c5644c26-96b1-47a7-b293-3975d0cc0aa0,motherboard,US,Amazon,246.0,USD,https://motherboards.live/motherboards/asus-b850-a-rog-strix-gaming-wifi-atx-am5,Pricify,2026-12-13
+c6d47f12-d515-4796-badc-a484788032fe,motherboard,US,Micro Center (in store),108.99,USD,https://motherboards.live/motherboards/gigabyte-b650-eagle-ax-atx-am5,Pricify,2026-11-22
+c6f2b155-92ee-460e-8c00-3ecc73769692,motherboard,US,Micro Center (in store),653.99,USD,https://motherboards.live/motherboards/msi-meg-x870e-ace-max-atx-am5,Pricify,2026-12-13
+c9718d32-6e68-49af-8706-0b3272249fe5,motherboard,US,Amazon,184.32,USD,https://motherboards.live/motherboards/gigabyte-b650-gaming-x-ax-v2-atx-am5,Pricify,2026-12-06
+c9f2f954-50be-4276-aa2b-8cb5a27b9a85,motherboard,US,Amazon,329.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-pro-x3d-ice-atx-am5,Pricify,2026-12-13
+cacbcfa6-3a3d-45a1-b9cf-1c05613c5454,motherboard,US,Micro Center (in store),159.99,USD,https://motherboards.live/motherboards/asus-b650e-max-gaming-wifi-atx-am5,Pricify,2026-12-13
+cbed70e6-dd42-480d-9385-cee4b9c05fd0,motherboard,US,Micro Center (in store),73.99,USD,https://motherboards.live/motherboards/gigabyte-b550m-k-micro-atx-am4,Pricify,2026-12-13
+cd3f075f-77c1-49eb-9f30-5b7d874db497,motherboard,US,Micro Center (in store),214.99,USD,https://motherboards.live/motherboards/asrock-b850-riptide-wifi-atx-am5,Pricify,2026-11-22
+ce1f918a-3347-4114-a4b5-25af8a09e223,motherboard,US,Micro Center (in store),229.99,USD,https://motherboards.live/motherboards/asus-tuf-gaming-b850m-plus-wif-micro-atx-am5,Pricify,2026-12-13
+d682baf8-d4bc-4ec7-b9b7-3fb947b9d856,motherboard,US,Micro Center (in store),489.99,USD,https://motherboards.live/motherboards/asus-z890-creator-proart-wifi-atx-lga1851,Pricify,2026-11-29
+d6a2ced8-383a-4e3b-9160-960edc148dd8,motherboard,US,Micro Center (in store),108.99,USD,https://motherboards.live/motherboards/asus-prime-b550m-a-wifi-ii-micro-atx-am4,Pricify,2026-12-13
+d9115896-45bd-42a2-90f2-b605d8dae24d,motherboard,US,Micro Center (in store),186.99,USD,https://motherboards.live/motherboards/gigabyte-b850m-aorus-elite-wifi6e-ice-micro-atx-am5,Pricify,2026-12-13
+d950b08a-9a7d-4db9-8b6d-db87c5f97437,motherboard,US,Micro Center (in store),143.99,USD,https://motherboards.live/motherboards/asus-b650e-max-gaming-wifi-white-atx-am5,Pricify,2026-11-22
+db24c3a9-9151-4d17-b8d0-a60aaee214dd,motherboard,US,Micro Center (in store),88.99,USD,https://motherboards.live/motherboards/gigabyte-a620m-s2h-micro-atx-am5,Pricify,2026-12-13
+ddfd3730-3d92-4da0-a5f2-4b02bb9f24ac,motherboard,US,Amazon,136.99,USD,https://motherboards.live/motherboards/gigabyte-b850m-eagle-wifi6e-micro-atx-am5,Pricify,2026-11-29
+de33624e-6b68-41d0-b1c6-e90f1273f3af,motherboard,US,Central Computers (in store),99.99,USD,https://motherboards.live/motherboards/asrock-b650-pg-lightning-atx-am5,Pricify,2026-12-06
+e05e4f5c-c54f-436f-8681-2cb950c6586f,motherboard,US,Best Buy,246.99,USD,https://motherboards.live/motherboards/gigabyte-z890-aorus-elite-wf7-ice-atx-lga1851,Pricify,2026-12-13
+e362d641-0dc7-438f-91ad-682f8b1de03e,motherboard,US,Micro Center (in store),224.99,USD,https://motherboards.live/motherboards/gigabyte-x870-aorus-elite-wifi7-ice-atx-am5,Pricify,2026-12-13
+e41f4907-c9f2-4e5b-a53e-4a5fe4b2be5e,motherboard,US,Newegg,262.99,USD,https://motherboards.live/motherboards/gigabyte-b850-aorus-stealth-atx-am5,Pricify,2026-11-29
+e42bbee7-9467-45c0-8f1c-ff1cb854d519,motherboard,US,Micro Center (in store),167.99,USD,https://motherboards.live/motherboards/gigabyte-z890-ud-wifi6e-atx-lga1851,Pricify,2026-11-29
+e440b88c-aea6-4a76-a60b-569344e309ae,motherboard,US,Amazon,378.26,USD,https://motherboards.live/motherboards/gigabyte-z890-aorus-pro-ice-atx-lga1851,Pricify,2026-12-06
+e5acd9db-fa5a-4437-ac0a-49126796ff8a,motherboard,US,Central Computers (in store),249.99,USD,https://motherboards.live/motherboards/asrock-x870e-nova-wifi-atx-am5,Pricify,2026-12-13
+e86474c6-491d-4e82-8117-93beb4d29d4f,motherboard,US,Micro Center (in store),169.99,USD,https://motherboards.live/motherboards/gigabyte-b850m-eagle-wifi7-micro-atx-am5,Pricify,2026-12-13
+e8a66e2e-c53b-49d3-a31c-49a9ee8fe389,motherboard,US,Amazon,149.99,USD,https://motherboards.live/motherboards/msi-mag-b650-tomahawk-wifi-atx-am5,Pricify,2026-11-29
+f00b986d-a8ea-41e7-8dfb-a82e924e2653,motherboard,US,Micro Center (in store),108.99,USD,https://motherboards.live/motherboards/msi-pro-b550m-vc-wifi-micro-atx-am4,Pricify,2026-12-13
+f241c390-2b35-4916-82fe-dde384574031,motherboard,US,Amazon,235.93,USD,https://motherboards.live/motherboards/asus-x870-plus-tuf-gaming-wifi-atx-am5,Pricify,2026-12-13
+f66f2c8f-b999-444d-8793-62322ececcc8,motherboard,US,Micro Center (in store),578.99,USD,https://motherboards.live/motherboards/asus-rog-crosshair-x870e-apex-atx-am5,Pricify,2026-12-13
+f8fedf20-2646-4465-aa51-7a615459a1d7,motherboard,US,Central Computers (in store),139.99,USD,https://motherboards.live/motherboards/msi-b760-gaming-plus-wifi-atx-lga1700,Pricify,2026-12-06
+fc39cb35-00df-4b10-a625-e9e9e4d8b1af,motherboard,US,Micro Center (in store),319.99,USD,https://motherboards.live/motherboards/asrock-x870-taichi-creator-atx-am5,Pricify,2026-12-13
+fd071db0-c961-432b-8538-fa56dde18d28,motherboard,US,Micro Center (in store),315.99,USD,https://motherboards.live/motherboards/gigabyte-x870e-aorus-pro-atx-am5,Pricify,2026-11-29
+01b1b5a6-136c-4440-b282-5ddc9dfd0b5a,psu,US,Amazon,59.99,USD,https://psu.live/psus/thermaltake-toughpower-gx2-600w-80-gold,Pricify,2026-12-13
+04330cc4-e569-48c7-9c27-b1935029a800,psu,US,Amazon,119.99,USD,https://psu.live/psus/thermaltake-toughpower-gf-a3-atx-850w-80-gold-fully-modular-atx-30,Pricify,2026-11-29
+076cbb45-7984-4d95-9f3f-c9c52d077f74,psu,US,B&H Photo,398.2,USD,https://psu.live/psus/be-quiet-dark-power-pro-1600w-80-titanium-fully-modular-atx-30,Pricify,2026-12-06
+08e59cd7-a286-4d1f-917c-aa2b1816067e,psu,US,Newegg,119.99,USD,https://psu.live/psus/msi-mag-a850gl-850w-80-gold-atx-31-2,Pricify,2026-12-13
+0cc671f4-5318-482e-9268-57a7d6e7a7bc,psu,US,Amazon,569.97,USD,https://psu.live/psus/msi-meg-ai1600t-1600w-80-titanium-fully-modular-server,Pricify,2026-11-29
+0ec5970a-7eae-4790-8ba6-f715f04aa91b,psu,US,Amazon,299.0,USD,https://psu.live/psus/corsair-hx1500i-1500w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+0ecaed55-dba6-49ce-91ea-4ab0115dab9e,psu,US,Newegg,89.99,USD,https://psu.live/psus/corsair-rm750e-fully-modular-low-noise-750w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+11449671-8f3c-4239-9bc4-b9b45ea86f9e,psu,US,Amazon,139.99,USD,https://psu.live/psus/corsair-rme-1000w-80-gold-fully-modular,Pricify,2026-12-06
+15681140-62bf-4db9-b725-6fda41fafb49,psu,US,Amazon,109.99,USD,https://psu.live/psus/corsair-rm850e-850w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+1ba9cffa-0443-42b7-824b-ed2a00a7ce0a,psu,US,Amazon,199.99,USD,https://psu.live/psus/thermaltake-toughpower-gf3-1200w-atx-1200w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+1eb9944f-5faa-4b85-b058-fc50c0c62164,psu,US,Newegg,64.99,USD,https://psu.live/psus/thermaltake-smart-bm3-650w-80-bronze-semi-modular-atx-30,Pricify,2026-12-06
+1f9a90a4-fc9a-4a30-a4dd-0ac6cfd1b583,psu,US,Amazon,66.45,USD,https://psu.live/psus/rosewill-vmg-750w-80-gold-fully-modular-atx-30,Pricify,2026-12-06
+259fd99a-fa7c-4175-b75b-033275eaae0a,psu,US,Newegg,89.9,USD,https://psu.live/psus/be-quiet-pure-power-750w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+25f580cc-887d-4b15-922b-3202e8e94ef8,psu,US,Micro Center (in store),69.99,USD,https://psu.live/psus/msi-mag-a650be-650w-80-bronze-semi-modular,Pricify,2026-11-22
+2650b17e-9bb7-4967-b5cf-8633ef944100,psu,US,Newegg,159.99,USD,https://psu.live/psus/super-flower-leadex-vii-xg-1300w-80-gold-fully-modular-atx-31-2,Pricify,2026-11-22
+2d6332a6-c8b6-4ba7-afcd-a4e23f19dc3e,psu,US,Central Computers (in store),74.99,USD,https://psu.live/psus/msi-mag-a650gl-650w-80-gold-fully-modular,Pricify,2026-12-13
+2f35817b-60c6-4968-9e52-894a39cfed51,psu,US,Micro Center (in store),159.99,USD,https://psu.live/psus/lian-li-sx1200p-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-12-06
+30258f2a-21e4-4e7b-a299-5eca788ef204,psu,US,Newegg,231.99,USD,https://psu.live/psus/corsair-hx1000i-fully-modular-ultra-low-1000w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+32d33967-f2e8-42ef-9021-2fd395c812fb,psu,US,Newegg,299.99,USD,https://psu.live/psus/nzxt-c1500-platinum-atx-31-1500w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+3cb3a850-2b1f-4b75-b205-959244486164,psu,US,Amazon,109.99,USD,https://psu.live/psus/corsair-rme-850w-80-gold-fully-modular,Pricify,2026-12-06
+3d147264-7022-4bbf-a262-43a37911ca70,psu,US,Amazon,99.99,USD,https://psu.live/psus/cooler-master-mwe-gold-850w-80-gold,Pricify,2026-11-29
+41bdcb2c-0346-4db0-a495-6b3f919b3ee6,psu,US,Newegg,139.99,USD,https://psu.live/psus/thermaltake-toughpower-gf-a3-atx-1200w-80-gold-fully-modular-atx-30,Pricify,2026-12-13
+47a48b04-10a3-4e9a-894d-7d99d3f049d2,psu,US,Newegg,119.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-1200w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+48e491cd-f984-46f9-a1e2-9fe05245cdd2,psu,US,Newegg,89.99,USD,https://psu.live/psus/corsair-rm750e-750w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+49a70609-3064-472f-b6df-9e63c79e9950,psu,US,Amazon,64.99,USD,https://psu.live/psus/thermaltake-smart-bm3-750w-80-bronze-semi-modular-atx-30,Pricify,2026-12-06
+4c52cd70-607f-4b6e-8ec7-b20003211085,psu,US,Amazon,99.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-850w-80-gold-fully-modular-atx-31,Pricify,2026-11-29
+4dee899f-360c-4d18-9c3a-111286981089,psu,US,Amazon,69.99,USD,https://psu.live/psus/msi-mag-a750be-750w-80-bronze-semi-modular,Pricify,2026-11-15
+4e736ab9-c9fc-4ebe-ae55-734f4308e080,psu,US,Newegg,116.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-1200w-atx-1200w-80-gold-fully-modular-atx-31,Pricify,2026-12-06
+52075b22-9073-4b73-ae67-96695c375c4f,psu,US,Newegg,89.99,USD,https://psu.live/psus/asus-prime-750w-80-gold-fully-modular-atx-30,Pricify,2026-11-29
+588a90e4-5d34-4db2-808f-5aab705c4162,psu,US,Newegg,142.99,USD,https://psu.live/psus/silverstone-750w-750w-80-gold,Pricify,2026-12-13
+58d1703c-bb94-406f-8ac1-7adc476371da,psu,US,Newegg,279.99,USD,https://psu.live/psus/corsair-hx1200i-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+62108dd6-df4d-4df1-bb13-83644d858991,psu,US,Amazon,89.99,USD,https://psu.live/psus/msi-mag-a750gl-750w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+65248196-cf73-4005-8376-0f0bca2d05d6,psu,US,Amazon,117.55,USD,https://psu.live/psus/thermaltake-toughpower-gt-1000w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+65a7c3ea-6651-48a0-9c18-abfdfcbf78e0,psu,US,Amazon,124.99,USD,https://psu.live/psus/nzxt-atx-31-850w-80-gold-fully-modular-atx-31-2,Pricify,2026-12-06
+664405c2-d0c1-4258-8add-fc519184bd21,psu,US,Micro Center (in store),211.99,USD,https://psu.live/psus/asus-rog-strix-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-11-22
+6746de8e-2139-40e1-9548-1604b40b44ad,psu,US,Newegg,114.9,USD,https://psu.live/psus/montech-century-ii-1200w-80-platinum-fully-modular,Pricify,2026-12-06
+6ecd8037-38c2-4b09-ab3c-07852d1ce580,psu,US,B&H Photo,189.99,USD,https://psu.live/psus/asus-tuf-1000w-80-gold-fully-modular,Pricify,2026-11-29
+727d93fb-546a-45a3-a672-c71c84c5b2ab,psu,US,Amazon,120.04,USD,https://psu.live/psus/thermaltake-toughpower-gf3-850w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+74143bb4-2fec-492c-9655-a2fbeb53946d,psu,US,Amazon,109.91,USD,https://psu.live/psus/rosewill-vmg-1000w-80-gold-1000w-80-gold-fully-modular-atx-30,Pricify,2026-12-13
+7a4b1414-64ed-4883-8b28-e68ecb38a6c9,psu,US,Micro Center (in store),159.99,USD,https://psu.live/psus/msi-mag-a1250gl-1250w-80-gold-atx-31,Pricify,2026-12-13
+7b9be75b-da3d-40e1-bda3-5a9933459eb3,psu,US,Micro Center (in store),109.99,USD,https://psu.live/psus/msi-mag-a1000gls-1000w-80-gold-fully-modular-atx-31,Pricify,2026-11-29
+7ccff2c1-2a20-4aae-95cd-a31594aa4a4b,psu,US,Amazon,79.99,USD,https://psu.live/psus/thermaltake-smart-bm3-850w-80-bronze-semi-modular-atx-30,Pricify,2026-12-13
+80b4ed57-2ccf-441a-8c8b-39fb7523bb9a,psu,US,Central Computers (in store),259.99,USD,https://psu.live/psus/seasonic-vertex-px-1000-1000w-80-platinum-fully-modular-atx-30,Pricify,2026-12-13
+83e2dd25-2d1a-47b0-aedb-60f778e81309,psu,US,B&H Photo,307.99,USD,https://psu.live/psus/seasonic-vertex-px-1200-1200w-80-platinum-fully-modular-atx-30,Pricify,2026-12-13
+86a95da4-115d-4375-a073-6aa70a794b78,psu,US,Amazon,149.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-1000w-80-gold-fully-modular-atx-31-2,Pricify,2026-12-13
+937dd5fa-0fb8-4429-84f2-4f4f15245e48,psu,US,Micro Center (in store),799.99,USD,https://psu.live/psus/super-flower-leadex-2800w-80-titanium-fully-modular-atx-31,Pricify,2026-11-22
+94190ab9-094e-47b3-906f-68f85b910063,psu,US,Micro Center (in store),299.99,USD,https://psu.live/psus/thermaltake-toughpower-gf3-1650w-80-gold-fully-modular-atx-30,Pricify,2026-11-15
+96154827-9e13-4b49-bb78-e9cd8e0eaa01,psu,US,Amazon,139.99,USD,https://psu.live/psus/corsair-rm1000e-fully-modular-low-noise-1000w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+9a7c181c-4e10-4d78-9524-c8ded8b6ec28,psu,US,B&H Photo,109.9,USD,https://psu.live/psus/be-quiet-pure-power-850w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+9fceaba7-1519-432c-a699-9afa0cd534f3,psu,US,Newegg,39.99,USD,https://psu.live/psus/thermaltake-smart-500w-80,Pricify,2026-12-13
+a1d44606-a38f-4f4f-9c13-d2ad771c9a64,psu,US,Newegg,89.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-850w-80-gold-atx-31,Pricify,2026-12-13
+a32f75bc-f526-4a84-b1da-4a31692f93d2,psu,US,Amazon,149.99,USD,https://psu.live/psus/thermaltake-toughpower-gf-a3-snow-1050w-80-gold-atx-30,Pricify,2026-12-13
+a3ab90c3-9ff0-4c49-b029-e1d0bb821efa,psu,US,Amazon,119.99,USD,https://psu.live/psus/thermaltake-toughpower-gf-a3-1050w-80-gold-fully-modular-atx-30,Pricify,2026-12-13
+a45b300e-6d5a-43f4-969e-3fa43239a40d,psu,US,Amazon,159.99,USD,https://psu.live/psus/super-flower-leadex-vii-xp-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+a46313dd-452d-4ffa-a48c-077029c16de0,psu,US,Newegg,42.99,USD,https://psu.live/psus/thermaltake-smart-600w-80,Pricify,2026-12-13
+a692ae0a-c9f5-44e1-95be-814ee21803c6,psu,US,Newegg,69.99,USD,https://psu.live/psus/thermaltake-gf1-750w-80-gold-fully-modular,Pricify,2026-12-13
+a7c84ddb-50fe-47bc-97a8-19f73a624963,psu,US,Micro Center (in store),149.99,USD,https://psu.live/psus/super-flower-leadex-vii-xp-pro-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-11-29
+ac1a9b19-6561-47fd-aed6-5e9fb3ecbbab,psu,US,Newegg,79.9,USD,https://psu.live/psus/montech-century-ii-850w-80-platinum-fully-modular,Pricify,2026-12-06
+af884067-3af8-4047-b7ad-e879754848a5,psu,US,Central Computers (in store),559.99,USD,https://psu.live/psus/seasonic-prime-tx-1600-1600w-80-titanium-fully-modular-atx-31,Pricify,2026-12-13
+b7b94b98-24fd-428a-a118-46bceb160339,psu,US,Newegg,84.99,USD,https://psu.live/psus/thermaltake-toughpower-gt-750w-80-gold-atx-31,Pricify,2026-12-13
+bad41e49-0a8d-4994-9653-efd04b809912,psu,US,Amazon,122.99,USD,https://psu.live/psus/msi-a850gls-mlg-edition-850w-80-gold-fully-modular-atx-31,Pricify,2026-11-15
+c21f1603-dc21-4ef0-b798-47fc5287ab3e,psu,US,Newegg,99.9,USD,https://psu.live/psus/montech-century-ii-1050w-80-platinum-fully-modular,Pricify,2026-12-06
+c3fd0787-a223-467c-abc4-e6327e928738,psu,US,Amazon,59.99,USD,https://psu.live/psus/msi-mag-a650bn-650w-80-bronze-atx-31,Pricify,2026-11-29
+c46ce72e-7bcc-408c-aaf9-e89a73ecef40,psu,US,Amazon,389.99,USD,https://psu.live/psus/asus-rog-thor-1000w-platinum-1000w-80-platinum-atx-31,Pricify,2026-11-22
+c567736b-49b3-47c5-b355-22d7d11e5783,psu,US,Amazon,54.99,USD,https://psu.live/psus/msi-mag-a650bn-650w-80-bronze,Pricify,2026-11-22
+cf7b2174-fa45-40b1-8fb9-7d413ff93e9a,psu,US,Amazon,169.99,USD,https://psu.live/psus/thermaltake-toughpower-gf3-1000w-atx-1000w-80-gold-fully-modular-atx-31,Pricify,2026-11-15
+d0298eac-0150-4029-945a-a3fcbb08c8f2,psu,US,Micro Center (in store),169.99,USD,https://psu.live/psus/super-flower-leadex-iii-ge-gold-1300w-80-platinum-fully-modular-atx-31,Pricify,2026-11-15
+d07daad5-3f4a-47eb-828c-e15207f76028,psu,US,Amazon,129.0,USD,https://psu.live/psus/asus-prime-850w-gold-850w-80-gold-fully-modular-atx-30,Pricify,2026-12-13
+d0a6a10a-ed8e-416f-8709-d5aec483256f,psu,US,Newegg,119.99,USD,https://psu.live/psus/nzxt-atx-31-1200w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+d3e4c18c-34e4-4d0b-b656-f11b9723937a,psu,US,Central Computers (in store),94.99,USD,https://psu.live/psus/msi-mag-a850gl-850w-80-gold-atx-31,Pricify,2026-12-13
+d91c78f0-310b-43ec-9059-c0c5f6a0e9a8,psu,US,Amazon,74.99,USD,https://psu.live/psus/thermaltake-gf1-850w-80-gold-fully-modular,Pricify,2026-11-29
+df85e091-2b36-4333-8885-8e22f6955e40,psu,US,Central Computers (in store),469.99,USD,https://psu.live/psus/seasonic-prime-px-1600-1600w-80-titanium-fully-modular-atx-31,Pricify,2026-12-13
+e31f539a-6b79-4ca9-b213-9a59868801d6,psu,US,Newegg,479.99,USD,https://psu.live/psus/seasonic-prime-tx-1300-1300w-80-titanium-fully-modular-2,Pricify,2026-11-22
+e544099a-38be-44ec-834a-2802432dd1ad,psu,US,Newegg,159.99,USD,https://psu.live/psus/lian-li-sx1200p-platinum-1200w-compact-1200w-80-platinum-fully-modular-atx-31,Pricify,2026-12-06
+e5d552f2-3d56-4ccc-8a1f-93f916aef311,psu,US,Micro Center (in store),239.99,USD,https://psu.live/psus/asus-rog-strix-1000w-platinum-1000w-80-platinum-fully-modular-atx-31-2,Pricify,2026-12-06
+e9b6e689-e31e-41e7-96a3-36dbc4e04828,psu,US,Micro Center (in store),74.99,USD,https://psu.live/psus/msi-mag-a650gls-650w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+ec1a0a97-b826-4b18-a72f-aa514d428b69,psu,US,Newegg,129.9,USD,https://psu.live/psus/be-quiet-pure-power-1000w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+ef595478-e6f3-4c42-acc8-0d6b3e703715,psu,US,Amazon,84.94,USD,https://psu.live/psus/thermaltake-toughpower-gt-750w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+efd088ae-f796-4d90-a727-bc76fb2bda6c,psu,US,Amazon,45.99,USD,https://psu.live/psus/rosewill-vsb-650w-80-bronze-semi-modular-atx-30,Pricify,2026-11-29
+f084ae3e-b076-41fe-be99-b71fd8f18882,psu,US,Micro Center (in store),149.99,USD,https://psu.live/psus/lian-li-sx1000p-1000w-80-platinum-fully-modular-atx-31,Pricify,2026-12-13
+f75bfa00-b690-48cf-868e-90f5cb7a7fd7,psu,US,Newegg,109.99,USD,https://psu.live/psus/msi-mpg-a1000gs-1000w-80-gold-fully-modular-server,Pricify,2026-12-06
+fa04b07e-26d0-4d0b-8dce-483c68018950,psu,US,Amazon,144.34,USD,https://psu.live/psus/nzxt-atx-31-1000w-80-gold-fully-modular-atx-31,Pricify,2026-12-13
+fb9a3ce5-32dd-45f2-9bc9-6d5350476ded,psu,US,Micro Center (in store),153.59,USD,https://psu.live/psus/asus-tuf-1200w-80-gold-fully-modular-atx-30,Pricify,2026-12-06
+fd73e29c-d1a1-4790-8c2a-2a136ed0ab83,psu,US,Amazon,89.99,USD,https://psu.live/psus/rosewill-cmg5-1200w-1200w-80-gold-fully-modular-atx-30,Pricify,2026-12-06
+026501cc-6e0d-4b67-be7d-b3942d000f77,ram,US,Newegg,999.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-32gb-ddr5-4800-cl36-ecc-rdimm,Pricify,2026-12-06
+03a6ca15-5948-48e1-a8d4-4a8bdbddc83e,ram,US,Amazon,1832.33,USD,https://rams.live/memory/kingston-fury-beast-64gb-2x32gb-ddr5-6400-cl32,Pricify,2026-12-13
+03dba6f4-0c0d-47a7-95f2-92e35defceb2,ram,US,Micro Center (in store),159.99,USD,https://rams.live/memory/patriot-viper-steel-16gb-2x8gb-ddr4-3600-cl17,Pricify,2026-11-15
+04e9c809-5fd4-4994-ad10-c7ff5431a541,ram,US,Micro Center (in store),499.99,USD,https://rams.live/memory/crucial-pro-64gb-2x32gb-ddr4-3200-cl22,Pricify,2026-12-13
+074726b8-0665-4d4b-abb2-e5c7f4665d9a,ram,US,Newegg,134.99,USD,https://rams.live/memory/gskill-ripjaws-v-16gb-2x8gb-ddr4-3200-cl16,Pricify,2026-12-13
+09bd609e-b4a9-4a53-b8ab-fa38c01b9e0c,ram,US,Newegg,2846.99,USD,https://ecc.live/memory/teamgroup-t-create-master-64gb-4x16gb-ddr5-6000-cl32-ecc-rdimm,Pricify,2026-12-13
+0abc19f8-a5a8-4aad-9227-48af6c1b7f7e,ram,US,Micro Center (in store),449.99,USD,https://rams.live/memory/patriot-viper-venom-32gb-2x16gb-ddr5-6000-cl36-2,Pricify,2026-12-13
+1345012d-f7fd-4e6d-899e-6dc3ca094f5f,ram,US,Amazon,32.01,USD,https://rams.live/memory/crucial-4gb-ddr3-cl11-ct51264bd160b,Pricify,2026-11-29
+135c62bb-3395-4de4-988d-35d83a814551,ram,US,Newegg,509.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6000-cl38,Pricify,2026-11-29
+1555eede-7e03-4038-824d-91d8fb21a6e2,ram,US,Micro Center (in store),539.99,USD,https://rams.live/memory/gskill-ripjaws-s5-32gb-2x16gb-ddr5-6000-cl36,Pricify,2026-12-13
+1770ad29-c124-482d-89c0-f2971bf03b9c,ram,US,Amazon,254.99,USD,https://rams.live/memory/pny-xlr8-32gb-2x16gb-ddr4-3200-cl16,Pricify,2026-12-13
+1a3ba1b2-c244-4ab4-bffa-9b598b6a8f93,ram,US,Amazon,279.99,USD,https://rams.live/memory/corsair-vengeance-rgb-pro-32gb-2x16gb-ddr4-3200-cl16-2,Pricify,2026-12-06
+1aa88275-659f-4833-b10a-61bd131a684c,ram,US,Micro Center (in store),1299.99,USD,https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-5600-cl40-3,Pricify,2026-12-13
+1b318d69-8900-4dd4-a8ab-1b8d59949811,ram,US,B&H Photo,479.99,USD,https://rams.live/memory/patriot-viper-steel-64gb-2x32gb-ddr4-3600-cl18,Pricify,2026-11-29
+216ba1df-1dbc-4384-bf22-64244ef30a0d,ram,US,Micro Center (in store),689.99,USD,https://rams.live/memory/patriot-viper-steel-64gb-2x32gb-ddr4-3200-cl16,Pricify,2026-12-13
+27988af0-b7d8-44f3-b82a-0f99ff920000,ram,US,Micro Center (in store),469.99,USD,https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl36,Pricify,2026-12-06
+28b903eb-b5b3-4066-9ff5-fd7e0ea3d5db,ram,US,B&H Photo,3145.99,USD,https://rams.live/memory/teamgroup-t-create-expert-128gb-2x64gb-ddr5-6400-cl42-2,Pricify,2026-12-13
+2be99e56-7109-4e4c-ad74-b4f73c694c98,ram,US,Micro Center (in store),499.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-12-06
+2bfdfcb9-4dd8-4dc2-81d6-0311f1f4769e,ram,US,Micro Center (in store),599.99,USD,https://rams.live/memory/gskill-trident-z5-neo-rgb-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-11-29
+2c83fa04-3844-49a1-8615-49f4b145916e,ram,US,B&H Photo,3145.99,USD,https://rams.live/memory/teamgroup-t-create-expert-128gb-2x64gb-ddr5-6400-cl42,Pricify,2026-12-13
+2ddbfb86-b929-4168-9d29-f23ab488839c,ram,US,Micro Center (in store),232.99,USD,https://rams.live/memory/patriot-viper-steel-32gb-2x16gb-ddr4-3200-cl16,Pricify,2026-12-06
+2eb58b6b-f039-4d38-a158-e74b69b318c0,ram,US,Amazon,914.15,USD,https://rams.live/memory/kingston-fury-renegade-rgb-memoria-32gb-2x16gb-ddr5-7200,Pricify,2026-12-06
+3051eec3-ce55-471f-b9e9-924cab1ed06b,ram,US,Micro Center (in store),1199.99,USD,https://rams.live/memory/teamgroup-t-create-expert-64gb-2x32gb-ddr5-6000-cl34-2,Pricify,2026-12-06
+310439b3-72a5-4f33-8ef7-ecddca1f14cf,ram,US,Micro Center (in store),699.99,USD,https://rams.live/memory/corsair-dominator-titanium-rgb-32gb-2x16gb-ddr5-7200-cl34,Pricify,2026-11-29
+3400d8e0-2abe-4b7c-8abc-17196d706e27,ram,US,Micro Center (in store),539.99,USD,https://rams.live/memory/gskill-flare-x5-32gb-2x16gb-ddr5-6000-cl36-2,Pricify,2026-12-13
+3782518d-e151-425f-831e-490bf2436080,ram,US,Micro Center (in store),469.99,USD,https://rams.live/memory/teamgroup-t-create-expert-32gb-2x16gb-ddr5-6400-cl32-2,Pricify,2026-12-13
+38d74d36-cc1a-4dab-858e-af046b3214ef,ram,US,Amazon,219.99,USD,https://rams.live/memory/pny-xlr8-32gb-2x16gb-ddr4-3200-cl16-2,Pricify,2026-12-13
+3aa2e225-9f6e-4ab3-b0ce-ed2eeb2b8d80,ram,US,Amazon,156.77,USD,https://rams.live/memory/pny-xlr8-16gb-2x8gb-ddr4-3600-cl18,Pricify,2026-12-13
+3d6726c2-2121-48cd-87af-e0c2a3ca2dbf,ram,US,B&H Photo,266.99,USD,https://rams.live/memory/patriot-viper-venom-16gb-2x8gb-ddr5-5600-cl40,Pricify,2026-11-22
+3e79f859-bfdc-4db9-95ea-285bccc892ff,ram,US,B&H Photo,25.0,USD,https://rams.live/memory/patriot-signature-line-8gb-ddr3-1600-cl11,Pricify,2026-12-06
+4003dd50-671a-494e-a9da-13b30f75e88e,ram,US,Best Buy,474.99,USD,https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl36-4,Pricify,2026-11-22
+42866fb2-a1d2-4556-a7d8-bd838d113f92,ram,US,Micro Center (in store),599.99,USD,https://rams.live/memory/gskill-trident-z5-rgb-32gb-2x16gb-ddr5-6400-cl32-3,Pricify,2026-12-06
+4deb4c94-96e0-411b-83aa-4d2ca66b0c8d,ram,US,Newegg,274.99,USD,https://rams.live/memory/gskill-tridentz-rgb-32gb-2x16gb-ddr4-3600-cl16,Pricify,2026-12-13
+52ed6d53-1cf9-498d-8449-4de8a2eb0e5d,ram,US,Amazon,751.13,USD,https://rams.live/memory/kingston-fury-renegade-rgb-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-11-29
+54bd8722-e29e-41c7-b2d7-c7aadb95ee44,ram,US,Newegg,129.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-16gb-2x8gb-ddr4-3200-cl16-2,Pricify,2026-11-29
+57b5daa1-3969-470e-bf70-ce4144615a64,ram,US,Newegg,379.99,USD,https://rams.live/memory/kingston-fury-beast-16gb-2x8gb-ddr5-6000-cl30-2,Pricify,2026-11-29
+5a93236b-bddc-445d-b2d5-ae82de9d77c7,ram,US,Micro Center (in store),324.99,USD,https://rams.live/memory/patriot-viper-steel-32gb-2x16gb-ddr4-3600-cl18,Pricify,2026-12-13
+5b182ea5-7c2a-4825-9c99-5f4e5dc04a22,ram,US,Micro Center (in store),259.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr4-3200-cl16-2,Pricify,2026-11-15
+62f34431-d140-4057-8efe-144ff04a04fc,ram,US,Amazon,149.99,USD,https://rams.live/memory/corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200-cl16,Pricify,2026-12-13
+6749c7f3-e53a-424d-ba73-3dba2077306b,ram,US,Amazon,1784.62,USD,https://rams.live/memory/kingston-fury-beast-64gb-2x32gb-ddr5-6400-cl32-4,Pricify,2026-12-13
+6a2ae9fe-a582-4240-9173-61091e4fcb4f,ram,US,B&H Photo,1759.99,USD,https://rams.live/memory/teamgroup-t-create-expert-96gb-2x48gb-ddr5-6400-cl32,Pricify,2026-11-29
+6bbe0132-aed9-43fa-9879-e2ddcd30e3b4,ram,US,Newegg,724.99,USD,https://rams.live/memory/corsair-dominator-titanium-32gb-2x16gb-ddr5-7000-cl34-2,Pricify,2026-11-15
+6c31c989-9c24-4aa4-bc7b-be7bd4dccb33,ram,US,Micro Center (in store),325.99,USD,https://rams.live/memory/patriot-viper-venom-16gb-ddr5-6000-cl30,Pricify,2026-12-13
+709f860e-656d-46a6-8adb-950635e1610b,ram,US,Amazon,656.99,USD,https://rams.live/memory/kingston-fury-beast-32gb-2x16gb-ddr5-5200-cl40,Pricify,2026-12-13
+72ab8f33-2b16-4245-9dc6-d3c2d748935e,ram,US,Newegg,599.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-32gb-ddr5-6400-cl32-ecc-rdimm-2,Pricify,2026-12-13
+773b4b94-c12b-4aa3-aec1-d970ef13afec,ram,US,Newegg,999.99,USD,https://rams.live/memory/corsair-vengeance-64gb-2x32gb-ddr5-6000-2,Pricify,2026-12-06
+7f944717-7c1c-4800-a7d2-d72e6f73f7da,ram,US,Micro Center (in store),149.99,USD,https://rams.live/memory/teamgroup-t-force-vulcan-z-16gb-2x8gb-ddr4-3200-cl16,Pricify,2026-11-29
+87c2e63c-6d6d-4cf5-b0f6-8f80d60e860a,ram,US,Newegg,579.99,USD,https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-11-22
+8b1e4666-6e88-4994-b613-45acae37469f,ram,US,Micro Center (in store),65.99,USD,https://rams.live/memory/patriot-viper-16gb-2x8gb-ddr3-1600-cl10,Pricify,2026-12-13
+8be80447-ba24-411b-bc1a-d534ae6d8306,ram,US,Amazon,72.98,USD,https://rams.live/memory/crucial-8gb-ddr4-3200-cl22-ct8g4dfra32a,Pricify,2026-11-22
+8ce23a0b-da03-4e44-b381-1f2a49609add,ram,US,Newegg,239.99,USD,https://rams.live/memory/teamgroup-t-force-vulcan-z-32gb-2x16gb-ddr4-3200-cl16,Pricify,2026-12-06
+8d910dac-e1de-414e-9bca-e13edd4ca23e,ram,US,Micro Center (in store),2599.99,USD,https://ecc.live/memory/teamgroup-t-create-master-overclocking-64gb-4x16gb-ddr5-6400-cl32-rdimm,Pricify,2026-12-13
+912ddf9f-66c0-4e8a-88ac-4a978479bddf,ram,US,Amazon,872.17,USD,https://rams.live/memory/kingston-fury-beast-32gb-2x16gb-ddr5-6000-cl30-3,Pricify,2026-12-13
+93d80e2c-f20b-4983-80a0-891f3f0b4c06,ram,US,Micro Center (in store),469.99,USD,https://rams.live/memory/teamgroup-t-create-expert-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-11-22
+9493fcc5-8532-4ec9-a57a-01dec63016b0,ram,US,Micro Center (in store),20.99,USD,https://rams.live/memory/patriot-signature-4gb-ddr3-1600-cl11,Pricify,2026-12-06
+9868dad6-ef57-4875-9e36-7909fa711620,ram,US,Amazon,695.0,USD,https://rams.live/memory/kingston-fury-beast-rgb-32gb-2x16gb-ddr5-6000-cl30,Pricify,2026-12-13
+98adf259-eb6f-4c04-bd4a-75fd75fe7314,ram,US,Micro Center (in store),3399.99,USD,https://rams.live/memory/kingston-fury-beast-128gb-2x64gb-ddr5-128,Pricify,2026-12-13
+9b2e2bff-7e95-4f82-be81-c4b089f66fbf,ram,US,Newegg,1099.99,USD,https://rams.live/memory/gskill-flare-x5-64gb-2x32gb-ddr5-6000-cl36,Pricify,2026-12-13
+9d3ea2f5-c52e-4295-9905-e496684e3715,ram,US,Micro Center (in store),1119.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-64gb-2x32gb-ddr5-6000-cl38-2,Pricify,2026-11-29
+9d861ef6-90c8-4818-a244-68f5817a6618,ram,US,Micro Center (in store),489.99,USD,https://rams.live/memory/patriot-viper-venom-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-12-13
+9f4fd702-7efa-4a88-bfd6-97aaf069dc75,ram,US,Micro Center (in store),999.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-64gb-2x32gb-ddr5-6000-cl38,Pricify,2026-12-13
+a26d1f31-6cf7-4682-a2db-abebb7bfbcc1,ram,US,Micro Center (in store),118.99,USD,https://rams.live/memory/patriot-viper-steel-16gb-2x8gb-ddr4-3200-cl16,Pricify,2026-12-06
+a3d5f2fb-118e-4998-9674-02fb759569bb,ram,US,Micro Center (in store),509.99,USD,https://rams.live/memory/teamgroup-t-create-expert-32gb-2x16gb-ddr5-6000-cl30,Pricify,2026-12-13
+a743f7bd-bdaf-4d25-820b-96e9b3293d34,ram,US,Newegg,692.99,USD,https://rams.live/memory/gskill-trident-z5-neo-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-11-29
+a7ff63a8-de63-4e69-a7a2-535b5ce32ef1,ram,US,B&H Photo,229.99,USD,https://rams.live/memory/corsair-vengeance-16gb-ddr5-4800-cl40-so-dimm,Pricify,2026-12-06
+a80af044-ea86-4564-afd7-7388f410c03e,ram,US,Amazon,519.99,USD,https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-11-29
+a8c05607-2c38-4ded-80bb-fe0fb99c02e5,ram,US,Micro Center (in store),599.99,USD,https://rams.live/memory/gskill-trident-z5-neo-rgb-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-12-13
+a9d2ee70-51a7-4e44-86ab-37b308170231,ram,US,Newegg,569.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6000-cl30,Pricify,2026-12-13
+a9f470c2-f4b3-4fad-bfeb-bbd180bac8e9,ram,US,Newegg,269.99,USD,https://rams.live/memory/gskill-trident-z-neo-32gb-2x16gb-ddr4-3600-cl16,Pricify,2026-12-13
+ab361feb-fd36-45bd-819e-33ef46c45876,ram,US,Micro Center (in store),439.99,USD,https://rams.live/memory/crucial-pro-overclocking-32gb-2x16gb-ddr5-6000-cl36,Pricify,2026-12-13
+ac70bbab-c7a9-4a15-b79f-d957920ba71a,ram,US,Amazon,1521.16,USD,https://rams.live/memory/kingston-fury-beast-rgb-64gb-2x32gb-ddr5-6000,Pricify,2026-12-13
+adbcdf75-3c20-4ccd-a199-d8ed7e864209,ram,US,Micro Center (in store),499.99,USD,https://rams.live/memory/teamgroup-t-force-vulcan-32gb-2x16gb-ddr5-6000-cl38,Pricify,2026-12-13
+b436f2d8-1942-4353-b05b-f82bc776fde4,ram,US,B&H Photo,5783.99,USD,https://ecc.live/memory/teamgroup-t-create-master-128gb-8x16gb-ddr5-6400-cl32-ecc-rdimm,Pricify,2026-12-13
+b7aa4c83-2bd0-4711-ab85-6c4431d81a7e,ram,US,Micro Center (in store),4599.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-128gb-4x32gb-ddr5-5600-cl28-ecc-rdimm,Pricify,2026-12-13
+ba63a6a9-75e1-4206-ba7d-f28c2ad601d8,ram,US,Amazon,333.99,USD,https://rams.live/memory/corsair-vengeance-lpx-32gb-2x16gb-ddr4-3600-cl18,Pricify,2026-12-13
+bdd725c7-e303-4637-9a4f-5fb7f8147640,ram,US,Newegg,499.99,USD,https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl36-2,Pricify,2026-11-15
+c013fa0f-d9af-4aa8-980b-3c88a8e02682,ram,US,Micro Center (in store),492.99,USD,https://rams.live/memory/crucial-pro-overclocking-32gb-2x16gb-ddr5-6400-cl32,Pricify,2026-12-13
+c6ddc5ed-8846-4bf5-bc53-606f85216f77,ram,US,B&H Photo,248.99,USD,https://rams.live/memory/corsair-vengeance-lpx-32gb-2x16gb-ddr4-3200-cl16,Pricify,2026-12-13
+c78743ed-5640-467d-a871-69d67a2012ea,ram,US,Amazon,1503.99,USD,https://rams.live/memory/kingston-fury-beast-64gb-2x32gb-ddr5-6000-cl30-3,Pricify,2026-12-13
+c7c35e8b-849f-447e-accf-381c7d5575a1,ram,US,Amazon,297.79,USD,https://rams.live/memory/kingston-fury-beast-16gb-ddr5-5200-cl40,Pricify,2026-12-13
+c8d02b73-0d3f-4918-98d0-c172e962b4f0,ram,US,Newegg,499.99,USD,https://rams.live/memory/gskill-ripjaws-v-64gb-4x16gb-ddr4-3200-cl16,Pricify,2026-11-29
+c91632bd-6f3a-44a1-ab91-e9cc3ca6b2dc,ram,US,B&H Photo,539.99,USD,https://rams.live/memory/teamgroup-t-create-expert-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-11-22
+ce51159d-dea5-41cc-b380-ae6626aaecb4,ram,US,Micro Center (in store),499.99,USD,https://rams.live/memory/gskill-flare-x5-32gb-2x16gb-ddr5-6000-cl28,Pricify,2026-12-13
+d054a46a-4ab1-48c2-8fdf-1ab49abf3bca,ram,US,Amazon,1237.99,USD,https://rams.live/memory/corsair-vengeance-64gb-2x32gb-ddr5-6000-cl30,Pricify,2026-12-06
+d0bc247a-11fe-4ced-ba04-07e401be2f6b,ram,US,B&H Photo,1759.99,USD,https://rams.live/memory/teamgroup-t-create-expert-96gb-2x48gb-ddr5-6400-cl32-2,Pricify,2026-12-13
+d11e7c3d-d5e7-426d-90f1-7d37f872e217,ram,US,Amazon,1722.49,USD,https://rams.live/memory/kingston-fury-beast-64gb-2x32gb-ddr5-6000-cl30,Pricify,2026-11-29
+d321b543-51a3-4961-a37e-1a743580b7e8,ram,US,Amazon,1338.99,USD,https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-6400-cl32-2,Pricify,2026-11-22
+d62580e0-05d4-4ff0-a99d-e1738ab02af3,ram,US,Micro Center (in store),459.99,USD,https://rams.live/memory/klevv-bolt-v-32gb-2x16gb-ddr5-6000-cl36,Pricify,2026-12-13
+dd59f1e0-bae6-46b3-a7cd-edd650d4f9f4,ram,US,Amazon,416.79,USD,https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6400-cl36-2,Pricify,2026-12-13
+e7e47c01-4886-4efb-add6-e6a7e52b9e6a,ram,US,Micro Center (in store),1299.99,USD,https://rams.live/memory/patriot-viper-venom-64gb-2x32gb-ddr5-6000-cl36,Pricify,2026-12-13
+e86b7375-f358-4fff-a09d-e05f42e474f2,ram,US,Amazon,99.99,USD,https://rams.live/memory/pny-performance-16gb-ddr4-3200-cl22,Pricify,2026-12-13
+ea685941-e9d1-48a4-bfd6-ab554fdcfe97,ram,US,Micro Center (in store),4799.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-128gb-4x32gb-ddr5-6400-cl32-rdimm,Pricify,2026-12-13
+ed8ea91e-b4b1-412a-99be-aefe8c1cfedf,ram,US,CDW,1516.99,USD,https://ecc.live/memory/kingston-32gb-ddr5-5600-cl46-ksm56e46bd8km-32ha,Pricify,2026-12-13
+f253edaa-833d-4c41-b1bf-684e64135e87,ram,US,Amazon,144.89,USD,https://rams.live/memory/pny-performance-8gb-ddr5-5600-cl46,Pricify,2026-12-06
+f48072b8-7297-4a3e-93b3-8af636907aa0,ram,US,Newegg,1129.99,USD,https://rams.live/memory/gskill-trident-z5-royal-neo-32gb-2x16gb-ddr5-6000-cl28-2,Pricify,2026-11-15
+f5b7c1d8-6fe5-4eb2-916f-ac5c52634ade,ram,US,Amazon,1170.63,USD,https://rams.live/memory/kingston-fury-beast-64gb-2x32gb-ddr5-6000-cl36,Pricify,2026-12-13
+f5c595d0-8830-466d-bba8-d1f24747d8ac,ram,US,Newegg,1399.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-32gb-ddr5-5600-cl28-ecc-rdimm,Pricify,2026-11-29
+f63157e7-ee93-454b-9e4c-1e79dea559ad,ram,US,B&H Photo,469.99,USD,https://rams.live/memory/pny-performance-32gb-2x16gb-ddr5-5600-cl46,Pricify,2026-12-06
+f79c4393-863e-4361-8cc8-744eb89097c2,ram,US,Newegg,569.99,USD,https://rams.live/memory/teamgroup-t-force-delta-rgb-32gb-2x16gb-ddr5-6000-cl30-2,Pricify,2026-12-13
+f8d982de-b25e-40db-a196-1eb670158848,ram,US,B&H Photo,239.99,USD,https://rams.live/memory/pny-xlr8-32gb-2x16gb-ddr4-3600-cl18-2,Pricify,2026-11-29
+fa3c625d-3ff0-4e03-81cc-681aae0392f6,ram,US,Newegg,1399.99,USD,https://ecc.live/memory/kingston-fury-renegade-pro-32gb-ddr5-6400-cl32-ecc-rdimm,Pricify,2026-11-29
+fdacd544-4282-40e5-8b83-08fa59d89671,ram,US,Micro Center (in store),529.99,USD,https://rams.live/memory/teamgroup-t-force-xtreem-argb-32gb-2x16gb-ddr5-8000-cl38,Pricify,2026-12-06
+036ace82-80b8-4408-bde3-359bc999ee80,storage,US,Amazon,155.5,USD,https://ssd.live/ssds/kingston-nv3-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+04ae6102-21a2-484d-b949-fb5720dd38a9,storage,US,Micro Center (in store),449.99,USD,https://ssd.live/ssds/western-digital-wd_black-sn8100-bare-drive-2tb-m2-2280,Pricify,2026-11-29
+060a50e7-3cfd-4582-9b81-ead8ed1c1dee,storage,US,Samsung Store,209.99,USD,https://ssd.live/ssds/samsung-990-pro-w-heatsink-2tb-m2-2280-nvme,Pricify,2026-12-06
+0a60bddc-4201-4508-8390-2e842a2a4382,storage,US,Newegg,159.99,USD,https://ssd.live/ssds/sandisk-extreme-1tb-m2-2280-nvme-pcie-40,Pricify,2026-11-29
+10606384-b997-460e-818c-82e0fd513283,storage,US,Amazon,339.99,USD,https://ssd.live/ssds/lexar-nm1090-2tb-m2-2280-nvme-pcie-50,Pricify,2026-12-06
+18e3b4f5-7f63-4cf9-a266-141344d2cd82,storage,US,B&H Photo,379.74,USD,https://ssd.live/ssds/samsung-990-pro-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+19174a92-15a0-4561-9d13-375e36c1edca,storage,US,Amazon,279.95,USD,https://ssd.live/ssds/kingston-nv3-2tb-m2-2280-nvme,Pricify,2026-11-22
+19456d3f-9323-46a5-9cce-7db3454eff3e,storage,US,Newegg,159.99,USD,https://ssd.live/ssds/klevv-cras-c910g-1tb-m2-2280-nvme-pcie-40-with-heatsink,Pricify,2026-12-13
+2bff6313-85a3-42bf-b556-40fee1387ea3,storage,US,Newegg,229.99,USD,https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50,Pricify,2026-12-13
+3656fcb5-05ef-4167-8d7d-b348ea9e451a,storage,US,Micro Center (in store),349.99,USD,https://ssd.live/ssds/western-digital-black-sn7100-2tb-m2-2280-nvme-pcie-40-2,Pricify,2026-12-13
+47404e2a-df76-422b-987c-0e26e4cf8130,storage,US,Micro Center (in store),289.99,USD,https://ssd.live/ssds/inland-qn450-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+4c476b2e-d80a-47d2-b2e2-6b48e8641010,storage,US,Central Computers (in store),179.99,USD,https://ssd.live/ssds/crucial-p510-1tb-m2-2280-nvme-pcie-50-2,Pricify,2026-12-13
+54279588-d85b-4f5b-8497-c15d645a58c4,storage,US,B&H Photo,323.57,USD,https://ssd.live/ssds/samsung-990-pro-w-heatsink-1tb-m2-2280-nvme,Pricify,2026-12-13
+58e0955c-edca-41b6-8a26-60bd6033e465,storage,US,Central Computers (in store),689.99,USD,https://ssd.live/ssds/samsung-990-evo-plus-4tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+5a897032-3178-4996-9d92-373291d17644,storage,US,Micro Center (in store),319.99,USD,https://ssd.live/ssds/lexar-nm790-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+5affddfa-ce8e-4221-a106-20fc98590a4d,storage,US,Central Computers (in store),379.99,USD,https://ssd.live/ssds/samsung-990-evo-plus-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+5b4099e1-aa6d-4f22-a50e-da37b642349d,storage,US,Micro Center (in store),199.99,USD,https://ssd.live/ssds/sandisk-plus-1tb-m2-2280-nvme-pcie-30,Pricify,2026-12-13
+5df93e6f-46a8-48d9-b796-f3521af75c1a,storage,US,Micro Center (in store),379.99,USD,https://ssd.live/ssds/samsung-9100-pro-2tb-m2-2280-nvme-pcie-50-2,Pricify,2026-12-13
+669f5295-c90f-4927-a8ed-27fba9b705a4,storage,US,Micro Center (in store),189.99,USD,https://ssd.live/ssds/lexar-nm790-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+6a176a28-e23d-423a-96a9-662361f2b4df,storage,US,Newegg,159.99,USD,https://ssd.live/ssds/teamgroup-t-force-g50-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+6a8edcbe-7c1b-4c3a-89c1-437e739741c7,storage,US,Micro Center (in store),599.99,USD,https://ssd.live/ssds/teamgroup-t-force-g50-4tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+6c2b000c-b6fa-471a-abe6-0a059f5f173d,storage,US,B&H Photo,99.99,USD,https://ssd.live/ssds/kingston-nv3-500gb-m2-2280-nvme,Pricify,2026-11-29
+6db7e608-5166-449c-ad95-58ba8bd22104,storage,US,Amazon,274.0,USD,https://ssd.live/ssds/western-digital-blue-sn5100-2tb-m2-2280-nvme,Pricify,2026-11-15
+6e49e674-efef-4a1a-97ed-1764e42e302d,storage,US,Central Computers (in store),199.99,USD,https://ssd.live/ssds/samsung-990-evo-plus-1tb-m2-2280-nvme,Pricify,2026-12-13
+72e9e783-ddf2-457d-b1b8-ef2578e31030,storage,US,Micro Center (in store),299.99,USD,https://ssd.live/ssds/lexar-nq780-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+748b426b-9bf2-4173-9045-50df084150ec,storage,US,Central Computers (in store),239.99,USD,https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+7698f658-23c4-44b2-b422-8901c0b4d099,storage,US,Amazon,345.24,USD,https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50-with-heatsink,Pricify,2026-12-13
+87e049f2-3a06-4b29-aa77-d6d4a07096fb,storage,US,Central Computers (in store),399.99,USD,https://ssd.live/ssds/western-digital-wd_black-sn850x-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+8a820632-6798-4ba4-894a-3e9033e11eb1,storage,US,B&H Photo,89.99,USD,https://ssd.live/ssds/pny-cs2241-500gb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+96374d91-d1aa-418d-8f42-f93092c6389d,storage,US,Micro Center (in store),179.99,USD,https://ssd.live/ssds/inland-qn450-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+96a56703-3f5b-4115-b3f9-b72525fb9c9a,storage,US,B&H Photo,248.0,USD,https://ssd.live/ssds/samsung-990-pro-1tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+9fa9e4c3-5627-4012-979a-84937208da2d,storage,US,Amazon,209.99,USD,https://ssd.live/ssds/lexar-nm1090-1tb-m2-2280-nvme-pcie-50,Pricify,2026-12-06
+b2d5d599-0134-449e-9f18-98a49fbf495a,storage,US,Amazon,589.0,USD,https://ssd.live/ssds/sandisk-wd_black-sn7100-4tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+b5a16cfc-a046-4826-b48b-c3729c6ccc9c,storage,US,Micro Center (in store),1499.99,USD,https://ssd.live/ssds/sandisk-wd_black-sn850x-8tb-m2-2280-nvme-pcie-40-with-heatsink,Pricify,2026-12-06
+b5b7d1ab-f0c4-4f44-a560-35b9b5339175,storage,US,Micro Center (in store),719.99,USD,https://ssd.live/ssds/lexar-nm1090-4tb-m2-2280-nvme-pcie-50,Pricify,2026-12-13
+bfc7e304-17d4-4c4b-ac5b-8027e5ee157e,storage,US,B&H Photo,999.99,USD,https://ssd.live/ssds/samsung-990-pro-4tb-m2-2280-nvme-pcie-40-with-heatsink,Pricify,2026-12-13
+c0297653-1264-4531-a396-1ed1eef4c350,storage,US,Micro Center (in store),319.99,USD,https://ssd.live/ssds/teamgroup-t-force-g50-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-06
+c49b82c8-7752-4f55-9e95-e404effe3c01,storage,US,Micro Center (in store),159.99,USD,https://ssd.live/ssds/inland-tn320-1tb-m2-2280-nvme-pcie-30,Pricify,2026-12-06
+cb35bf94-9159-401b-986d-404fbe300c1b,storage,US,Micro Center (in store),89.99,USD,https://ssd.live/ssds/inland-tn320-512gb-m2-2280-nvme-pcie-30,Pricify,2026-12-13
+cb619e45-cd8c-444c-8f73-e7fa6c680aeb,storage,US,Amazon,1350.38,USD,https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme-pcie-50-with-heatsink,Pricify,2026-12-13
+cdcb658d-68ad-427a-ad40-9c133c18b360,storage,US,Amazon,699.99,USD,https://ssd.live/ssds/western-digital-wd_black-sn8100-bare-drive-4tb-m2-2280,Pricify,2026-12-13
+cdf9a098-1cf0-4aab-b82e-df788140e499,storage,US,Micro Center (in store),544.99,USD,https://ssd.live/ssds/lexar-nq780-4tb-m2-2280-nvme-pcie-40,Pricify,2026-11-22
+d99e2186-facb-4b00-9919-a2abbd8e256b,storage,US,Micro Center (in store),699.99,USD,https://ssd.live/ssds/samsung-990-pro-4tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+e697ea3f-d39a-4065-86cc-3f227952d6bf,storage,US,Micro Center (in store),1359.99,USD,https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme,Pricify,2026-12-13
+e7be1939-3b46-4274-96fd-2b6bec74ebb3,storage,US,Micro Center (in store),179.99,USD,https://ssd.live/ssds/msi-spatium-m450-1tb-m2-2280-nvme-pcie-40,Pricify,2026-11-29
+f5eadda8-3b3e-4705-a88e-fb7140edcba9,storage,US,Micro Center (in store),299.99,USD,https://ssd.live/ssds/msi-m461-2tb-m2-2280-nvme-pcie-40,Pricify,2026-11-15
+f9425a41-efc9-4751-9d04-180f22d2482d,storage,US,Amazon,196.99,USD,https://ssd.live/ssds/crucial-p3-plus-2tb-m2-2280-nvme-pcie-40,Pricify,2026-12-13
+fb6f7b1a-72ab-4748-92d3-6e410ed14173,storage,US,Newegg,153.99,USD,https://ssd.live/ssds/teamgroup-t-force-z44a7q-1tb-m2-2280-nvme-pcie-40-with-heatsink,Pricify,2026-12-13
+fc70d774-9bc5-4a19-a0e6-9d63bb5ac43c,storage,US,Central Computers (in store),189.99,USD,https://ssd.live/ssds/sandisk-wd_black-sn7100-1tb-m2-2280-nvme-pcie-40,Pricify,2026-11-29

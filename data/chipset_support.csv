@@ -1,0 +1,74 @@
+socket,chipset,works,needs_bios_update
+LGA 1155,H61,Intel 2,Intel 3
+LGA 1155,H67,Intel 2,Intel 3
+LGA 1155,P67,Intel 2,Intel 3
+LGA 1155,Z68,Intel 2,Intel 3
+LGA 1155,B65,Intel 2,
+LGA 1155,Q67,Intel 2,
+LGA 1155,B75,Intel 2|Intel 3,
+LGA 1155,H77,Intel 2|Intel 3,
+LGA 1155,Q77,Intel 2|Intel 3,
+LGA 1155,Z75,Intel 2|Intel 3,
+LGA 1155,Z77,Intel 2|Intel 3,
+LGA 1150,H81,Intel 4,
+LGA 1150,B85,Intel 4,
+LGA 1150,H87,Intel 4,
+LGA 1150,Q87,Intel 4,
+LGA 1150,Z87,Intel 4,
+LGA 1150,H97,Intel 4,Intel 5
+LGA 1150,Z97,Intel 4,Intel 5
+LGA 1151,H110,Intel 6,Intel 7
+LGA 1151,B150,Intel 6,Intel 7
+LGA 1151,H170,Intel 6,Intel 7
+LGA 1151,Q170,Intel 6,Intel 7
+LGA 1151,Z170,Intel 6,Intel 7
+LGA 1151,B250,Intel 6|Intel 7,
+LGA 1151,H270,Intel 6|Intel 7,
+LGA 1151,Q270,Intel 6|Intel 7,
+LGA 1151,Z270,Intel 6|Intel 7,
+LGA 1151,H310,Intel 8,Intel 9
+LGA 1151,B360,Intel 8,Intel 9
+LGA 1151,H370,Intel 8,Intel 9
+LGA 1151,Q370,Intel 8,Intel 9
+LGA 1151,Z370,Intel 8,Intel 9
+LGA 1151,B365,Intel 8|Intel 9,
+LGA 1151,Z390,Intel 8|Intel 9,
+LGA 1200,H410,Intel 10,
+LGA 1200,B460,Intel 10,
+LGA 1200,H470,Intel 10,Intel 11
+LGA 1200,Q470,Intel 10,Intel 11
+LGA 1200,Z490,Intel 10,Intel 11
+LGA 1200,H510,Intel 10|Intel 11,
+LGA 1200,B560,Intel 10|Intel 11,
+LGA 1200,H570,Intel 10|Intel 11,
+LGA 1200,Q570,Intel 10|Intel 11,
+LGA 1200,Z590,Intel 10|Intel 11,
+LGA 1700,H610,Intel 12,Intel 13|Intel 14
+LGA 1700,B660,Intel 12,Intel 13|Intel 14
+LGA 1700,H670,Intel 12,Intel 13|Intel 14
+LGA 1700,Q670,Intel 12,Intel 13|Intel 14
+LGA 1700,Z690,Intel 12,Intel 13|Intel 14
+LGA 1700,B760,Intel 12|Intel 13|Intel 14,
+LGA 1700,H770,Intel 12|Intel 13|Intel 14,
+LGA 1700,Z790,Intel 12|Intel 13|Intel 14,
+LGA 1851,H810,Core Ultra 200,Core Ultra 200 Plus
+LGA 1851,B860,Core Ultra 200,Core Ultra 200 Plus
+LGA 1851,Z890,Core Ultra 200,Core Ultra 200 Plus
+AM4,A320,Excavator|Zen,Zen+|Zen 2|Zen 3
+AM4,B350,Excavator|Zen,Zen+|Zen 2|Zen 3
+AM4,X370,Excavator|Zen,Zen+|Zen 2|Zen 3
+AM4,B450,Zen|Zen+,Zen 2|Zen 3
+AM4,X470,Zen|Zen+,Zen 2|Zen 3
+AM4,A520,Zen 2|Zen 3,
+AM4,B550,Zen 2|Zen 3,
+AM4,X570,Zen+|Zen 2|Zen 3,
+AM5,A620,Zen 4,Zen 5
+AM5,A620A,Zen 4,Zen 5
+AM5,B650,Zen 4,Zen 5
+AM5,B650E,Zen 4,Zen 5
+AM5,X670,Zen 4,Zen 5
+AM5,X670E,Zen 4,Zen 5
+AM5,B840,Zen 4|Zen 5,
+AM5,B850,Zen 4|Zen 5,
+AM5,X870,Zen 4|Zen 5,
+AM5,X870E,Zen 4|Zen 5,
