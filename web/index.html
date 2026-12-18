@@ -1,20 +1,52 @@
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB" data-motion="on">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Build My PC</title>
 <meta name="description" content="Say what your PC is for and what you can spend. Get a full list of parts that fit together.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235bbcd8' stroke-width='2'%3E%3Cpath d='M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f2227">
+<link rel="preload" href="fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="./">Build My PC</a><nav><a href="#part">Points and prices</a> <a href="#check">Check a part fits</a></nav></header>
+<canvas id="circuit" aria-hidden="true"></canvas>
+<header>
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4"/></svg>Build My PC</a>
+  <nav><a href="#part">Points and prices</a><a href="#check">Check a part fits</a><button type="button" id="motion" class="plain">Pause motion</button></nav>
+</header>
+
+<div id="loading" class="boot" hidden>
+  <div class="boot-pc" id="boot-pc"></div>
+  <div class="boot-text">
+    <p class="boot-title">Starting Build My PC</p>
+    <p id="boot-step" role="status">Getting the parts list</p>
+    <div class="meter" id="boot-bar" role="progressbar" aria-label="Starting the app" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    <p class="soft" id="boot-hint">The first visit can take up to a minute. After that it is quick.</p>
+    <button type="button" class="plain" id="boot-peek">Look around while it starts</button>
+  </div>
+</div>
+
+<dialog id="maker" aria-labelledby="maker-title">
+  <div class="maker-pc" id="maker-pc"></div>
+  <div class="maker-text">
+    <h2 id="maker-title">Building your PC</h2>
+    <p class="soft" id="maker-step" role="status"></p>
+    <ol id="maker-list"></ol>
+    <p class="maker-score"><span class="total" id="maker-points">0</span> points of 1,000</p>
+    <button type="button" class="plain" id="maker-skip">Skip to the result</button>
+  </div>
+</dialog>
+
 <main>
   <section class="ask">
+    <div class="ask-text">
     <h1>Your budget, turned into a PC that fits together.</h1>
     <p class="lead">You don't need to know about parts. Tell us what it's for and what you can spend.</p>
-    <p id="loading" class="warn" role="status" hidden>Starting the app in your browser. The first visit can take up to a minute.</p>
-    <form id="form">
+    </div>
+    <div class="stage"><div id="hero-pc"></div><p class="soft" id="leans"></p></div>
+    <form id="form" class="panel">
       <fieldset class="purposes">
         <legend>What is it for?</legend>
         <label><input type="radio" name="purpose" value="gaming" checked><span>Gaming</span></label>
@@ -51,12 +83,12 @@
       <button type="submit">Build my PC</button>
     </form>
   </section>
-  <section id="result" class="block" aria-live="polite" tabindex="-1" hidden></section>
+  <section id="result" class="block" aria-label="Your build" tabindex="-1" hidden></section>
 
   <section id="part" class="block">
     <h2>How good is a part, and what does it cost?</h2>
     <p class="soft">Points come from the specs, so they are the same in every country. Only the price changes.</p>
-    <form id="finder">
+    <form id="finder" class="panel">
       <div class="grid">
         <label>Type of part<select name="category"><option value="cpu">Processor</option><option value="gpu">Graphics card</option><option value="motherboard">Motherboard</option><option value="ram">Memory</option><option value="storage">Storage</option><option value="psu">Power supply</option><option value="case">Case</option><option value="cooler">CPU cooler</option></select></label>
         <label>Part<input name="name" list="name-list" autocomplete="off" placeholder="Try: 9800X3D" required></label>
@@ -70,7 +102,7 @@
   <section id="check" class="block">
     <h2>Will this processor work in my motherboard?</h2>
     <p class="soft">The same socket isn't always enough. Pick your motherboard, and a processor if you have one in mind.</p>
-    <form id="checker">
+    <form id="checker" class="panel">
       <div class="grid">
         <label>Motherboard<input name="motherboard" list="motherboard-list" autocomplete="off" placeholder="Try: B460M" required></label>
         <label>Processor (optional)<input name="cpu" list="cpu-list" autocomplete="off" placeholder="Try: i7 3770"></label>
@@ -84,6 +116,7 @@
 <footer>
   <p>Parts data from <a href="https://github.com/buildcores/buildcores-open-db">BuildCores OpenDB</a>, used under <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a>, filtered and reshaped. US prices from <a href="https://pricify.ai">Pricify (pricify.ai)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; prices for other countries are estimates worked out from them. Points are our own estimates; those for older chips use scores from <a href="https://bottleneckpc.com/data">BottleneckPC</a>, CC BY 4.0, adjusted to our scale.</p>
 </footer>
+<script src="motion.js"></script>
 <script src="browser.js"></script>
 <script src="app.js"></script>
 </body>

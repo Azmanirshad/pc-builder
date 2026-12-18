@@ -5,12 +5,45 @@ if (location.pathname.includes("/web/")) {
   const worker = new Worker("worker.js", { type: "module" });
   const waiting = new Map();
   let next = 0;
+  const step = document.getElementById("boot-step");
+  const bar = document.getElementById("boot-bar");
+  const pc = drawPC(document.getElementById("boot-pc"), []);
+  let booted;
+  window.booted = new Promise((done) => { booted = done; });
+  const behind = [document.querySelector("header"), document.querySelector("main")];
+  const cover = (on) => behind.forEach((node) => { node.inert = on; }); // keep the keyboard off the covered page
   loading.hidden = false;
+  cover(true);
+
+  // Each eighth of the way fits another part to the drawing.
+  function showProgress(percent, text) {
+    if (step.textContent !== text) step.textContent = text;
+    bar.setAttribute("aria-valuenow", percent);
+    bar.firstElementChild.style.transform = `scaleX(${percent / 100})`;
+    PC_ORDER.slice(0, Math.floor(percent / 100 * PC_ORDER.length)).forEach(pc.fit);
+  }
+  async function finish() {
+    showProgress(100, "Ready");
+    pc.power();
+    if (moving()) {
+      await wait(500);
+      loading.classList.add("leaving");
+      await wait(350);
+    }
+    loading.hidden = true;
+    cover(false);
+    booted();
+  }
+  document.getElementById("boot-peek").addEventListener("click", () => { loading.classList.add("small"); cover(false); });
 
   worker.onmessage = ({ data }) => {
-    if (data.ready) { loading.hidden = true; return; }
+    if (data.progress) return showProgress(data.progress, data.step);
+    if (data.ready) return finish();
     if (data.failed) {
-      loading.textContent = "The app could not start in this browser. Please refresh, or try a newer browser.";
+      loading.classList.add("small", "stopped");
+      cover(false);
+      document.getElementById("boot-hint").hidden = true;
+      step.textContent = "The app could not start in this browser. Please refresh, or try a newer browser.";
       waiting.forEach((done) => done(new Response('{"error":"The app could not start. Please refresh the page."}', { status: 503 })));
       waiting.clear();
       return;

@@ -10,16 +10,28 @@ const FILES = [
   "data/exchange.json",
 ];
 
+// Tells the page how far we are, so its loading bar shows real steps.
+const tell = (progress, step) => postMessage({ progress, step });
+
 async function boot() {
-  const { loadPyodide } = await import(`${PYODIDE}pyodide.mjs`);
+  let fetched = 0;
+  let python;
   const files = Promise.all(FILES.map(async (name) => {
     const response = await fetch(`../${name}`);
     if (!response.ok) throw new Error(`Missing ${name}`);
-    return [name, new Uint8Array(await response.arrayBuffer())];
+    const content = new Uint8Array(await response.arrayBuffer());
+    if (python) return [name, content];
+    tell(Math.round(++fetched / FILES.length * 30), "Getting the parts list");
+    if (fetched === FILES.length) tell(30, "Starting the build engine");
+    return [name, content];
   }));
-  const python = await loadPyodide({ indexURL: PYODIDE });
+  files.catch(() => {}); // reported below, where it is awaited
+  const { loadPyodide } = await import(`${PYODIDE}pyodide.mjs`);
+  python = await loadPyodide({ indexURL: PYODIDE });
+  tell(60, "Adding the tools it needs");
   await python.loadPackage(["micropip", "certifi", "jinja2", "click"]);
   await python.runPythonAsync('import micropip\nawait micropip.install(["flask==3.1.3", "werkzeug==3.1.9"])');
+  tell(85, "Loading parts, prices and points");
   python.FS.mkdirTree("/app/pcbuilder");
   python.FS.mkdirTree("/app/data/parts");
   for (const [name, content] of await files) python.FS.writeFile(`/app/${name}`, content);

@@ -27,4 +27,6 @@ Here prices update by themselves once a day.
 - `pcbuilder/prices.py`: collects prices. The app runs it at start and once a day; `python -m pcbuilder.prices` runs it by hand
 - `pcbuilder/catalogue.py`: loads parts and prices for each country, and the shops to search
 - `web/`: the website
+- `web/motion.js`: the animated PC drawing, circuit background and "Pause motion" button. It follows the device's reduced motion setting
+- `web/fonts/`: Chakra Petch, under the SIL Open Font License (`OFL.txt`)
 - `web/browser.js`, `web/worker.js`: run the same Python code in the browser for the online version, with [Pyodide](https://pyodide.org)
