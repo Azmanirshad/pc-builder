@@ -59,6 +59,23 @@ function showLeans() {
 }
 form.elements.purpose.forEach((radio) => radio.addEventListener("change", showLeans));
 
+// The drawing is swapped for the 3D PC once that has loaded. Without 3D, or with motion off, the drawing stays.
+function load3D() {
+  const view = document.getElementById("hero-view");
+  if (!moving() || navigator.connection?.saveData || view.querySelector("iframe")) return;
+  const frame = el("iframe");
+  frame.src = "machine.html?auto";
+  frame.title = "A gaming PC coming apart and going back together";
+  frame.tabIndex = -1;
+  frame.setAttribute("aria-hidden", "true");
+  addEventListener("message", (event) => {
+    if (event.source === frame.contentWindow && event.data === "pc-ready") view.classList.add("in-3d");
+  });
+  view.append(frame);
+}
+addEventListener("motionchange", () => { if (heroBuilt) load3D(); });
+let heroBuilt = false;
+
 async function assembleHero() {
   for (const part of PC_ORDER) {
     hero.fit(part);
@@ -66,6 +83,8 @@ async function assembleHero() {
   }
   hero.power();
   showLeans();
+  heroBuilt = true;
+  load3D();
 }
 
 // --- The "Building your PC" screen: fits the real chosen parts one by one. It can be skipped ---
@@ -78,7 +97,18 @@ async function makeBuild(asking) {
   const list = document.getElementById("maker-list");
   const score = document.getElementById("maker-points");
   const pc = drawPC(document.getElementById("maker-pc"), []);
+  const number = document.getElementById("maker-number");
+  const bar = document.getElementById("maker-bar").firstElementChild;
+  let percent = 0;
+  const progress = (to) => {
+    const from = percent;
+    percent = to;
+    bar.style.transform = `scaleX(${to / 100})`;
+    countUp(number, to, (n) => String(Math.max(from, n)), 260);
+  };
   list.replaceChildren();
+  bar.style.transform = "scaleX(0)";
+  number.textContent = "0";
   score.textContent = "0";
   step.textContent = "Comparing parts that fit together";
   maker.classList.add("thinking");
@@ -93,8 +123,9 @@ async function makeBuild(asking) {
     if (!chosen.has("gpu")) pc.remove("gpu");
     step.textContent = "Fitting the parts";
     let points = 0;
-    for (const id of PC_ORDER) {
+    for (const [i, id] of PC_ORDER.entries()) {
       if (!maker.open) break;
+      progress(Math.round((i + 1) / PC_ORDER.length * 100));
       const part = chosen.get(id);
       if (!part && id !== "cooler") continue;
       pc.fit(id);
@@ -109,6 +140,7 @@ async function makeBuild(asking) {
     pc.power();
     step.textContent = "Everything fits";
     await pause(750);
+    if (maker.open) await wipe();
     return build;
   } finally {
     maker.close();
@@ -158,7 +190,7 @@ function showBuild(build) {
   }
   if (build.stale) result.append(el("p", "warn", "Our prices have not updated for over two weeks. Check them before you buy."));
   const list = el("ul", "parts");
-  const drawing = el("div", "built");
+  const drawing = el("div", "built plate");
   const pc = drawPC(drawing);
   pc.power();
   onScreen.observe(drawing);

@@ -28,5 +28,6 @@ Here prices update by themselves once a day.
 - `pcbuilder/catalogue.py`: loads parts and prices for each country, and the shops to search
 - `web/`: the website
 - `web/motion.js`: the animated PC drawing, circuit background and "Pause motion" button. It follows the device's reduced motion setting
+- `web/machine.html`: a 3D PC that comes apart and goes back together as you scroll. It loads three.js and Lenis from jsDelivr
 - `web/fonts/`: Chakra Petch, under the SIL Open Font License (`OFL.txt`)
 - `web/browser.js`, `web/worker.js`: run the same Python code in the browser for the online version, with [Pyodide](https://pyodide.org)

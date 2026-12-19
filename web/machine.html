@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="en-GB" class="no3d" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build My PC: inside the machine</title>
+<meta name="description" content="Scroll to take a real gaming PC apart, see every part by name, then watch it go back together and switch on.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232bff4e' stroke-width='2'%3E%3Cpath d='M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Chakra Petch";font-weight:500;font-display:swap;src:url(fonts/chakra-petch-500.woff2) format("woff2")}
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:swap;src:url(fonts/chakra-petch-700.woff2) format("woff2")}
+
+:root{color-scheme:dark;--void:#050505;--accent:#2bff4e;--live:#f2f2f2;--button:#0c8a28;--ink:#f2f2f2;--soft:#bcc0bc;--H:100vh;
+  --disp:'Chakra Petch',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--void);color:var(--ink)}
+body{font-family:var(--disp);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+#film{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bg{position:absolute;inset:0;background:linear-gradient(160deg,#2c2c2e,#0d0d0e 38%,#000)}
+#bg i{position:absolute;display:block}
+#bg .grid{inset:-2px;background-image:linear-gradient(rgba(43,255,78,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(43,255,78,.08) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 60% 50% at var(--gx,50%) var(--gy,54%),#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 50% at var(--gx,50%) var(--gy,54%),#000,transparent 75%)}
+#bg .glow{width:110vmax;height:110vmax;left:calc(var(--gx,50%) - 55vmax);top:calc(var(--gy,54%) - 55vmax);border-radius:50%}
+#bg .g1{background:radial-gradient(closest-side,rgba(43,255,78,.2),rgba(43,255,78,.05) 45%,transparent)}
+#bg .g2{background:radial-gradient(closest-side,rgba(43,255,78,.22),rgba(43,255,78,.05) 40%,transparent);opacity:var(--o2,0)}
+#bg .vig{inset:0;background:radial-gradient(ellipse 120% 90% at 50% 50%,transparent 45%,rgba(0,0,0,.7))}
+
+.word{position:absolute;left:0;width:100%;text-align:center;font-family:var(--disp);font-weight:700;letter-spacing:-.02em;line-height:.95;white-space:nowrap;text-transform:uppercase;opacity:0;will-change:transform,opacity}
+.word span{display:block}
+.word .a{color:var(--ink);text-shadow:0 0 .25em rgba(255,255,255,.12)}
+.word .b{color:var(--accent);text-shadow:0 0 .3em rgba(43,255,78,.45)}
+
+#c{position:absolute;inset:0;width:100%;height:100%;display:block}
+#leads{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#leads path{fill:none;stroke:rgba(43,255,78,.7);stroke-width:1}
+#leads circle{fill:var(--accent)}
+#labs{position:absolute;inset:0}
+.lab{position:absolute;left:0;top:0;padding:8px 12px;border:1px solid rgba(43,255,78,.45);background:rgba(34,35,37,.93);font:500 15px/1.25 var(--disp);color:var(--ink);white-space:nowrap;opacity:0;box-shadow:0 0 18px rgba(43,255,78,.12)}
+.lab small{display:block;font-size:12.5px;color:var(--accent)}
+#fallback{position:absolute;inset:0;display:none;place-items:center}
+.no3d #fallback{display:grid}.no3d #c{display:none}
+#fallback svg{width:min(46vw,46vh);fill:none;stroke:var(--accent);stroke-width:1.2;filter:drop-shadow(0 0 12px rgba(43,255,78,.5))}
+
+#track{position:relative;z-index:1;height:calc(var(--H) * 5)}
+.auto #track{height:var(--H)}
+
+header{position:fixed;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(18px,3vw)}
+header a,header button{display:inline-flex;align-items:center;min-height:44px;font:500 16px/1 var(--disp);color:var(--soft);background:none;border:0;text-decoration:none;cursor:pointer;white-space:nowrap;text-transform:uppercase}
+header a:hover,header button:hover{color:var(--ink)}
+header nav{display:flex;gap:22px}
+header .brand{gap:10px;font-weight:700;font-size:18px;color:var(--ink)}
+.brand svg{width:28px;fill:none;stroke:var(--accent);stroke-width:1.6}
+:is(a,button):focus-visible{outline:3px solid var(--live);outline-offset:3px}
+#go{position:fixed;z-index:2;visibility:hidden;opacity:0}
+#go p{font:500 17px/1.45 var(--disp);color:var(--soft);margin-bottom:16px;max-width:30ch}
+#go a{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--accent);color:#050505;text-transform:uppercase;clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%);font:700 17px/1 var(--disp);text-decoration:none;transition:background-color .2s,color .2s}
+#go a:hover{background:#8dffa0}#go a:focus-visible{outline-color:#050505;outline-offset:-6px}
+.hud{position:fixed;left:max(18px,3vw);bottom:max(18px,4vh);z-index:2;display:flex;flex-direction:column;gap:8px;font:500 13px/1 var(--disp);letter-spacing:.1em;color:var(--soft);pointer-events:none}
+.hud .r1{display:flex;gap:12px}.hud b{color:var(--accent);font-weight:500}
+.hud .bar{width:160px;height:2px;background:rgba(238,244,242,.12);border-radius:2px;overflow:hidden}
+.hud .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--button),var(--accent));box-shadow:0 0 6px var(--accent)}
+#hv{color:var(--ink)}
+.hint{position:fixed;left:50%;bottom:max(18px,4vh);transform:translateX(-50%);z-index:2;display:flex;align-items:center;gap:10px;font:500 13px/1 var(--disp);letter-spacing:.14em;color:var(--soft);pointer-events:none}
+.hint .mouse{position:relative;width:16px;height:25px;border:1.4px solid rgba(238,244,242,.6);border-radius:9px}
+.hint .mouse::after{content:'';position:absolute;left:50%;top:5px;width:2px;height:5px;margin-left:-1px;border-radius:2px;background:var(--accent);box-shadow:0 0 6px var(--accent);animation:wheel 1.6s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(8px)}}
+.auto,.auto body{background:none;overflow:hidden}
+.auto :is(header,.hud,.hint,#go,.word,#fallback,#bg .grid,#bg .vig){display:none}
+.auto #bg{background:none}
+.auto #bg .glow{width:100vw;height:100vw;left:0;top:calc(var(--gy,54%) - 50vw)}
+@media (max-aspect-ratio:1/1){.hint{bottom:84px}.hud{font-size:12px;letter-spacing:.06em;gap:6px}.hud .bar{width:110px}.lab{font-size:12px;padding:4px 7px}.lab small{font-size:11px}header nav{gap:18px}header nav span{display:none}header nav a{text-transform:capitalize}header a,header button{font-size:14px}header .brand{font-size:16px;gap:7px}.brand svg{width:24px}#go{left:0;width:100%;text-align:center}#go p{font-size:15px;margin:0 auto 12px}}
+html[data-motion=off] .hint .mouse::after{animation:none}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4"/></svg>Build My PC</a>
+  <nav><button type="button" id="motion">Pause motion</button><a href="./"><span>Open the&nbsp;</span>builder</a></nav>
+</header>
+<div id="film" aria-hidden="true">
+  <div id="bg"><i class="grid"></i><i class="glow g1"></i><i class="glow g2"></i><i class="vig"></i></div>
+  <div class="word" id="w1"><span class="a">Inside</span><span class="b">the machine.</span></div>
+  <canvas id="c"></canvas>
+  <div class="word" id="w2"><span class="a">Build</span><span class="b">my PC.</span></div>
+  <svg id="leads"></svg>
+  <div id="labs"></div>
+  <div id="fallback"><svg viewBox="0 0 200 300"><rect x="30" y="20" width="140" height="260" rx="8"/><rect x="40" y="32" width="120" height="236" rx="4" opacity=".4"/><circle cx="72" cy="80" r="20"/><circle cx="72" cy="80" r="6"/><rect x="104" y="58" width="6" height="56"/><rect x="116" y="58" width="6" height="56"/><rect x="48" y="134" width="108" height="30" rx="3"/><circle cx="72" cy="149" r="10"/><circle cx="102" cy="149" r="10"/><circle cx="132" cy="149" r="10"/><rect x="48" y="214" width="70" height="44" rx="3"/></svg></div>
+</div>
+<main id="track"><h1 class="sr">A gaming PC comes apart into its parts, goes back together and powers on</h1></main>
+<div id="go"><p></p><a href="./">Build my own</a></div>
+<div class="hud" aria-hidden="true">
+  <span class="r1"><b id="hb">READY</b></span>
+  <span class="bar"><i id="hf"></i></span>
+  <span id="hv"></span>
+</div>
+<div class="hint" id="hint" aria-hidden="true"><i class="mouse"></i><span>SCROLL TO EXPLORE</span></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const root = document.documentElement;
+const $ = s => document.querySelector(s);
+const clamp = (v, a = 0, b = 1) => v < a ? a : v > b ? b : v;
+const lerp = (a, b, t) => a + (b - a) * t;
+const seg = (v, a, b) => clamp((v - a) / (b - a));
+const eio = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const eo3 = t => 1 - Math.pow(1 - t, 3);
+let saved = null; try { saved = localStorage.getItem('motion'); } catch { /* private window */ }
+let RM = saved ? saved === 'off' : matchMedia('(prefers-reduced-motion: reduce)').matches;   // same switch as the builder
+const AUTO = new URLSearchParams(location.search).has('auto');
+if (AUTO) root.classList.add('auto');   // the version shown on the builder's home page: plays by itself
+
+/* ---------- viewport ---------- */
+let W = 0, H = 0, CH = 0, MOB = false, lastW = 0, maxScroll = 1;
+function measure() {
+  W = innerWidth; CH = innerHeight;
+  MOB = W / CH < 1;
+  if (!MOB || W !== lastW || !H) H = CH;      // ignore phone URL-bar jitter for the scroll length
+  lastW = W;
+  root.style.setProperty('--H', H + 'px');
+  maxScroll = Math.max(1, document.documentElement.scrollHeight - CH);
+}
+measure();
+
+/* ---------- smooth scroll ---------- */
+let lenis = null;
+const motionButton = $('#motion');
+function setMotion() {
+  root.dataset.motion = RM ? 'off' : 'on';
+  motionButton.textContent = RM ? 'Play motion' : 'Pause motion';
+  if (lenis) { lenis.destroy(); lenis = null; }
+  if (!RM && !AUTO && window.Lenis) lenis = new Lenis({ duration: 1.25, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+}
+setMotion();
+motionButton.addEventListener('click', () => {
+  RM = !RM; setMotion();
+  try { localStorage.setItem('motion', RM ? 'off' : 'on'); } catch { /* lasts for this visit */ }
+});
+
+/* ---------- renderer ---------- */
+const canvas = $('#c');
+let renderer = null;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { renderer = null; }
+
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(26, 1, .1, 300);
+const pcRoot = new THREE.Group(); scene.add(pcRoot);
+const PARTS = [], fans = [], rgbMats = [], halos = [], rings = [], rocks = [];
+const P = {};
+let M, inner, dais, scan, flash, particles, pcbMat;
+
+/* ---------- canvas textures ---------- */
+function cv(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); return c; }
+function tex(c, srgb = true) { const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+function buildScene() {
+  renderer.setClearColor(0x000000, 0);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.1;
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(new RoomEnvironment(), .04).texture;
+  scene.environmentIntensity = .28;
+
+  // lights: white key, green rims
+  scene.add(new THREE.HemisphereLight(0x9fd8e0, 0x040806, .45));
+  const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(-6, 9, 8); scene.add(key);
+  const rimA = new THREE.DirectionalLight(0x2bff4e, 2.2); rimA.position.set(7, 10, -8); scene.add(rimA);
+  const rimB = new THREE.DirectionalLight(0x2bff4e, 1.9); rimB.position.set(-9, 7, -5); scene.add(rimB);
+  const under = new THREE.DirectionalLight(0x12b83a, 1.2); under.position.set(0, -6, 4); scene.add(under);
+  inner = new THREE.PointLight(0x2bff4e, 0, 7, 2); inner.position.set(-.2, .6, 0); pcRoot.add(inner);
+
+  // textures
+  const GT = tex(cv(128, 128, (g) => { const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.22, 'rgba(255,255,255,.5)'); r.addColorStop(.6, 'rgba(255,255,255,.08)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128); }));
+  const SHT = tex(cv(128, 128, (g) => { const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(0,0,0,.9)'); r.addColorStop(.55, 'rgba(0,0,0,.4)'); r.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = r; g.fillRect(0, 0, 128, 128); }));
+
+  const paths = [];
+  for (let i = 0; i < 170; i++) {
+    let x = Math.round(rnd() * 63) * 16 + 8, y = Math.round(rnd() * 79) * 16 + 8, d = Math.floor(rnd() * 4);
+    const pts = [[x, y]], steps = 2 + Math.floor(rnd() * 5);
+    for (let s = 0; s < steps; s++) {
+      const L = (2 + Math.floor(rnd() * 9)) * 16, dx = [1, 0, -1, 0][d], dy = [0, 1, 0, -1][d];
+      x += dx * L; y += dy * L; pts.push([x, y]);
+      const nd = (d + (rnd() < .5 ? 1 : 3)) % 4;
+      x += (dx + [1, 0, -1, 0][nd]) * 16; y += (dy + [0, 1, 0, -1][nd]) * 16; pts.push([x, y]); d = nd;
+    }
+    paths.push({ pts, c: rnd() < .7 ? 0 : 1, w: rnd() < .2 ? 5 : 2.5 });
+  }
+  const drawPaths = (g, col) => {
+    for (const p of paths) {
+      g.strokeStyle = g.fillStyle = col(p); g.lineWidth = p.w; g.lineCap = g.lineJoin = 'round';
+      g.beginPath(); p.pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke();
+      const [ex, ey] = p.pts[p.pts.length - 1]; g.beginPath(); g.arc(ex, ey, p.w + 3, 0, 7); g.fill();
+    }
+  };
+  const pcbBase = cv(1024, 1280, (g, w, h) => {
+    g.fillStyle = '#060a0a'; g.fillRect(0, 0, w, h); drawPaths(g, () => '#133a33');
+    g.fillStyle = '#1c2b2a'; for (let i = 0; i < 60; i++) g.fillRect(rnd() * w, rnd() * h, 10 + rnd() * 30, 6 + rnd() * 14);
+    g.fillStyle = 'rgba(215,235,225,.5)'; g.font = '500 22px monospace';
+    [['B760-P WIFI', 60, 1214], ['ATX  REV 1.0', 60, 1244], ['PCIE_X16', 130, 880], ['CPU_FAN', 430, 160], ['M2_1', 310, 760], ['DDR4', 870, 120]].forEach(([t, x, y]) => g.fillText(t, x, y));
+    g.strokeStyle = 'rgba(215,235,225,.3)'; g.lineWidth = 2; g.strokeRect(14, 14, w - 28, h - 28);
+  });
+  const pcbGlow = cv(1024, 1280, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); drawPaths(g, p => p.c ? '#12b83a' : '#2bff4e'); });
+  const meshC = cv(64, 64, (g) => { g.fillStyle = '#fff'; g.fillRect(0, 0, 64, 64); g.fillStyle = '#000'; for (const [x, y] of [[16, 16], [48, 48]]) { g.beginPath(); g.arc(x, y, 12, 0, 7); g.fill(); } });
+  const meshTex = (rx, ry) => { const t = new THREE.CanvasTexture(meshC); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return t; };
+  const padT = tex(cv(128, 128, (g) => { g.fillStyle = '#0d3b2c'; g.fillRect(0, 0, 128, 128); g.fillStyle = '#d9b25a'; for (let i = 0; i < 14; i++) for (let j = 0; j < 14; j++) { if (i > 4 && i < 9 && j > 4 && j < 9) continue; g.beginPath(); g.arc(8 + i * 8.6, 8 + j * 8.6, 2.4, 0, 7); g.fill(); } }));
+  const tickT = tex(cv(1024, 1024, (g) => {
+    g.translate(512, 512); g.strokeStyle = '#fff';
+    for (let i = 0; i < 180; i++) { const a = i / 180 * Math.PI * 2, long = i % 15 === 0; g.lineWidth = long ? 3 : 1.5; g.globalAlpha = long ? 1 : .45; g.beginPath(); g.moveTo(Math.cos(a) * (long ? 425 : 445), Math.sin(a) * (long ? 425 : 445)); g.lineTo(Math.cos(a) * 470, Math.sin(a) * 470); g.stroke(); }
+    g.globalAlpha = .9; g.lineWidth = 2.5; g.beginPath(); g.arc(0, 0, 492, 0, 7); g.stroke();
+    g.globalAlpha = .35; g.lineWidth = 2; g.setLineDash([22, 14]); g.beginPath(); g.arc(0, 0, 370, 0, 7); g.stroke();
+    g.setLineDash([]); g.globalAlpha = .25; g.lineWidth = 1.5; g.beginPath(); g.arc(0, 0, 250, 0, 7); g.stroke();
+  }));
+
+  // materials
+  const std = (color, metalness, roughness, x = {}) => new THREE.MeshStandardMaterial({ color, metalness, roughness, ...x });
+  M = {
+    shell: std(0x14191d, .6, .5), shell2: std(0x0b0f12, .5, .55), edge: std(0x283238, .85, .25),
+    alu: std(0xbcc6cc, .95, .22), dark: std(0x060808, .2, .7), fan: std(0x0a0d0e, .3, .55),
+    gold: std(0xd6aa55, 1, .28), copper: std(0xc97b4b, 1, .3), vrm: std(0x1b2226, .85, .3),
+    gpu: std(0x13181b, .65, .3), pcbSide: std(0x090c0c, .3, .6), cpuSub: std(0x0d3b2c, .3, .5),
+    blade: std(0x141a1c, .25, .4, { emissive: 0x000000 }),
+    glass: new THREE.MeshPhysicalMaterial({ color: 0xc8f0ea, metalness: 0, roughness: .04, transparent: true, opacity: .085, depthWrite: false, side: THREE.DoubleSide }),
+    meshFront: std(0x1a2024, .75, .32, { alphaMap: meshTex(9, 19), alphaTest: .5, side: THREE.DoubleSide }),
+    meshTop: std(0x161c20, .6, .5, { alphaMap: meshTex(9, 18), alphaTest: .5, side: THREE.DoubleSide }),
+    pads: std(0xffffff, .6, .35, { map: padT }),
+    rock: std(0x26282a, .15, .85, { flatShading: true }),
+  };
+  pcbMat = std(0xffffff, .35, .55, { map: tex(pcbBase), emissiveMap: tex(pcbGlow), emissive: 0xffffff, emissiveIntensity: 0 });
+
+  const rgbMat = (phase) => { const m = new THREE.MeshStandardMaterial({ color: 0x050608, emissive: 0x2bff4e, emissiveIntensity: 1, metalness: .2, roughness: .4, toneMapped: false }); m.userData.phase = phase; rgbMats.push(m); return m; };
+  const halo = (parent, p, sx, sy, phase, k = 1) => { const m = new THREE.SpriteMaterial({ map: GT, color: 0x2bff4e, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }); const s = new THREE.Sprite(m); s.position.set(...p); s.scale.set(sx, sy, 1); s.userData = { phase, k }; parent.add(s); halos.push(s); return s; };
+  const box = (w, h, d, mat, x, y, z, parent) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); parent.add(m); return m; };
+  const cyl = (r, len, mat, x, y, z, axis, parent) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 14), mat); if (axis === 'x') m.rotation.z = Math.PI / 2; if (axis === 'z') m.rotation.x = Math.PI / 2; m.position.set(x, y, z); parent.add(m); return m; };
+  const part = (key, pos, off, rot, ex, as) => { const g = new THREE.Group(); g.position.set(...pos); pcRoot.add(g); PARTS.push({ o: g, p0: new THREE.Vector3(...pos), off: new THREE.Vector3(...off), r: new THREE.Vector3(...rot), ex, as, i: PARTS.length }); P[key] = g; return g; };
+
+  // fan
+  const bladeGeo = (r) => { const s = new THREE.Shape(); s.moveTo(r * .28, -r * .12); s.quadraticCurveTo(r * .65, -r * .24, r * .95, -r * .05); s.quadraticCurveTo(r * .99, r * .2, r * .84, r * .27); s.quadraticCurveTo(r * .55, r * .13, r * .28, r * .14); s.lineTo(r * .28, -r * .12); const g = new THREE.ExtrudeGeometry(s, { depth: r * .03, bevelEnabled: false, curveSegments: 8 }); g.translate(0, 0, -r * .015); return g; };
+  const makeFan = (size, thick, phase, framed = true) => {
+    const g = new THREE.Group(), s = size / 2, r = size * .45;
+    if (framed) {
+      const c = size * .08, sh = new THREE.Shape();
+      sh.moveTo(-s + c, -s); sh.lineTo(s - c, -s); sh.quadraticCurveTo(s, -s, s, -s + c); sh.lineTo(s, s - c); sh.quadraticCurveTo(s, s, s - c, s); sh.lineTo(-s + c, s); sh.quadraticCurveTo(-s, s, -s, s - c); sh.lineTo(-s, -s + c); sh.quadraticCurveTo(-s, -s, -s + c, -s);
+      const hole = new THREE.Path(); hole.absarc(0, 0, r, 0, Math.PI * 2, true); sh.holes.push(hole);
+      const fg = new THREE.ExtrudeGeometry(sh, { depth: thick, bevelEnabled: false, curveSegments: 36 }); fg.translate(0, 0, -thick / 2);
+      g.add(new THREE.Mesh(fg, M.fan));
+    } else {
+      g.add(new THREE.Mesh(new THREE.TorusGeometry(r * 1.03, size * .035, 10, 56), M.edge));
+    }
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(r, size * .014, 8, 72), rgbMat(phase)); ring.position.z = thick / 2 + .004; g.add(ring);
+    const rotor = new THREE.Group(); g.add(rotor);
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(r * .32, r * .32, thick * .7, 28), M.fan); hub.rotation.x = Math.PI / 2; rotor.add(hub);
+    const cap = new THREE.Mesh(new THREE.CircleGeometry(r * .3, 28), M.edge); cap.position.z = thick * .36; rotor.add(cap);
+    const bg = bladeGeo(r);
+    for (let i = 0; i < 7; i++) { const piv = new THREE.Group(); piv.rotation.z = i * Math.PI * 2 / 7; const b = new THREE.Mesh(bg, M.blade); b.rotation.x = .5; piv.add(b); rotor.add(piv); }
+    fans.push(rotor);
+    return g;
+  };
+
+  /* ===== CASE ===== */
+  const glass = part('glass', [-1.135, 0, 0], [-2.7, .3, 1.0], [0, -.5, 0], 0, .70);
+  box(.02, 4.7, 4.5, M.glass, 0, 0, 0, glass);
+  box(.035, .08, 4.5, M.dark, 0, 2.31, 0, glass); box(.035, .08, 4.5, M.dark, 0, -2.31, 0, glass);
+  box(.035, 4.7, .08, M.dark, 0, 0, 2.21, glass); box(.035, 4.7, .08, M.dark, 0, 0, -2.21, glass);
+
+  const back = part('back', [1.14, 0, 0], [2.3, .1, -.4], [0, .2, 0], .1, .5);
+  box(.04, 4.8, 4.6, M.shell2, 0, 0, 0, back);
+
+  const top = part('top', [0, 2.425, 0], [0, 2.0, .2], [-.12, 0, .1], .06, .56);
+  box(2.32, .05, 4.66, M.meshTop, 0, 0, 0, top);
+  box(2.32, .07, .12, M.shell, 0, 0, 2.27, top); box(2.32, .07, .12, M.shell, 0, 0, -2.27, top);
+  box(.1, .07, 4.66, M.shell, 1.11, 0, 0, top); box(.1, .07, 4.66, M.shell, -1.11, 0, 0, top);
+
+  const bottom = part('bottom', [0, -2.425, 0], [0, -.05, .1], [0, 0, 0], .2, .5);
+  box(2.32, .05, 4.66, M.shell, 0, 0, 0, bottom);
+  for (const [x, z] of [[-.8, -1.8], [.8, -1.8], [-.8, 1.8], [.8, 1.8]]) box(.34, .12, .5, M.dark, x, -.09, z, bottom);
+
+  const front = part('front', [0, 0, 2.33], [.2, .15, 3.1], [0, .35, 0], .03, .62);
+  box(2.32, 4.9, .05, M.meshFront, 0, 0, 0, front);
+  box(2.32, .12, .07, M.shell, 0, 2.39, 0, front); box(2.32, .12, .07, M.shell, 0, -2.39, 0, front);
+  box(.1, 4.9, .07, M.shell, 1.11, 0, 0, front); box(.1, 4.9, .07, M.shell, -1.11, 0, 0, front);
+  box(.035, 4.3, .03, rgbMat(0), -1.03, 0, .05, front); halo(front, [-1.03, 0, .2], .55, 4.8, 0, .8);
+
+  const rear = part('rear', [0, 0, -2.33], [.2, .2, -2.6], [0, 0, 0], .08, .56);
+  box(2.32, 4.9, .05, M.shell2, 0, 0, 0, rear);
+  for (let i = 0; i < 7; i++) box(.9, .1, .03, M.edge, .1, -.4 - i * .16, -.04, rear);
+
+  /* ===== SHROUD + PSU ===== */
+  const shroud = part('shroud', [0, -1.45, -.15], [-1.7, -.12, 1.1], [0, -.2, 0], .18, .38);
+  box(2.2, .04, 4.2, M.shell, 0, 0, 0, shroud);
+  box(.04, .95, 4.2, M.shell, -1.08, -.475, 0, shroud);
+  box(.012, .07, 1.7, rgbMat(.4), -1.105, -.42, .7, shroud); halo(shroud, [-1.16, -.42, .7], 2.1, .4, .4, .5);
+
+  const psu = part('psu', [.15, -1.95, -1.45], [1.6, -.22, -.3], [0, .5, 0], .25, .34);
+  box(1.5, .86, 1.4, M.shell2, 0, 0, 0, psu);
+  box(.012, .5, .9, M.edge, -.756, 0, 0, psu); box(.014, .05, 1.38, M.alu, -.757, .3, 0, psu);
+  for (let i = 0; i < 6; i++) box(.1, .06, .02, M.dark, -.5 + i * .2, .15, .71, psu);
+
+  /* ===== MOTHERBOARD ===== */
+  const board = part('board', [.9, .75, -.6], [.8, .05, -.25], [0, 0, 0], .45, 0);
+  board.add(new THREE.Mesh(new THREE.BoxGeometry(.06, 3.05, 2.44), [M.pcbSide, pcbMat, M.pcbSide, M.pcbSide, M.pcbSide, M.pcbSide]));
+  const sk = new THREE.Group(); sk.position.set(-.045, .7, -.15); board.add(sk);
+  box(.03, .62, .1, M.edge, 0, 0, .26, sk); box(.03, .62, .1, M.edge, 0, 0, -.26, sk); box(.03, .1, .42, M.edge, 0, .26, 0, sk); box(.03, .1, .42, M.edge, 0, -.26, 0, sk);
+  box(.24, .24, 1.05, M.vrm, -.15, 1.38, -.25, board);
+  for (let i = 0; i < 6; i++) box(.245, .02, 1.0, M.shell, -.15, 1.29 + i * .036, -.25, board);
+  box(.24, 1.2, .2, M.vrm, -.15, .75, -.86, board);
+  box(.3, 1.0, .2, M.shell, -.18, 1.0, -1.11, board); box(.01, .88, .03, rgbMat(.2), -.335, 1.0, -1.11, board);
+  for (const z of [.65, .77, .89, 1.01]) box(.06, 1.38, .05, M.dark, -.06, .8, z, board);
+  box(.06, .07, .95, M.dark, -.06, -.30, -.6, board); box(.062, .075, .08, M.alu, -.06, -.3, -1.06, board);
+  box(.09, .4, .62, M.vrm, -.075, -1.15, .45, board); box(.006, .12, .3, M.edge, -.122, -1.15, .45, board);
+  box(.09, .5, .1, M.dark, -.075, .45, 1.12, board);
+  for (let i = 0; i < 5; i++) cyl(.03, .1, M.alu, -.08, 1.12, -.62 + i * .1, 'x', board);
+
+  /* ===== CPU ===== */
+  const cpu = part('cpu', [.835, 1.45, -.75], [-1.6, 0, 0], [0, -2.6, .2], .4, .06);
+  cpu.add(new THREE.Mesh(new THREE.BoxGeometry(.03, .42, .42), [M.pads, M.cpuSub, M.cpuSub, M.cpuSub, M.cpuSub, M.cpuSub]));
+  box(.03, .33, .33, M.alu, -.03, 0, 0, cpu);
+
+  /* ===== COOLER ===== */
+  const cooler = part('cooler', [.05, 1.45, -.75], [-3.1, .55, -.4], [0, .3, 0], .33, .12);
+  box(.08, .42, .42, M.copper, .70, 0, 0, cooler);
+  for (const [y, z] of [[-.15, .06], [-.05, -.06], [.05, .06], [.15, -.06]]) cyl(.035, 1.38, M.copper, .02, y, z, 'x', cooler);
+  const m4 = new THREE.Matrix4();
+  const finsC = new THREE.InstancedMesh(new THREE.BoxGeometry(.014, 1.25, .55), M.alu, 28);
+  for (let i = 0; i < 28; i++) { m4.makeTranslation(.5 - i * .04, 0, 0); finsC.setMatrixAt(i, m4); }
+  cooler.add(finsC);
+  box(.05, 1.28, .58, M.shell, -.64, 0, 0, cooler);
+  const cr = new THREE.Mesh(new THREE.TorusGeometry(.2, .014, 8, 48), rgbMat(.6)); cr.rotation.y = Math.PI / 2; cr.position.set(-.668, 0, 0); cooler.add(cr);
+  halo(cooler, [-.76, 0, 0], .95, .95, .6, .65);
+
+  const cfan = part('cfan', [0, 1.45, -.335], [-3.0, .55, .9], [0, .2, 0], .3, .16);
+  cfan.add(makeFan(1.2, .25, .65)); halo(cfan, [0, 0, .25], 1.5, 1.5, .65, .45);
+
+  /* ===== RAM ===== */
+  const ram = (key, z, off, rot, ex, as, ph) => {
+    const g = part(key, [.66, 1.55, z], off, rot, ex, as);
+    box(.36, 1.33, .022, M.pcbSide, 0, 0, 0, g);
+    box(.32, 1.3, .012, M.edge, -.01, 0, .018, g); box(.32, 1.3, .012, M.edge, -.01, 0, -.018, g);
+    box(.06, 1.3, .05, rgbMat(ph), -.2, 0, 0, g); halo(g, [-.27, 0, 0], .45, 1.75, ph, .6);
+  };
+  ram('ram1', .17, [-1.9, 1.0, .35], [.2, 0, 0], .26, .2, .1);
+  ram('ram2', .41, [-2.2, 1.35, .75], [.3, 0, 0], .29, .23, .15);
+
+  /* ===== SSD ===== */
+  const ssd = part('ssd', [.83, .70, -.85], [-1.2, -.55, .4], [0, -.6, 0], .36, .26);
+  box(.05, .22, .8, M.vrm, 0, 0, 0, ssd); box(.006, .03, .6, M.alu, -.028, .05, 0, ssd); box(.006, .02, .25, rgbMat(.8), -.029, -.05, .2, ssd);
+
+  /* ===== GPU ===== */
+  const gpu = part('gpu', [.195, .12, -.5], [-2.5, -.9, .8], [0, .25, -1.15], .22, .3);
+  box(1.36, .03, 3.1, M.shell2, 0, .285, 0, gpu);
+  box(1.3, .04, 3.0, M.pcbSide, 0, .245, 0, gpu);
+  const finsG = new THREE.InstancedMesh(new THREE.BoxGeometry(1.24, .26, .012), M.alu, 58);
+  for (let i = 0; i < 58; i++) { m4.makeTranslation(0, .09, -1.45 + i * (2.9 / 57)); finsG.setMatrixAt(i, m4); }
+  gpu.add(finsG);
+  box(1.35, .26, 3.1, M.gpu, 0, -.17, 0, gpu);
+  box(.012, .46, 2.9, M.edge, -.681, .03, 0, gpu);
+  box(.012, .05, 2.2, rgbMat(.3), -.69, .08, .2, gpu); halo(gpu, [-.76, .08, .2], 3.1, .5, .3, .7);
+  for (const z of [-1.0, 0, 1.0]) { const f = makeFan(.88, .12, .3 + z * .06, false); f.rotation.x = Math.PI / 2; f.position.set(0, -.31, z); gpu.add(f); }
+  box(1.2, .65, .03, M.alu, .1, .05, -1.57, gpu);
+  box(.04, .03, .9, M.gold, .655, .245, -.6, gpu);
+
+  /* ===== FANS ===== */
+  [1.45, .2, -1.05].forEach((y, i) => { const f = part('ff' + i, [0, y, 2.1], [0, (1 - i) * .45, 1.8], [0, 0, 0], .14 + i * .02, .42 + i * .02); f.add(makeFan(1.2, .25, i * .12)); halo(f, [0, 0, .25], 1.7, 1.7, i * .12, .5); });
+  const rf = part('rfan', [.15, 1.6, -2.15], [.3, .4, -1.6], [0, 0, 0], .16, .44); const rfo = makeFan(1.2, .25, .5); rfo.rotation.y = Math.PI; rf.add(rfo); halo(rf, [0, 0, -.25], 1.5, 1.5, .5, .35);
+
+  /* ===== PODIUM ===== */
+  dais = new THREE.Group(); dais.position.y = -2.665; scene.add(dais);
+  const add = (color, opacity, map = null) => new THREE.MeshBasicMaterial({ color, opacity, map, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, toneMapped: false });
+  const flat = (geo, mat, y = 0) => { const m = new THREE.Mesh(geo, mat); m.rotation.x = -Math.PI / 2; m.position.y = y; dais.add(m); return m; };
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(3.3, 3.75, .42, 96, 1), std(0x080b0d, .5, .62)); body.position.y = -.21; dais.add(body);
+  const lip = new THREE.Mesh(new THREE.CylinderGeometry(3.85, 3.95, .12, 96, 1), std(0x0c1114, .6, .5)); lip.position.y = -.48; dais.add(lip);
+  flat(new THREE.PlaneGeometry(16, 16), add(0x9dffae, .55, GT), -.5);
+  dais.userData.ticks = flat(new THREE.PlaneGeometry(6.4, 6.4), add(0x12b83a, .55, tickT), .006);
+  dais.userData.rim = flat(new THREE.RingGeometry(3.22, 3.3, 128), add(0x2bff4e, .9), .008);
+  const band = new THREE.Mesh(new THREE.TorusGeometry(3.6, .022, 8, 160), add(0x12b83a, 1)); band.rotation.x = Math.PI / 2; band.position.y = -.3; dais.add(band); dais.userData.band = band;
+  flat(new THREE.PlaneGeometry(5.6, 5.6), new THREE.MeshBasicMaterial({ map: SHT, transparent: true, depthWrite: false }), .012);
+
+  /* ===== ORBIT RINGS ===== */
+  const arcRing = (R, tube, color, arc, power) => {
+    const g = new THREE.TorusGeometry(R, tube, 8, 220, arc), p = g.attributes.position, c = new THREE.Color(color), col = new Float32Array(p.count * 4);
+    for (let i = 0; i < p.count; i++) { let a = Math.atan2(p.getY(i), p.getX(i)); if (a < 0) a += Math.PI * 2; const f = Math.pow(clamp(a / arc), power); col.set([c.r, c.g, c.b, f], i * 4); }
+    g.setAttribute('color', new THREE.BufferAttribute(col, 4));
+    return new THREE.Mesh(g, new THREE.MeshBasicMaterial({ vertexColors: true, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false }));
+  };
+  for (const [R, y, tx, tz, speed, col] of [[3.5, .55, 1.22, .22, .32, 0x2bff4e], [3.05, -1.55, 1.38, -.18, -.24, 0x2bff4e]]) {
+    const holder = new THREE.Group(); holder.position.y = y; holder.rotation.set(tx, 0, tz); scene.add(holder);
+    const spin = new THREE.Group(); holder.add(spin);
+    const core = arcRing(R, .022, col, Math.PI * 1.55, 1.6), glow = arcRing(R, .1, col, Math.PI * 1.55, 2.2);
+    glow.material.opacity = .22; spin.add(core, glow);
+    const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: GT, color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false }));
+    head.scale.set(.9, .9, 1); head.position.set(Math.cos(Math.PI * 1.55) * R, Math.sin(Math.PI * 1.55) * R, 0); spin.add(head);
+    rings.push({ holder, spin, mats: [core.material, glow.material, head.material], base: [1, .22, .9], speed });
+  }
+
+  /* ===== ROCKS ===== */
+  const rockGeo = (r, s) => {
+    const g = new THREE.IcosahedronGeometry(r, 1), p = g.attributes.position, v = new THREE.Vector3();
+    for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); const n = Math.sin(v.x * 3.1 + s) * Math.cos(v.y * 2.7 - s) + Math.sin(v.z * 3.7 + s * 2); v.multiplyScalar(1 + .22 * n); v.y *= .75; p.setXYZ(i, v.x, v.y, v.z); }
+    g.computeVertexNormals(); return g;
+  };
+  const rockGroup = new THREE.Group(); if (!AUTO) scene.add(rockGroup);
+  const addRock = (x, y, z, r) => { const m = new THREE.Mesh(rockGeo(r, rnd() * 10), M.rock); m.position.set(x, y, z); m.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6); m.userData = { spin: (rnd() - .5) * .4, bob: rnd() * 6, y }; rockGroup.add(m); rocks.push(m); };
+  let placed = 0, guard = 0;
+  while (placed < 18 && guard++ < 400) {
+    const a = rnd() * Math.PI * 2, R = 6 + rnd() * 6;
+    const x = Math.sin(a) * R, z = Math.cos(a) * R - 2;
+    if (a > Math.PI * 1.45 || a < .35) continue;              // keep the camera side clear
+    addRock(x, -3 + rnd() * 9, z, .15 + rnd() * .55); placed++;
+  }
+  for (let i = 0; i < 7; i++) { const a = 1.0 + i * .62 + rnd() * .3, R = 4.1 + rnd() * .7; addRock(Math.sin(a) * R, -2.9 - rnd() * .3, Math.cos(a) * R, .3 + rnd() * .45); }
+
+  /* ===== SCAN PLANE + FLASH ===== */
+  scan = new THREE.Group(); scene.add(scan);
+  const sd = new THREE.Mesh(new THREE.PlaneGeometry(9, 9), add(0x12b83a, 0, GT)); sd.rotation.x = -Math.PI / 2; scan.add(sd);
+  const sr = new THREE.Mesh(new THREE.RingGeometry(3.9, 3.95, 128), add(0x2bff4e, 0)); sr.rotation.x = -Math.PI / 2; scan.add(sr);
+  scan.userData.m = [sd.material, sr.material];
+  flash = new THREE.Sprite(new THREE.SpriteMaterial({ map: GT, color: 0x9dffae, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 }));
+  flash.scale.set(14, 14, 1); scene.add(flash);
+
+  /* ===== PARTICLES ===== */
+  const N = 320, pos = new Float32Array(N * 3), col = new Float32Array(N * 3), cA = new THREE.Color(0x2bff4e), cB = new THREE.Color(0x12b83a), cT = new THREE.Color();
+  for (let i = 0; i < N; i++) { pos[i * 3] = (rnd() - .5) * 26; pos[i * 3 + 1] = (rnd() - .5) * 15 + .5; pos[i * 3 + 2] = (rnd() - .5) * 20 - 3; cT.copy(cA).lerp(cB, rnd()); col.set([cT.r, cT.g, cT.b], i * 3); }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); pg.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  particles = new THREE.Points(pg, new THREE.PointsMaterial({ size: .08, map: GT, vertexColors: true, transparent: true, opacity: .75, depthWrite: false, blending: THREE.AdditiveBlending }));
+  scene.add(particles);
+}
+
+/* ---------- colour ---------- */
+const PAL = [new THREE.Color(0x2bff4e), new THREE.Color(0x9dffae), new THREE.Color(0x12b83a), new THREE.Color(0x2bff4e)];
+const pal = (t, out) => { t = ((t % 1) + 1) % 1; const k = t * 3, i = Math.floor(k); return out.copy(PAL[i]).lerp(PAL[i + 1], k - i); };
+const tc = new THREE.Color();
+function paintRGB(level, hue, spread) {
+  for (const m of rgbMats) { pal(hue + m.userData.phase * spread, m.emissive); m.emissiveIntensity = .12 + level * 2.4; }
+  for (const s of halos) { pal(hue + s.userData.phase * spread, s.material.color); s.material.opacity = level * .55 * s.userData.k; }
+  pal(hue, tc); M.blade.emissive.copy(tc).multiplyScalar(level * .2);
+  inner.color.copy(tc); inner.intensity = level * 7;
+}
+
+/* ---------- camera keyframes (scroll 0..1) ---------- */
+const KF = [
+  { t: 0,   az: -.62, el: .15, h: .52, sx: .5,  tx: 0,    ty: -.2, tz: 0 },
+  { t: .34, az: -.86, el: .22, h: .32, sx: .5,  tx: -1.0, ty: .05, tz: .4 },
+  { t: .50, az: -.30, el: .07, h: .33, sx: .5,  tx: -1.1, ty: 0,   tz: .6 },
+  { t: .84, az: -.74, el: .18, h: .52, sx: .5,  tx: 0,    ty: -.2, tz: 0 },
+  { t: 1,   az: -.50, el: .11, h: .55, sx: .66, tx: 0,    ty: -.2, tz: 0 },
+];
+if (AUTO) Object.assign(KF[4], KF[0], { t: 1 });   // end where it starts, so the loop has no jump
+const cam = {};
+function camAt(t) {
+  let i = 0; while (i < KF.length - 2 && t > KF[i + 1].t) i++;
+  const a = KF[i], b = KF[i + 1], k = eio(seg(t, a.t, b.t));
+  for (const key of ['az', 'el', 'h', 'sx', 'tx', 'ty', 'tz']) cam[key] = lerp(a[key], b[key], k);
+  return cam;
+}
+const tgt = new THREE.Vector3();
+let SY = 0, REF = 0, SX = 0;
+function placeCam(c) {
+  const hPx = c.h * REF, tn = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), dist = 5.0 * CH / (2 * tn * hPx);
+  tgt.set(c.tx, c.ty, c.tz);
+  camera.position.set(Math.sin(c.az) * Math.cos(c.el) * dist, Math.sin(c.el) * dist, Math.cos(c.az) * Math.cos(c.el) * dist).add(tgt);
+  camera.lookAt(tgt);
+  SX = MOB ? W / 2 : c.sx * W;
+  camera.setViewOffset(W, CH, W / 2 - SX, CH / 2 - SY, W, CH);
+}
+
+/* ---------- labels (exploded view) ---------- */
+// A real answer from Build My PC: gaming, United States, $1,500 (saved prices, 18 December 2026).
+// To show another build, change the names and points here. The total adds itself up.
+const BUILD = { title: 'A $1,500 gaming PC', outOf: '1,000' };
+const LABELS = [
+  // type, 3D part, model, points, where the line starts, where the label sits
+  ['Graphics card', 'gpu',    'RTX 5060 Ti 8GB',      266, [0, -.1, .9],    [-90, -70]],
+  ['Motherboard',   'board',  'MSI PRO B760-P',       32,  [-.05, 1.1, .7], [120, -110]],
+  ['Processor',     'cpu',    'Core i7 14700KF',      185, [-.03, 0, 0],    [-30, -110]],
+  ['CPU cooler',    'cooler', 'Peerless Assassin',    11,  [-.66, .55, 0],  [-110, -60]],
+  ['Memory',        'ram2',   '32GB DDR4-3200',       67,  [-.22, .55, 0],  [50, -84]],
+  ['Storage',       'ssd',    'Crucial P3 Plus 2TB',  51,  [-.03, 0, .3],   [70, 46]],
+  ['Power supply',  'psu',    'Rosewill 750W Gold',   24,  [-.4, .2, .5],   [90, 52]],
+  ['Case',          'front',  'Phanteks G370A',       12,  [0, 1.7, 0],     [80, -60]],
+];
+// On tall screens the labels sit in rows above and below the PC: across (0 to 1), then up or down from its middle.
+const TALL = { ram2: [.5, -.66], cpu: [.25, -.5], board: [.75, -.5], cooler: [.25, -.34], front: [.75, -.34], gpu: [.25, .36], psu: [.75, .36], ssd: [.5, .5] };
+// On short, wide screens (a phone on its side) they sit in a column each side: across, then down the screen (0 to 1).
+const SHORT = { cpu: [.17, .24], cooler: [.17, .41], gpu: [.17, .58], ssd: [.17, .75], ram2: [.83, .24], board: [.83, .41], front: [.83, .58], psu: [.83, .75] };
+const TOTAL = LABELS.reduce((sum, l) => sum + l[3], 0);
+const labsEl = $('#labs'), leads = $('#leads'), NS = 'http://www.w3.org/2000/svg';
+const LB = LABELS.map(([name, key, model, pts, local, off], i) => {
+  const el = document.createElement('div'); el.className = 'lab'; const kind = document.createElement('small'); kind.textContent = name; el.append(kind, model); labsEl.appendChild(el);
+  const path = document.createElementNS(NS, 'path'), dot = document.createElementNS(NS, 'circle'); dot.setAttribute('r', 2.6);
+  leads.append(path, dot);
+  return { el, path, dot, key, pts, w: 0, h: 0, local: new THREE.Vector3(...local), off, i, v: new THREE.Vector3() };
+});
+function drawLabels(t) {
+  const base = seg(t, .30, .37) * (1 - seg(t, .49, .54));
+  const sc = Math.min(1.15, Math.max(.8, CH / 900));
+  for (const L of LB) {
+    const a = base * seg(base, L.i * .06, L.i * .06 + .4);
+    if (a <= .001 || !renderer) { L.el.style.opacity = 0; L.path.style.opacity = 0; L.dot.style.opacity = 0; continue; }
+    L.v.copy(L.local).applyMatrix4(P[L.key].matrixWorld).project(camera);
+    const ax = (L.v.x * .5 + .5) * W, ay = (-L.v.y * .5 + .5) * CH;
+    const { w, h } = L;
+    const spot = MOB ? TALL[L.key] : CH < 560 && SHORT[L.key];
+    const lx = clamp(spot ? spot[0] * W : ax + L.off[0] * sc, w / 2 + 8, W - w / 2 - 8);
+    const ly = clamp(spot ? (MOB ? SY + spot[1] * REF / 1.12 : spot[1] * CH) : ay + L.off[1] * sc, h / 2 + (AUTO ? 4 : 64), CH - h / 2 - (AUTO ? 4 : 70));
+    L.el.style.transform = `translate3d(${(lx - w / 2).toFixed(1)}px,${(ly - h / 2 + (1 - a) * 8).toFixed(1)}px,0)`;
+    L.el.style.opacity = a;
+    const ex = lx, ey = ly + (ly < ay ? h / 2 : -h / 2);
+    const mx = ax + (ex - ax) * .35;
+    L.path.setAttribute('d', `M${ax.toFixed(1)} ${ay.toFixed(1)} L${mx.toFixed(1)} ${ey.toFixed(1)} L${ex.toFixed(1)} ${ey.toFixed(1)}`);
+    L.path.style.opacity = a; L.dot.setAttribute('cx', ax.toFixed(1)); L.dot.setAttribute('cy', ay.toFixed(1)); L.dot.style.opacity = a;
+  }
+}
+
+/* ---------- words ---------- */
+const w1 = $('#w1'), w2 = $('#w2'), go = $('#go');
+go.querySelector('p').textContent = `${BUILD.title}: ${TOTAL} points out of ${BUILD.outOf}. What will yours score?`;
+let FS = 0;
+function layout() {
+  measure();
+  if (AUTO) { REF = Math.min(CH * .85, W * 1.12); SY = CH * .54; }
+  else REF = MOB ? Math.min(CH * .52, W * 1.12) : CH;
+  if (!AUTO) SY = CH * (MOB ? .62 : .56);
+  root.style.setProperty('--gy', (SY / CH * 100) + '%');
+  FS = MOB ? W * .13 : Math.min(W * .1, CH * .2);
+  w1.style.fontSize = FS + 'px'; w1.style.top = (SY - FS * 1.15) + 'px';
+  // closing title: left of the PC on desktop, above it on phones
+  const F2 = MOB ? W * .125 : Math.min(W * .066, CH * .13);
+  const closeTop = MOB ? 96 : CH < 560 ? 76 : SY - F2 * 1.1;
+  w2.style.fontSize = F2 + 'px';
+  if (MOB) { w2.style.textAlign = 'center'; w2.style.left = '0'; w2.style.width = '100%'; w2.style.top = closeTop + 'px'; }
+  else { w2.style.textAlign = 'left'; w2.style.left = (W * .07) + 'px'; w2.style.width = 'auto'; w2.style.top = closeTop + 'px'; }
+  go.style.left = MOB ? '' : (W * .07) + 'px';
+  go.style.top = (closeTop + F2 * 2.15) + 'px';
+  for (const L of LB) { L.w = L.el.offsetWidth; L.h = L.el.offsetHeight; }
+  if (renderer) {
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 1.5));
+    renderer.setSize(W, CH, false);
+    camera.aspect = W / CH;
+  }
+}
+
+/* ---------- loop ---------- */
+const hb = $('#hb'), hv = $('#hv'), hf = $('#hf'), hint = $('#hint'), bgS = $('#bg').style;
+let last = performance.now(), time = 0, sway = .22, forced = null, prevHud = '';
+window.__setT = v => { forced = v; };
+const pad = v => String(Math.round(v * 100));
+
+// Stop drawing while it is scrolled out of view, and follow the builder's "Pause motion" button.
+let onScreen = true, told = false;
+if (AUTO) new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; }).observe(document.body);
+addEventListener('storage', e => { if (e.key === 'motion') { RM = e.newValue === 'off'; setMotion(); } });
+
+function frame(now) {
+  if (!onScreen) { last = now; requestAnimationFrame(frame); return; }
+  const dt = Math.min(.05, (now - last) / 1000 || 0); last = now;
+  if (lenis) lenis.raf(now);
+  if (!RM) time += dt;
+  let t;
+  if (forced != null) t = forced;
+  else if (AUTO) {   // seconds: whole PC, comes apart, time to read the labels, goes back together, switched on
+    const c = time % 16;
+    t = c < 5 ? .41 * eio(seg(c, 1, 5)) : c < 8.5 ? .41 + .05 * seg(c, 5, 8.5) : .46 + .54 * eio(seg(c, 8.5, 13));
+  }
+  else t = clamp((lenis ? lenis.scroll : scrollY) / maxScroll);
+
+  const X = seg(t, .03, .34), A = seg(t, .50, .84), boot = seg(t, .86, .95), bootE = eo3(boot);
+  const hold = seg(t, .30, .38) * (1 - seg(t, .48, .56));
+
+  let score = 0;
+  for (const L of LB) { const p = PARTS.find(p => p.o === P[L.key]); if (p) score += L.pts * eio(seg(A, p.as, p.as + .3)); }
+
+  if (renderer) {
+    for (const p of PARTS) {
+      const k = t < .5 ? eio(seg(X, p.ex, p.ex + .55)) : 1 - eio(seg(A, p.as, p.as + .3));
+      p.o.position.copy(p.p0).addScaledVector(p.off, k);
+      if (hold) p.o.position.y += Math.sin(time * 1.1 + p.i * 1.7) * .07 * hold * k;
+      p.o.rotation.set(p.r.x * k, p.r.y * k, p.r.z * k);
+    }
+    const swayT = RM ? 0 : (t < .03 ? .24 : t > .9 ? .22 : .03);
+    sway += (swayT - sway) * Math.min(1, dt * 2.5);
+    pcRoot.rotation.y = sway * Math.sin(time * .4);
+
+    // RGB: standby → dim while assembling → power on
+    let level = t < .5 ? lerp(.8, .6, X) : lerp(.6, .1, seg(t, .5, .7));
+    level = lerp(level, 1, bootE);
+    const flashA = Math.exp(-Math.pow((t - .875) / .014, 2));
+    paintRGB(level + flashA * .8, time * lerp(.03, .12, boot), lerp(.4, 1, boot));
+    pcbMat.emissiveIntensity = Math.max(.1 + .4 * hold, bootE * 1.15);
+    flash.material.opacity = flashA * .9;
+
+    const spin = RM ? 0 : lerp(lerp(1, .4, X), .1, seg(t, .5, .6)) + bootE * 9;
+    for (const r of fans) r.rotation.z -= spin * dt;
+
+    // orbit rings: on in standby and after power on
+    const ringA = Math.max(1 - seg(t, .03, .16), bootE);
+    for (const R of rings) {
+      R.spin.rotation.z += RM ? 0 : dt * R.speed * (1 + bootE * 1.5);
+      R.mats.forEach((m, i) => m.opacity = R.base[i] * ringA * (.85 + .15 * Math.sin(time * 2 + i)));
+      R.holder.scale.setScalar(lerp(1.25, 1, ringA));
+    }
+
+    const s = seg(t, .36, .49), sa = Math.sin(Math.PI * s) * hold;
+    scan.position.y = lerp(3.6, -2.4, s);
+    scan.userData.m[0].opacity = sa * .7; scan.userData.m[1].opacity = sa;
+
+    dais.userData.ticks.rotation.z += RM ? 0 : dt * (.05 + bootE * .3);
+    dais.userData.rim.material.opacity = .4 + .6 * level;
+    dais.userData.band.material.opacity = .5 + .5 * level;
+    for (const r of rocks) { if (!RM) { r.rotation.y += r.userData.spin * dt; r.rotation.x += r.userData.spin * .5 * dt; } r.position.y = r.userData.y + (RM ? 0 : Math.sin(time * .5 + r.userData.bob) * .12); }
+    particles.rotation.y += RM ? 0 : dt * .015;
+
+    placeCam(camAt(t));
+    renderer.render(scene, camera);
+    if (AUTO && !told) { told = true; parent.postMessage('pc-ready', location.origin); }
+  }
+  drawLabels(t);
+
+  // words behind the PC
+  const r1 = eo3(seg(t, .12, .34)), o1 = seg(t, .12, .26) * (1 - .72 * seg(t, .3, .37)) * (1 - seg(t, .5, .6));
+  w1.style.opacity = o1; w1.style.transform = `translate3d(0,${(1 - r1) * CH * .5}px,0)`;
+  const r2 = eo3(seg(t, .86, .97));
+  w2.style.opacity = seg(t, .86, .93); w2.style.transform = `translate3d(0,${(1 - r2) * CH * .45}px,0)`;
+
+  go.style.opacity = seg(t, .92, .98); go.style.visibility = t > .92 ? 'visible' : 'hidden';
+
+  // background + HUD
+  bgS.setProperty('--o2', (.25 * hold + bootE).toFixed(3));
+  bgS.setProperty('--gx', (SX / W * 100).toFixed(2) + '%');
+  hf.style.width = (t * 100).toFixed(1) + '%';
+  hint.style.opacity = 1 - seg(t, .005, .03);
+  let b, v;
+  if (t < .03) { b = 'READY'; v = BUILD.title.toUpperCase(); }
+  else if (t < .34) { b = 'TEARDOWN'; v = 'TAKING IT APART ' + pad(X) + '%'; }
+  else if (t < .5) { b = 'INSIDE THE MACHINE'; v = BUILD.title.toUpperCase(); }
+  else if (t < .84) { b = 'ASSEMBLY'; v = Math.round(score) + ' POINTS'; }
+  else if (t < .95) { b = 'POWER'; v = boot > 0 ? 'STARTING ' + pad(boot) + '%' : 'READY'; }
+  else { b = 'ONLINE'; v = 'ALL PARTS FIT · ' + TOTAL + ' POINTS'; }
+  const hud = b + v; if (hud !== prevHud) { prevHud = hud; hb.textContent = b; hv.textContent = v; }
+
+  requestAnimationFrame(frame);
+}
+
+if (renderer) { buildScene(); root.classList.remove('no3d'); }   // the outline drawing stays if 3D can't start
+layout();
+addEventListener('resize', () => { layout(); if (lenis) lenis.resize(); });
+document.fonts.ready.then(layout);
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

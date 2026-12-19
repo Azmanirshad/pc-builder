@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Build My PC</title>
 <meta name="description" content="Say what your PC is for and what you can spend. Get a full list of parts that fit together.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235bbcd8' stroke-width='2'%3E%3Cpath d='M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f2227">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232bff4e' stroke-width='2'%3E%3Cpath d='M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#000000">
 <link rel="preload" href="fonts/chakra-petch-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
 <canvas id="circuit" aria-hidden="true"></canvas>
 <header>
   <a class="brand" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM9 7V3M15 7V3M9 21v-4M15 21v-4M7 9H3M7 15H3M21 9h-4M21 15h-4"/></svg>Build My PC</a>
-  <nav><a href="#part">Points and prices</a><a href="#check">Check a part fits</a><button type="button" id="motion" class="plain">Pause motion</button></nav>
+  <nav><a href="#part">Points and prices</a><a href="#check">Check a part fits</a><a href="machine.html">See inside a PC</a><button type="button" id="motion" class="plain">Pause motion</button></nav>
 </header>
 
 <div id="loading" class="boot" hidden>
@@ -22,19 +22,24 @@
   <div class="boot-text">
     <p class="boot-title">Starting Build My PC</p>
     <p id="boot-step" role="status">Getting the parts list</p>
-    <div class="meter" id="boot-bar" role="progressbar" aria-label="Starting the app" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    <p class="percent" aria-hidden="true"><span id="boot-number">0</span><small>%</small></p>
+    <div class="meter big" id="boot-bar" role="progressbar" aria-label="Starting the app" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
     <p class="soft" id="boot-hint">The first visit can take up to a minute. After that it is quick.</p>
     <button type="button" class="plain" id="boot-peek">Look around while it starts</button>
   </div>
 </div>
 
 <dialog id="maker" aria-labelledby="maker-title">
-  <div class="maker-pc" id="maker-pc"></div>
+  <div class="maker-pc plate" id="maker-pc"></div>
   <div class="maker-text">
     <h2 id="maker-title">Building your PC</h2>
     <p class="soft" id="maker-step" role="status"></p>
+    <div class="maker-figures">
+      <p class="percent" aria-hidden="true"><span id="maker-number">0</span><small>%</small></p>
+      <p class="maker-score"><span class="total" id="maker-points">0</span> points of 1,000</p>
+    </div>
+    <div class="meter big" id="maker-bar" aria-hidden="true"><i></i></div>
     <ol id="maker-list"></ol>
-    <p class="maker-score"><span class="total" id="maker-points">0</span> points of 1,000</p>
     <button type="button" class="plain" id="maker-skip">Skip to the result</button>
   </div>
 </dialog>
@@ -42,10 +47,10 @@
 <main>
   <section class="ask">
     <div class="ask-text">
-    <h1>Your budget, turned into a PC that fits together.</h1>
+    <h1>Your budget, turned into a PC that <em>fits together.</em></h1>
     <p class="lead">You don't need to know about parts. Tell us what it's for and what you can spend.</p>
     </div>
-    <div class="stage"><div id="hero-pc"></div><p class="soft" id="leans"></p></div>
+    <div class="stage plate"><div class="hero-view" id="hero-view"><div id="hero-pc"></div></div><p class="soft" id="leans"></p></div>
     <form id="form" class="panel">
       <fieldset class="purposes">
         <legend>What is it for?</legend>

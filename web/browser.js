@@ -7,6 +7,7 @@ if (location.pathname.includes("/web/")) {
   let next = 0;
   const step = document.getElementById("boot-step");
   const bar = document.getElementById("boot-bar");
+  const number = document.getElementById("boot-number");
   const pc = drawPC(document.getElementById("boot-pc"), []);
   let booted;
   window.booted = new Promise((done) => { booted = done; });
@@ -19,6 +20,7 @@ if (location.pathname.includes("/web/")) {
   function showProgress(percent, text) {
     if (step.textContent !== text) step.textContent = text;
     bar.setAttribute("aria-valuenow", percent);
+    number.textContent = Math.round(percent);
     bar.firstElementChild.style.transform = `scaleX(${percent / 100})`;
     PC_ORDER.slice(0, Math.floor(percent / 100 * PC_ORDER.length)).forEach(pc.fit);
   }
@@ -27,8 +29,7 @@ if (location.pathname.includes("/web/")) {
     pc.power();
     if (moving()) {
       await wait(500);
-      loading.classList.add("leaving");
-      await wait(350);
+      if (!loading.classList.contains("small")) await wipe();
     }
     loading.hidden = true;
     cover(false);

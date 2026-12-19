@@ -78,6 +78,19 @@ function countUp(node, value, show, ms = 1100) {
   })(begin);
 }
 
+// A slash across the whole screen. Resolves while the screen is covered, so the page can change behind it.
+async function wipe() {
+  if (!moving()) return;
+  const cover = document.createElement("div");
+  cover.className = "wipe";
+  cover.setAttribute("aria-hidden", "true");
+  cover.innerHTML = "<i></i><i></i>";
+  document.body.append(cover);
+  if (cover.showPopover) { cover.popover = "manual"; cover.showPopover(); } // above an open dialog
+  setTimeout(() => cover.remove(), 1000);
+  await wait(430);
+}
+
 // Things with class "reveal" wait until they are scrolled into view.
 const seen = new IntersectionObserver((entries) => entries.forEach((entry) => {
   if (!entry.isIntersecting) return;
@@ -128,7 +141,7 @@ const onScreen = new IntersectionObserver((entries) => entries.forEach((e) => e.
     signals = Array.from({ length: width < 700 ? 6 : 14 }, newSignal);
     const b = board.getContext("2d");
     b.scale(scale, scale);
-    b.strokeStyle = b.fillStyle = "rgba(91, 188, 216, .16)";
+    b.strokeStyle = b.fillStyle = "rgba(43, 255, 78, .13)";
     for (const { points } of tracks) {
       b.beginPath();
       points.forEach(([x, y]) => b.lineTo(x, y));
@@ -151,7 +164,7 @@ const onScreen = new IntersectionObserver((entries) => entries.forEach((e) => e.
         const spot = signal.gone - tail * 6;
         if (spot < 0 || spot > signal.track.total) continue;
         const [x, y] = at(signal.track, spot);
-        ctx.fillStyle = `rgba(174, 225, 223, ${.75 * (1 - tail / 9)})`;
+        ctx.fillStyle = `rgba(43, 255, 78, ${.75 * (1 - tail / 9)})`;
         ctx.fillRect(x - 1, y - 1, 2, 2);
       }
     });
